@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Cadenas HTTPS · RepoPop</title>
+<meta name="description" content="Cadenas HTTPS dans la barre d'adresse : ce qu'il protège (chiffrement TLS de ce que tu envoies), ce qu'est un certificat et ce qu'il prouve (l'adresse du site, pas l'honnêteté de son propriétaire), pourquoi les sites d'hameçonnage l'affichent aussi, pourquoi Chrome l'a remplacé en 2023, et les bons réflexes pour repérer un faux site.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°38 · Cadenas HTTPS">
+<meta property="og:description" content="Le cadenas HTTPS ne veut pas dire que le site est fiable. Ce qu'il prouve vraiment. En français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-cadenas-https.png">
+<meta property="og:url" content="https://repopop.github.io/decode/cadenas-https/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Cadenas HTTPS">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°38</div>
+        <h1>Le cadenas <span>HTTPS</span></h1>
+        <p class="tag">Le petit cadenas de la barre d'adresse protège ce que tu envoies, pas ce que tu visites. Ce qu'il prouve vraiment, ce qu'il ne prouve pas, et comment repérer un faux site.</p>
+        <div class="chips">
+          <span class="chip">Chrome · Firefox · Safari · Edge</span>
+          <span class="chip">Gratuit</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Ce qui t'aide vraiment</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Le <b>cadenas</b> (ou l'icône de réglages dans Chrome) indique que la page est chargée en <b>HTTPS</b> : le « S » veut dire <b>sécurisé</b>. Tout ce qui passe entre ton navigateur et le site est <b>chiffré</b> (protocole TLS). Mais il ne dit <b>rien</b> de l'honnêteté du site.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Ce qu'il protège</h3>
+        <p>Ce que tu <b>envoies</b> et reçois : mots de passe, numéro de carte, messages, pages consultées sur le site. Sur un <b>Wi-Fi public</b>, personne ne peut le lire ni le modifier en route.</p>
+        <span class="pill ok">Le trajet</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Ce qu'il prouve</h3>
+        <p>Que tu parles bien au serveur de <b>cette adresse</b> : le <b>certificat</b> du site a été vérifié par une autorité reconnue par ton navigateur.</p>
+        <span class="pill ok">La bonne adresse</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Ce qu'il ne prouve pas</h3>
+        <p>Que le site est <b>honnête</b>. Un escroc peut obtenir un certificat gratuit en quelques minutes pour <b>son</b> adresse, même si elle ressemble à celle de ta banque.</p>
+        <span class="pill mid">Pas la confiance</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Ce qui protège vraiment</h3>
+        <p><b>Lire l'adresse</b> en entier, lettre par lettre, taper soi-même l'adresse des sites importants, et se méfier des liens reçus par SMS ou mail.</p>
+        <span class="pill ok">Le bon réflexe</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Les faux sites ont aussi le cadenas.</b> Selon l'<b>Anti-Phishing Working Group</b>, environ <b>80 %</b> des sites d'hameçonnage utilisaient déjà HTTPS en 2020 ; en 2023, Google indiquait que <b>presque tous</b> l'utilisent. Le FBI a publié dès 2019 un avis : le cadenas ne veut pas dire qu'un site est sûr.</span></li>
+        <li><span class="dot y">!</span><span><b>Chrome a remplacé le cadenas.</b> En 2021, une étude de Google a montré que seulement <b>11 %</b> des participants comprenaient vraiment ce que voulait dire le cadenas. Depuis <b>Chrome 117</b> (septembre 2023), il est remplacé par une icône de <b>réglages</b> (« tune »), plus neutre. Firefox et Safari affichent toujours un cadenas.</span></li>
+        <li><span class="dot g">✓</span><span><b>Presque tout le web est en HTTPS.</b> Grâce notamment à <b>Let's Encrypt</b>, autorité gratuite lancée en 2015, qui sert aujourd'hui plus de <b>700 millions</b> de sites. Un site sans HTTPS est signalé « Non sécurisé » par les navigateurs : n'y tape jamais de mot de passe.</span></li>
+        <li><span class="dot y">↔</span><span><b>Le certificat se lit en un clic.</b> Clique sur le cadenas (ou l'icône de réglages) › <b>La connexion est sécurisée</b> › <b>Le certificat est valide</b> : tu vois à quelle adresse il a été délivré, par qui et jusqu'à quand. Un certificat « d'entreprise » peut afficher le nom de la société, mais la plupart ne vérifient que l'adresse.</span></li>
+        <li><span class="dot y">⌂</span><span><b>Il ne cache pas tout.</b> Ton opérateur ou le Wi-Fi voient toujours <b>quel site</b> tu visites (le nom de domaine), mais pas les pages ni ce que tu tapes. Pour masquer le site lui-même, il faut un VPN ou un DNS chiffré.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le principe en 4 étapes : ce qui se passe en une fraction de seconde quand tu ouvres un site en HTTPS.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Le site montre son certificat</h3></div>
+        <div class="chemin">Navigateur › Bonjour › Certificat</div>
+        <p>Le serveur envoie son <b>certificat</b> : une sorte de carte d'identité numérique qui contient son <b>adresse</b> et une clé publique, signée par une <b>autorité de certification</b> (Let's Encrypt, DigiCert…).</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Le navigateur vérifie</h3></div>
+        <div class="chemin">Signature › Adresse › Date</div>
+        <p>Le navigateur contrôle la signature de l'autorité, que le certificat correspond bien à <b>l'adresse</b> tapée et qu'il n'est pas expiré. Sinon : grand écran d'alerte rouge.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Ils créent une clé secrète</h3></div>
+        <div class="chemin">Échange de clés › Clé de session</div>
+        <p>Le navigateur et le serveur fabriquent ensemble une <b>clé secrète</b> que personne d'autre ne connaît, même quelqu'un qui écoute tout l'échange.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Tout est chiffré</h3></div>
+        <div class="chemin">Mot de passe › Carte › Messages</div>
+        <p>Tout ce qui circule ensuite est <b>chiffré</b> avec cette clé : sur le Wi-Fi du café, un espion ne voit que du charabia. Mais le certificat n'a jamais vérifié <b>qui</b> tient le site.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Repérer un faux site</h3></div>
+        <p>Le cadenas est là ? Lis quand même l'adresse en entier : une lettre en trop, un tiret, une extension inhabituelle suffisent.</p>
+        <div class="flow"><span>Adresse</span><i>→</i><span>Lettre par lettre</span><i>→</i><span>Doute = je pars</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Wi-Fi public</h3></div>
+        <p>Gare, café, hôtel : en HTTPS, ce que tu tapes reste illisible pour les autres connectés.</p>
+        <div class="tools"><span class="tool">HTTPS</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Lire le certificat</h3></div>
+        <p>Un clic sur le cadenas ou l'icône de réglages montre à quelle adresse il a été délivré et par qui.</p>
+        <div class="flow"><span>Icône</span><i>→</i><span>Connexion sécurisée</span><i>→</i><span>Certificat</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Taper l'adresse soi-même</h3></div>
+        <p>Banque, impôts, Ameli : tape l'adresse ou passe par tes favoris, plutôt que de cliquer sur un lien reçu.</p>
+        <div class="tools"><span class="tool">Favoris</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Forcer le HTTPS</h3></div>
+        <p>Active le mode « HTTPS uniquement » (Firefox) ou « Toujours utiliser des connexions sécurisées » (Chrome).</p>
+        <div class="tools"><span class="tool">Firefox</span><span class="tool">Chrome</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Ce qui t'aide vraiment</h2></div>
+    <p class="lead">Le cadenas ne suffit pas : voici ce qui protège vraiment d'un faux site.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Lire l'adresse en entier</h3><div class="cp"><b>Repère les fausses adresses</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Tous navigateurs</span></div>
+        <p>Bon pour : le réflexe n°1 avant de taper un mot de passe ou une carte.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Gestionnaire de mots de passe</h3><div class="cp"><b>Ne remplit que sur la vraie adresse</b><small>Gratuit ou payant</small></div></div>
+        <div class="cm"><span class="lvl y">Bitwarden, Proton Pass, celui du navigateur…</span><span class="on">Ordi et téléphone</span></div>
+        <p>Bon pour : te prévenir quand l'adresse ne correspond pas.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Navigation sécurisée du navigateur</h3><div class="cp"><b>Liste de sites frauduleux connus</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Activée par défaut</span><span class="on">Chrome, Firefox, Safari, Edge</span></div>
+        <p>Bon pour : bloquer les faux sites déjà signalés (pas les tout nouveaux).</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Le cadenas seul</h3><div class="cp"><b>Connexion chiffrée</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Presque tous les sites</span><span class="on">Tous navigateurs</span></div>
+        <p>Bon pour : protéger le trajet, pas juger le site.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>LE CADENAS</b><span>indispensable, mais il protège le trajet, pas la destination.</span></li>
+        <li><b>L'ADRESSE</b><span>lis-la en entier : c'est elle qui dit si tu es au bon endroit.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°38 · Cadenas HTTPS · informations vérifiées le 26 novembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://blog.chromium.org/2023/05/an-update-on-lock-icon.html">Blog Chromium : remplacement du cadenas par l'icône « tune » (mai 2023)</a> · <a href="https://cs.brown.edu/courses/csci2390/2024/readings/padlock.pdf">Étude Google : la compréhension du cadenas (Stark et al.)</a> · <a href="https://darkreading.com/application-security/google-chrome-loses-the-lock-icon">Dark Reading : Chrome abandonne le cadenas (presque tous les sites d'hameçonnage en HTTPS, avis du FBI)</a> · <a href="https://threatpost.com/why-web-browser-padlocks-shouldnt-be-trusted/159659">Threatpost : 80 % des sites d'hameçonnage avec un certificat (rapport APWG, 2020)</a> · <a href="https://www.economie.gouv.fr/particuliers/faux-sites-administratifs">Bercy Infos : faux sites administratifs (le cadenas ne signifie pas que le site est fiable)</a> · <a href="https://letsencrypt.org/2025/12/09/10-years.html">Let's Encrypt : 10 ans et plus de 700 millions de sites</a></span>
+  </footer>
+</main>
+</body>
+</html>

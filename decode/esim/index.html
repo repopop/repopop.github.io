@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · eSIM · RepoPop</title>
+<meta name="description" content="eSIM : c'est quoi et comment ça marche ? La puce soudée (eUICC), l'installation par QR code depuis le serveur de l'opérateur, plusieurs lignes dans un même téléphone, l'eSIM de voyage, le passage de la carte SIM à l'eSIM chez Orange, SFR, Bouygues Telecom et Free (frais), et les points de sécurité à connaître.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°36 · eSIM">
+<meta property="og:description" content="eSIM : la carte SIM qui ne s'use plus. Comment ça marche, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-esim.png">
+<meta property="og:url" content="https://repopop.github.io/decode/esim/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de eSIM">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°36</div>
+        <h1>L'<span>eSIM</span></h1>
+        <p class="tag">Une puce soudée dans ton téléphone qui remplace la carte SIM : rien à retirer, rien à user, rien à perdre. Comment elle arrive dans ton téléphone, et comment t'y mettre.</p>
+        <div class="chips">
+          <span class="chip">iPhone · Android · Montres connectées</span>
+          <span class="chip">Selon l'opérateur</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Carte SIM ou eSIM : le match</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Une <b>eSIM</b> (SIM intégrée, ou <b>eUICC</b>) est une <b>puce soudée</b> dans le téléphone. Elle fait le même travail que la carte SIM : prouver à ton opérateur que la ligne est bien la tienne. La différence : au lieu d'insérer une carte, tu <b>télécharges un profil</b> d'opérateur dans la puce.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Une puce, pas une carte</h3>
+        <p>Elle est <b>soudée</b> à la carte mère : pas de tiroir, pas d'<b>aiguille</b>, rien à sortir. Donc rien à <b>user</b>, à plier ou à <b>perdre</b>.</p>
+        <span class="pill ok">0 usure</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Un profil téléchargé</h3>
+        <p>Ton opérateur te donne un <b>QR code</b> (ou le fait depuis son appli). Le téléphone récupère ton <b>profil</b>, chiffré, sur le serveur de l'opérateur et l'installe dans la puce.</p>
+        <span class="pill ok">Quelques minutes</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Plusieurs lignes dans un téléphone</h3>
+        <p>Un iPhone récent garde <b>huit eSIM ou plus</b> et en utilise <b>deux en même temps</b> (par exemple ta ligne + une eSIM de voyage). On passe de l'une à l'autre dans les <b>réglages</b>.</p>
+        <span class="pill ok">Un simple bouton</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Il faut un téléphone compatible</h3>
+        <p>La plupart des smartphones récents (iPhone depuis le XR/XS, beaucoup d'Android haut et milieu de gamme, des montres) gèrent l'eSIM. Les vieux modèles n'ont que le tiroir.</p>
+        <span class="pill mid">À vérifier</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Les 4 grands opérateurs la proposent.</b> <b>Orange, SFR, Bouygues Telecom et Free</b> (et Sosh, RED, B&amp;You) proposent l'eSIM. La conversion d'une carte en eSIM se demande dans l'<b>espace client</b> ou l'appli de l'opérateur.</span></li>
+        <li><span class="dot y">€</span><span><b>Des frais selon l'opérateur.</b> Le passage de la carte à l'eSIM est souvent facturé <b>10 €</b> (Orange/Sosh, Free hors iPhone…), parfois <b>gratuit</b> selon l'opérateur et l'offre. Vérifie la brochure tarifaire de ton opérateur avant de demander.</span></li>
+        <li><span class="dot y">↔</span><span><b>Changer de téléphone.</b> Sur iPhone, le <b>transfert rapide</b> déplace l'eSIM de l'ancien vers le nouveau téléphone si l'opérateur le permet ; sinon, l'opérateur envoie un nouveau QR code. Ne <b>supprime</b> pas l'eSIM de l'ancien téléphone avant que la nouvelle marche.</span></li>
+        <li><span class="dot y">✈</span><span><b>En voyage.</b> Installe l'eSIM de voyage <b>avant de partir</b> et active-la sur place, sinon le décompte du forfait peut démarrer trop tôt. Garde ta ligne française pour les SMS de ta banque et coupe ses <b>données</b> pour éviter le hors forfait.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Sécurité : protège ton espace client.</b> Une eSIM ne peut pas être sortie du téléphone, et une carte a souvent un <b>code PIN</b>. Mais l'arnaque au <b>SIM swap</b> reste possible : un escroc qui entre dans ton espace client peut demander une nouvelle eSIM à ton nom. Mot de passe unique et double authentification sur ton compte opérateur.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe entre le moment où tu scannes le QR code et l'affichage de ton opérateur en haut de l'écran.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>L'opérateur prépare ton profil</h3></div>
+        <div class="chemin">Espace client › Commander une eSIM › QR code</div>
+        <p>Tu demandes une eSIM (nouvelle ligne ou conversion de ta carte). L'opérateur prépare ton <b>profil</b> sur son serveur (le <b>SM-DP+</b>) et te donne un code d'activation, souvent sous forme de <b>QR code</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Tu scannes le QR code</h3></div>
+        <div class="chemin">Réglages › Ajouter une eSIM › Scanner</div>
+        <p>Sur iPhone : <b>Réglages › Données cellulaires › Ajouter une eSIM</b>. Sur Android : <b>Paramètres › Réseau › Cartes SIM</b>. L'appareil photo lit le code d'activation.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Le profil arrive chiffré</h3></div>
+        <div class="chemin">Téléphone › Serveur opérateur › Profil chiffré</div>
+        <p>Le téléphone ouvre un <b>canal sécurisé</b> avec le serveur de l'opérateur, qui vérifie que la puce est authentique et lui envoie le profil <b>chiffré</b>, lisible uniquement par elle.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>La puce l'installe</h3></div>
+        <div class="chemin">Puce eSIM › Profil installé › ✓ Réseau</div>
+        <p>La puce installe le profil. Tu peux en garder plusieurs et choisir lesquels sont <b>actifs</b> dans les réglages, sans rien retirer.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Voyager sans aiguille</h3></div>
+        <p>Une eSIM locale pour les données à l'étranger, ta ligne française gardée pour les appels et SMS.</p>
+        <div class="flow"><span>Acheter</span><i>→</i><span>Scanner</span><i>→</i><span>Activer sur place</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Pro + perso</h3></div>
+        <p>Deux numéros dans un seul téléphone, chacun avec son forfait.</p>
+        <div class="tools"><span class="tool">Double SIM</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Changer de forfait</h3></div>
+        <p>Plus besoin d'attendre une carte par courrier : la nouvelle ligne arrive en quelques minutes.</p>
+        <div class="flow"><span>Souscrire</span><i>→</i><span>QR code</span><i>→</i><span>✓</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Montre connectée</h3></div>
+        <p>Les montres cellulaires (Apple Watch, Galaxy Watch…) utilisent une eSIM : elles appellent sans le téléphone.</p>
+        <div class="tools"><span class="tool">Montre</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Changer de téléphone</h3></div>
+        <p>Transfert rapide d'un iPhone à l'autre, ou nouveau QR code demandé à l'opérateur.</p>
+        <div class="flow"><span>Ancien tel</span><i>→</i><span>Transfert</span><i>→</i><span>Nouveau tel</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Carte SIM ou eSIM : le match</h2></div>
+    <p class="lead">Même travail, mais pas la même vie au quotidien.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>eSIM</h3><div class="cp"><b>Puce soudée + profil téléchargé</b><small>Souvent 10 €</small></div></div>
+        <div class="cm"><span class="lvl y">Plusieurs lignes</span><span class="on">Smartphones et montres récents</span></div>
+        <p>Bon pour : voyager, avoir deux numéros, ne plus rien perdre.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Carte SIM (nano-SIM)</h3><div class="cp"><b>Carte à insérer dans le tiroir</b><small>Souvent 10 €</small></div></div>
+        <div class="cm"><span class="lvl m">Une par tiroir</span><span class="on">Presque tous les téléphones</span></div>
+        <p>Bon pour : les vieux téléphones et passer vite la carte d'un téléphone à l'autre.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Carte SIM locale en voyage</h3><div class="cp"><b>Carte achetée sur place</b><small>Variable</small></div></div>
+        <div class="cm"><span class="lvl m">Remplace ta carte</span><span class="on">Téléphones avec tiroir</span></div>
+        <p>Bon pour : les téléphones sans eSIM (attention à ne pas perdre ta carte française).</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>eSIM</b><span>si ton téléphone et ton opérateur la gèrent : rien à user, rien à perdre, et une ligne de voyage en un bouton.</span></li>
+        <li><b>CARTE SIM</b><span>pour les téléphones sans eSIM, ou si tu changes souvent de téléphone à la main.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°36 · eSIM · informations vérifiées le 26 novembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://source.android.com/docs/core/connect/esim-overview?hl=fr">Android : implémenter l'eSIM (eUICC, profil, SM-DP+)</a> · <a href="https://www.apple.com/fr/shop/buy-iphone/iphone-air">Apple : acheter un iPhone Air (uniquement eSIM, sans support SIM physique)</a> · <a href="https://support.apple.com/fr-fr/HT209044">Apple : utilisation de la double SIM avec une eSIM</a> · <a href="https://www.igen.fr/iphone/2025/09/dans-quels-pays-acheter-liphone-17-pro-esim-only-et-profiter-de-lautonomie-maxi-152069">iGeneration : iPhone 17 Pro sans tiroir SIM, autonomie 33 h contre 31 h</a> · <a href="https://www.jechange.fr/telecom/mobile/news/iphone-americain-moins-cher-esim-refuse-carte-sim-physique">JeChange : quels iPhone n'ont plus de tiroir SIM</a> · <a href="https://selectra.info/telecom/actualites/marche/iphone-pliant-sans-carte-sim-esim-operateur">Selectra : frais de passage à l'eSIM chez Orange, SFR, Bouygues et Free</a> · <a href="https://lessentieldeleco.fr/9416-esim-comment-ne-pas-se-faire-arnaquer/">L'Essentiel de l'Éco : eSIM et SIM swap par l'espace client</a></span>
+  </footer>
+</main>
+</body>
+</html>

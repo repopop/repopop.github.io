@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Batterie · RepoPop</title>
+<meta name="description" content="Batterie lithium-ion : pourquoi elle s'use. Les ions qui font l'aller-retour et restent coincés, les trois accélérateurs d'usure (chaleur, charge à 100 % ou à 0, cycles), les réglages iPhone et Android (recharge optimisée, limite à 80 %) et l'affaire des iPhone ralentis.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°35 · Batterie">
+<meta property="og:description" content="Pourquoi ta batterie de téléphone s'use, et les bons réglages pour la ménager. En français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-usure-batterie.png">
+<meta property="og:url" content="https://repopop.github.io/decode/usure-batterie/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Batterie">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°35</div>
+        <h1>Pourquoi ta <span>batterie s'use ?</span></h1>
+        <p class="tag">Ton téléphone tient de moins en moins la journée, sans être cassé. Ce qui se passe dans une batterie lithium-ion, ce qui l'use plus vite, et les réglages qui la ménagent.</p>
+        <div class="chips">
+          <span class="chip">Réglages du téléphone</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les autres batteries</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">La batterie de ton téléphone est une <b>batterie lithium-ion</b>. Elle ne tombe pas en panne d'un coup : elle perd un peu de <b>capacité</b> (la quantité d'énergie qu'elle peut stocker) à chaque charge et avec le temps. C'est normal et inévitable, mais on peut ralentir le phénomène.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Des ions qui voyagent</h3>
+        <p>À la charge, des <b>ions lithium</b> passent du côté <b>+</b> (la cathode) au côté <b>−</b> (l'anode, souvent en graphite) ; à l'usage, ils font le chemin inverse. C'est ce va-et-vient qui stocke et rend l'énergie.</p>
+        <span class="pill ok">Le principe</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Quelques-uns restent coincés</h3>
+        <p>À chaque voyage, une petite partie du lithium est <b>piégée</b> dans une fine couche qui se forme sur l'anode et dans des réactions parasites. Moins d'ions disponibles = <b>moins d'autonomie</b>, et la résistance interne augmente.</p>
+        <span class="pill mid">Inévitable</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>La chaleur, ennemi n°1</h3>
+        <p>Au-dessus d'environ <b>30 °C</b>, l'usure s'accélère. Selon les tables de Battery University, une batterie stockée <b>pleine</b> pendant un an garde environ <b>80 %</b> de sa capacité à 25 °C, mais seulement <b>65 %</b> environ à <b>40 °C</b>.</p>
+        <span class="pill ko">À éviter</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Ni 100 %, ni 0 %</h3>
+        <p>Une batterie qui reste longtemps à <b>100 %</b> (tension élevée) ou qui descend souvent à <b>0 %</b> s'use plus vite. L'idéal : rester <b>entre 20 et 80 %</b> environ, avec des petites charges plutôt que des cycles complets.</p>
+        <span class="pill mid">Le bon réflexe</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Un cycle, c'est 100 % cumulés.</b> Un <b>cycle complet</b> = 100 % de batterie consommés, en une ou plusieurs fois : utiliser 50 % aujourd'hui et 50 % demain fait <b>un seul cycle</b>. Apple annonce <b>80 %</b> de capacité après <b>500 cycles</b> jusqu'à l'iPhone 14, et après <b>1 000 cycles</b> depuis l'iPhone 15, « dans des conditions idéales ».</span></li>
+        <li><span class="dot y">!</span><span><b>Pas d'effet mémoire.</b> Contrairement aux vieilles batteries au nickel, une batterie lithium-ion <b>n'a pas d'effet mémoire</b> : inutile de la vider complètement avant de la recharger. C'est même mauvais pour elle.</span></li>
+        <li><span class="dot r">❄</span><span><b>Ne pas charger dans le froid.</b> Sous <b>0 °C</b>, une batterie lithium-ion grand public ne devrait pas être chargée : du lithium métallique peut se déposer sur l'anode et l'abîmer pour de bon. Laisse le téléphone revenir à température ambiante.</span></li>
+        <li><span class="dot y">⚡</span><span><b>La charge rapide, avec modération.</b> Elle chauffe davantage la batterie, surtout au-delà de la moitié. Les téléphones ralentissent d'eux-mêmes la charge en approchant du plein : pas de quoi la bannir, mais une charge lente la nuit est plus douce.</span></li>
+        <li><span class="dot g">⌂</span><span><b>L'affaire des iPhone ralentis.</b> Fin <b>2017</b>, Apple reconnaît que des mises à jour d'iOS <b>brident</b> les iPhone (6, SE, 7…) à la batterie usée, pour éviter qu'ils s'éteignent d'un coup. Apple présente ses excuses et baisse le prix du remplacement de batterie. En <b>février 2020</b>, Apple accepte de payer <b>25 millions d'euros</b> d'amende à la DGCCRF pour <b>pratique commerciale trompeuse par omission</b>. Depuis, l'état de la batterie s'affiche dans les Réglages.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe dans la batterie, charge après charge, et pourquoi la capacité baisse.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>La charge</h3></div>
+        <div class="chemin">Chargeur › Côté + › Côté −</div>
+        <p>Le chargeur pousse les <b>ions lithium</b> du côté + vers le côté −, où ils se rangent dans le graphite. Plus il y en a de ce côté, plus la batterie est pleine.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>L'utilisation</h3></div>
+        <div class="chemin">Côté − › Côté + › Énergie</div>
+        <p>Quand tu utilises le téléphone, les ions repartent vers le côté + et libèrent leur énergie sous forme de courant électrique.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>L'usure</h3></div>
+        <div class="chemin">Voyages › Ions piégés › Capacité ↓</div>
+        <p>À chaque aller-retour, un peu de lithium reste <b>piégé</b> et les matériaux s'abîment légèrement. La chaleur, une charge maintenue à 100 % et les décharges profondes <b>accélèrent</b> ces réactions.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Les protections</h3></div>
+        <div class="chemin">Réglages › Batterie › Recharge</div>
+        <p><b>iPhone</b> : Réglages › Batterie › Recharge (selon le modèle : <b>recharge optimisée</b> ou <b>limite à 80 %</b>, et l'<b>état de la batterie</b>). <b>Android</b> : selon la marque, une option de <b>protection de la batterie</b> ou de <b>charge adaptative</b> limite ou retarde la charge complète.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Activer la recharge optimisée</h3></div>
+        <p>Le téléphone apprend tes habitudes et attend la dernière heure avant ton réveil pour passer au-dessus de 80 %.</p>
+        <div class="flow"><span>Réglages</span><i>→</i><span>Batterie</span><i>→</i><span>Recharge optimisée</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Limiter la charge à 80 %</h3></div>
+        <p>Sur les modèles qui le proposent, la batterie ne dépasse jamais 80 % : un peu moins d'autonomie chaque jour, mais une batterie qui vieillit moins vite.</p>
+        <div class="flow"><span>Réglages</span><i>→</i><span>Batterie</span><i>→</i><span>Limite 80 %</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Le garder au frais</h3></div>
+        <p>Pas de charge en plein soleil, sur le tableau de bord ou sous un oreiller ; enlève la coque si le téléphone chauffe en jouant ou en chargeant.</p>
+        <div class="tools"><span class="tool">Ombre</span><span class="tool">Sans coque</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Vérifier l'état de sa batterie</h3></div>
+        <p>La capacité maximale (et le nombre de cycles sur les modèles récents) s'affiche dans les Réglages. Sous 80 %, un changement de batterie redonne une seconde vie au téléphone.</p>
+        <div class="flow"><span>Réglages</span><i>→</i><span>Batterie</span><i>→</i><span>État</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Ranger un vieux téléphone</h3></div>
+        <p>Pour un téléphone qu'on n'utilise plus pendant des mois : le ranger vers 50 %, au frais, plutôt que plein ou vide.</p>
+        <div class="tools"><span class="tool">50 %</span><span class="tool">Au frais</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les autres batteries</h2></div>
+    <p class="lead">Le lithium-ion n'est pas la seule chimie de batterie, et chacune vieillit à sa façon.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Lithium-ion (cobalt)</h3><div class="cp"><b>Téléphones, ordinateurs</b><small>Très répandue</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Smartphones, tablettes, PC portables</span></div>
+        <p>Bon pour : beaucoup d'énergie dans peu de place ; sensible à la chaleur et au 100 %.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Lithium fer phosphate (LFP)</h3><div class="cp"><b>Voitures, batteries domestiques</b><small>En plein essor</small></div></div>
+        <div class="cm"><span class="lvl m">Voitures, stockage</span><span class="on">Voitures électriques, batteries solaires</span></div>
+        <p>Bon pour : beaucoup plus de cycles et plus sûre, mais plus lourde à capacité égale.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Nickel-hydrure métallique (NiMH)</h3><div class="cp"><b>Piles rechargeables</b><small>Ancienne</small></div></div>
+        <div class="cm"><span class="lvl m">Piles AA, AAA</span><span class="on">Télécommandes, manettes, jouets</span></div>
+        <p>Bon pour : remplacer des piles jetables ; se décharge plus vite toute seule.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Batterie à état solide</h3><div class="cp"><b>Électrolyte solide</b><small>En développement</small></div></div>
+        <div class="cm"><span class="lvl m">Prototypes</span><span class="on">Recherche, premiers objets</span></div>
+        <p>Bon pour : promet plus d'énergie et de sécurité ; pas encore dans nos téléphones.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>LE RÉFLEXE</b><span>active la recharge optimisée (ou la limite à 80 %), évite la chaleur, ne la laisse pas tomber à 0. Elle s'usera quand même, mais bien plus lentement.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°35 · Batterie · informations vérifiées le 26 novembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.apple.com/batteries/service-and-recycling/">Apple : service et recyclage des batteries (80 % à 500 ou 1 000 cycles selon l'iPhone)</a> · <a href="https://batteryuniversity.com/article/how-to-prolong-lithium-based-batteries">Battery University BU-808 : comment prolonger une batterie lithium-ion</a> · <a href="https://batteryuniversity.com/article/bu-410-charging-at-high-and-low-temperatures">Battery University BU-410 : charger par fortes chaleurs et par grand froid</a> · <a href="https://www.quechoisir.org/actualite-iphone-ralentis-25-millions-d-euros-d-amende-pour-apple-n75643/">Que Choisir : iPhone ralentis, 25 millions d'euros d'amende pour Apple</a> · <a href="https://techcrunch.com/2020/02/07/apple-fined-27-million-for-throttling-old-iphones-without-telling-users">TechCrunch : la DGCCRF inflige 25 M€ à Apple pour avoir bridé de vieux iPhone (07/02/2020)</a></span>
+  </footer>
+</main>
+</body>
+</html>

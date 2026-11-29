@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Data center · RepoPop</title>
+<meta name="description" content="Data center : c'est quoi et comment ça marche. Le cloud, c'est l'ordinateur de quelqu'un d'autre : des milliers de serveurs rangés en allées froides et chaudes, des batteries et des groupes électrogènes en secours, des copies de tes fichiers à plusieurs endroits. Chiffres clés (France, monde) et l'histoire du data center qui chauffe la piscine olympique de Saint-Denis.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°39 · Data center">
+<meta property="og:description" content="À quoi ressemble le cloud en vrai : dans un data center, ce qui se passe derrière tes photos en ligne. En français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-data-center.png">
+<meta property="og:url" content="https://repopop.github.io/decode/data-center/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Data center">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°39</div>
+        <h1>Le <span>data center</span></h1>
+        <p class="tag">Le cloud n'est pas dans le ciel : c'est un bâtiment rempli de serveurs. Ce qu'il y a dedans, comment il reste au frais et allumé, et ce que ça consomme.</p>
+        <div class="chips">
+          <span class="chip">Rien à installer</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un <b>data center</b> (centre de données) est un bâtiment rempli de <b>serveurs</b>, des ordinateurs sans écran qui tournent jour et nuit. Quand tu ranges tes photos « dans le cloud », regardes une série en streaming ou parles à une IA, tes données passent par ces bâtiments : <b>le cloud, c'est l'ordinateur de quelqu'un d'autre</b>.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>Des serveurs par milliers</h3>
+        <p>Les serveurs sont empilés dans des <b>armoires</b> (baies) alignées en <b>rangées</b>. Un grand data center en contient des milliers, voire des dizaines de milliers.</p>
+        <span class="pill ok">Le principe</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>Le cloud, c'est de la location</h3>
+        <p><b>Google, Amazon (AWS) et Microsoft (Azure)</b> louent une partie de leurs machines : stockage, calcul, sites web, IA. Tu ne vois jamais le serveur, mais il existe bien quelque part.</p>
+        <span class="pill ok">L'ordinateur d'un autre</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>Combien en France ?</h3>
+        <p>L'Ademe recensait <b>352 data centers actifs en France en 2024</b>, pour environ <b>10 TWh</b> d'électricité. L'Île-de-France en concentre la plus grande part (151 au 1er janvier 2026, environ <b>64 %</b> de la puissance installée).</p>
+        <span class="pill ok">Chiffres officiels</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>Ce que ça consomme</h3>
+        <p>Dans le monde, les data centers ont consommé environ <b>415 TWh en 2024</b>, soit <b>1,5 %</b> de l'électricité mondiale. L'Agence internationale de l'énergie prévoit un doublement d'ici 2030, surtout à cause de l'IA.</p>
+        <span class="pill mid">En forte hausse</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Tes fichiers sont copiés.</b> Les fournisseurs gardent plusieurs <b>copies</b> de tes données, souvent dans plusieurs salles ou plusieurs data centers : si un disque ou une machine tombe en panne, tes fichiers restent accessibles.</span></li>
+        <li><span class="dot y">!</span><span><b>Pas une sauvegarde magique.</b> Si <b>tu</b> supprimes un fichier, il est souvent supprimé partout (après un délai de corbeille). Pour tes photos importantes, garde aussi une copie chez toi (disque dur, NAS).</span></li>
+        <li><span class="dot y">⚡</span><span><b>La chaleur, le vrai défi.</b> Le refroidissement représente d'environ <b>7 %</b> (grands data centers efficaces) à plus de <b>30 %</b> de l'électricité consommée (AIE). D'où les allées froides et chaudes, et de plus en plus le refroidissement à l'eau pour les puces d'IA.</span></li>
+        <li><span class="dot g">♨</span><span><b>Une chaleur qui peut servir.</b> À Saint-Denis, le data center <b>PA10 d'Equinix</b> est raccordé au réseau de chaleur urbain : sa chaleur, fournie <b>gratuitement pendant 15 ans</b>, aide à chauffer le <b>Centre aquatique olympique</b> des Jeux de Paris 2024 (avec la biomasse et la géothermie).</span></li>
+        <li><span class="dot r">⚠</span><span><b>Un sujet local sensible.</b> Un data center consomme beaucoup à un seul endroit : le raccordement électrique peut prendre des années, et certains projets sont contestés par les habitants. En Île-de-France, la puissance pourrait passer de 1 GW (2025) à 6,5 voire 8 GW en 2040 (Institut Paris Région).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qu'on trouve derrière la porte d'un data center, de la salle des serveurs aux secours électriques.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Les salles de serveurs</h3></div>
+        <div class="chemin">Armoires › Rangées › Serveurs</div>
+        <p>Les serveurs sont vissés dans des <b>armoires</b> de 2 m de haut, alignées en longues <b>rangées</b>. Chaque serveur a ses voyants, ses disques et ses câbles réseau.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Allée froide, allée chaude</h3></div>
+        <div class="chemin">Clim › Air froid devant › Air chaud derrière</div>
+        <p>Les armoires se font face : la <b>clim</b> souffle de l'air froid dans l'allée <b>devant</b> les serveurs, qui rejettent l'air chaud <b>derrière</b>, dans l'allée chaude, où il est aspiré et refroidi. Les allées sont souvent fermées pour que les deux airs ne se mélangent pas.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Le secours électrique</h3></div>
+        <div class="chemin">Réseau › Batteries › Groupes électrogènes</div>
+        <p>Si le courant saute, des <b>onduleurs à batteries</b> prennent le relais tout de suite, le temps que les <b>groupes électrogènes</b> (au fioul ou au diesel) démarrent. Les serveurs ne s'arrêtent pas.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Relié au monde</h3></div>
+        <div class="chemin">Fibres optiques › Opérateurs › Internet</div>
+        <p>Plusieurs <b>fibres optiques</b> relient le bâtiment à Internet par des chemins différents. Le PA10 de Saint-Denis annonce une connexion à plus de <b>120 réseaux</b>.</p>
+        <figure class="shot"><img src="captures/equinix_pa10.webp" alt="La page officielle du data center Equinix PA10 (Saint-Denis) : énergie renouvelable, récupération de la chaleur et de l'eau, fibre optique vers plus de 120 réseaux." loading="lazy"><figcaption>La page officielle du data center Equinix PA10 (Saint-Denis) : énergie renouvelable, récupération de la chaleur et de l'eau, fibre optique vers plus de 120 réseaux.</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Tes photos en ligne</h3></div>
+        <p>Google Photos, iCloud, OneDrive : tes photos sont stockées en plusieurs exemplaires dans des data centers.</p>
+        <div class="tools"><span class="tool">Photos</span><span class="tool">Sauvegarde</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Streaming et jeux</h3></div>
+        <p>Chaque film, chaque musique et chaque partie en ligne part d'un serveur, souvent placé près de chez toi pour aller plus vite.</p>
+        <div class="flow"><span>Serveur</span><i>→</i><span>Fibre</span><i>→</i><span>Ton écran</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Les IA</h3></div>
+        <p>Quand tu poses une question à une IA, elle tourne sur des serveurs équipés de puces spécialisées, dans un data center.</p>
+        <div class="tools"><span class="tool">IA</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Sites et applis</h3></div>
+        <p>Les sites web, ta banque en ligne ou les applis de messagerie tournent sur des serveurs loués ou possédés par l'entreprise.</p>
+        <div class="flow"><span>Appli</span><i>→</i><span>Serveur</span><i>→</i><span>Réponse</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Garder une copie chez toi</h3></div>
+        <p>Le cloud est pratique, mais une copie locale (disque externe ou NAS) protège tes fichiers importants si tu perds l'accès à ton compte.</p>
+        <div class="flow"><span>Cloud</span><i>→</i><span>Disque ou NAS</span><i>→</i><span>Double sécurité</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Le grand data center n'est pas la seule façon de stocker et faire tourner des données.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Grand cloud public</h3><div class="cp"><b>Data centers géants loués à la demande</b><small>Payant (gratuit au début)</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">AWS, Microsoft Azure, Google Cloud</span></div>
+        <p>Bon pour : la plupart des sites, applis et IA.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Cloud européen</h3><div class="cp"><b>Data centers en Europe</b><small>Payant</small></div></div>
+        <div class="cm"><span class="lvl m">Europe</span><span class="on">OVHcloud, Scaleway…</span></div>
+        <p>Bon pour : garder ses données sous le droit européen.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Serveur maison (NAS)</h3><div class="cp"><b>Ton propre petit serveur</b><small>Achat du matériel</small></div></div>
+        <div class="cm"><span class="lvl m">Chez toi</span><span class="on">Synology, Nextcloud, Immich…</span></div>
+        <p>Bon pour : photos et fichiers 100 % chez toi.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Edge (près de toi)</h3><div class="cp"><b>Petits data centers en ville</b><small>Pour les entreprises</small></div></div>
+        <div class="cm"><span class="lvl m">Grandes villes</span><span class="on">Opérateurs, CDN</span></div>
+        <p>Bon pour : streaming et jeux avec peu de délai.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>le cloud, c'est l'ordinateur de quelqu'un d'autre, dans un vrai bâtiment : des milliers de serveurs gardés au frais et toujours alimentés. Pratique et fiable, mais garde une copie de tes fichiers les plus précieux.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°39 · Data center · informations et captures vérifiées le 26 novembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai">AIE : Energy and AI, la demande d'électricité des data centers (415 TWh, 1,5 % en 2024)</a> · <a href="https://www.vie-publique.fr/questions-reponses/297730-energie-environnement-ia-les-data-centers-en-sept-questions">Vie publique : les data centers en sept questions (352 data centers en France, Ademe)</a> · <a href="https://www.banquedesterritoires.fr/linstitut-paris-region-alerte-sur-lexplosion-des-besoins-electriques-des-datacenters-franciliens">Banque des Territoires : les besoins électriques des data centers franciliens (Institut Paris Région, nov. 2026)</a> · <a href="https://www.equinix.com/fr/fr/data-centers/europe-colocation/france-colocation/paris-data-centers/pa10">Equinix : le data center PA10 de Saint-Denis</a> · <a href="https://www.lemondeinformatique.fr/actualites/lire-un-datacenter-integre-au-reseau-de-chaleur-urbain-de-saint-denis-88648.html">Le Monde Informatique : un datacenter intégré au réseau de chaleur urbain de Saint-Denis</a> · <a href="https://datacenterknowledge.com/sustainability/paris-2024-excess-data-center-heat-used-to-warm-olympic-swimming-pools">Data Center Knowledge : Paris 2024, la chaleur d'un data center pour les bassins olympiques</a> · <a href="https://www.vertiv.com/fr-emea/insights/articles/educational-articles/data-center-containment-strategies-for-high-density-environments/">Vertiv : allées chaudes et allées froides</a></span>
+  </footer>
+</main>
+</body>
+</html>

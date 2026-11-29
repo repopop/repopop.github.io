@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Localiser un appareil éteint · RepoPop</title>
+<meta name="description" content="Le réseau Localiser d'Apple (et Find Hub de Google sur Android) expliqué simplement : comment un AirTag ou un iPhone hors ligne, voire éteint, se fait retrouver grâce aux appareils des passants, pourquoi c'est chiffré, quels réglages vérifier et comment partager la position d'une valise avec une compagnie aérienne.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°40 · Localiser un appareil éteint">
+<meta property="og:description" content="AirTag, iPhone éteint ou hors ligne : comment le réseau Localiser se sert des téléphones des autres, en restant chiffré. En français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-localiser-reseau.png">
+<meta property="og:url" content="https://repopop.github.io/decode/localiser-reseau/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Localiser un appareil éteint">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°40</div>
+        <h1>Localiser un appareil <span>éteint</span></h1>
+        <p class="tag">Un AirTag n'a ni GPS ni réseau. Il se fait retrouver grâce aux téléphones des passants, qui relaient sa position de façon chiffrée : ni Apple ni le passant ne savent où il est, seul son propriétaire peut la lire.</p>
+        <div class="chips">
+          <span class="chip">Réseau Localiser (Apple) · Find Hub (Google)</span>
+          <span class="chip">Gratuit, déjà dans ton téléphone</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Le <b>réseau Localiser</b> (Find My en anglais) est un réseau formé par des <b>centaines de millions</b> d'iPhone, d'iPad et de Mac. Chacun peut servir de <b>relais</b> : il capte en Bluetooth un AirTag ou un appareil Apple perdu à proximité et renvoie sa position, chiffrée, à son propriétaire. Google a le même principe sur Android avec le réseau <b>Find Hub</b>.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Pas de GPS dans un AirTag</h3>
+        <p>Un AirTag n'a <b>ni GPS ni carte SIM</b>. Il émet simplement un petit signal <b>Bluetooth</b> que les appareils proches peuvent capter.</p>
+        <span class="pill mid">Le principe</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Les passants servent de relais</h3>
+        <p>Un iPhone qui passe à côté ajoute <b>sa propre position</b> au signal capté et l'envoie à Apple, automatiquement, sans que son propriétaire ait rien à faire.</p>
+        <span class="pill ok">Automatique</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5z"/></svg></span>
+        <h3>Chiffré de bout en bout</h3>
+        <p>La position est <b>chiffrée</b> avec une clé que seul le propriétaire possède : <b>ni Apple ni le passant</b> ne savent où est l'objet. Les identifiants Bluetooth changent régulièrement pour éviter le pistage.</p>
+        <span class="pill ok">Privé</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Même un iPhone éteint</h3>
+        <p>Sur <b>iPhone 11 et plus récents</b> (iOS 15 ou plus), le réseau peut localiser l'iPhone <b>jusqu'à 24 heures</b> après son extinction, et quelques heures en réserve d'énergie quand la batterie est vide.</p>
+        <span class="pill mid">Sous conditions</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>C'est activé par défaut.</b> Sur iPhone, le <b>Réseau Localiser</b> est activé dès que <b>Localiser mon iPhone</b> l'est. Sur Android 9 ou plus, Find Hub participe au réseau par défaut (un code de verrouillage est nécessaire pour chiffrer les positions).</span></li>
+        <li><span class="dot y">!</span><span><b>Il faut des passants.</b> Le réseau ne fonctionne que si un appareil compatible passe <b>à portée Bluetooth</b> (quelques mètres à quelques dizaines de mètres). En pleine campagne, la position peut rester longtemps sans mise à jour.</span></li>
+        <li><span class="dot g">✈</span><span><b>Partage avec les compagnies aériennes.</b> Depuis iOS 18.2 (fin 2024), <b>Partager la position de l'objet</b> crée un lien temporaire (7 jours au plus) que tu peux envoyer au service bagages. Plus de 30 compagnies l'acceptent, dont <b>Air France</b> et <b>KLM</b>.</span></li>
+        <li><span class="dot y">↻</span><span><b>Éteint : seulement les iPhone récents.</b> La localisation après extinction demande un <b>iPhone 11 ou plus récent</b> (hors iPhone SE et modèles « e ») sous iOS 15 ou plus, avec le Réseau Localiser activé.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Un AirTag n'est pas fait pour suivre quelqu'un.</b> iPhone et Android préviennent quand un traceur inconnu se déplace avec toi, et un AirTag séparé de son propriétaire finit par sonner. Suivre une personne à son insu est illégal.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le principe en 4 étapes : du petit signal Bluetooth à la position sur ta carte.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>L'objet perdu émet un signal</h3></div>
+        <div class="chemin">AirTag ou iPhone › Signal Bluetooth › Identifiant qui change</div>
+        <p>L'AirTag (ou l'iPhone hors ligne) envoie régulièrement un petit signal Bluetooth basse consommation. Il contient une <b>clé publique</b> qui change régulièrement : impossible de le reconnaître d'un jour à l'autre.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Un appareil inconnu le capte</h3></div>
+        <div class="chemin">iPhone d'un passant › Capte le signal › Ajoute sa position</div>
+        <p>N'importe quel iPhone, iPad ou Mac avec le Réseau Localiser activé qui passe à proximité capte ce signal et y joint <b>sa propre position</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>La position est chiffrée</h3></div>
+        <div class="chemin">Chiffrement › Envoi à Apple › Illisible pour Apple</div>
+        <p>Le passant chiffre sa position avec la clé publique de l'objet, puis l'envoie aux serveurs d'Apple. Apple stocke un message <b>qu'il ne peut pas lire</b>, et le passant n'est jamais prévenu.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Toi seul la déchiffres</h3></div>
+        <div class="chemin">App Localiser › Clé privée › Position sur la carte</div>
+        <p>Ton iPhone possède la <b>clé privée</b> correspondante : l'app Localiser récupère les messages, les déchiffre et affiche la position de ton objet sur la carte.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Valise perdue à l'aéroport</h3></div>
+        <p>Un AirTag dans la valise : tu vois où elle est, et tu peux partager sa position avec le service bagages de la compagnie.</p>
+        <div class="flow"><span>AirTag</span><i>→</i><span>Partager la position</span><i>→</i><span>Service bagages</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Clés égarées</h3></div>
+        <p>Fais sonner l'AirTag, ou suis la flèche de la recherche précise quand tu es tout près.</p>
+        <div class="tools"><span class="tool">AirTag</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>iPhone perdu et éteint</h3></div>
+        <p>Même éteint, un iPhone récent peut se faire repérer par le réseau pendant environ 24 heures.</p>
+        <div class="flow"><span>iPhone éteint</span><i>→</i><span>Passants</span><i>→</i><span>Position</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Vélo ou trottinette volés</h3></div>
+        <p>Un traceur caché aide à retrouver l'emplacement à transmettre à la police (ne jamais intervenir seul).</p>
+        <div class="tools"><span class="tool">Traceur</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Écouteurs oubliés</h3></div>
+        <p>AirPods et écouteurs compatibles Find Hub apparaissent aussi sur la carte quand ils sont hors de portée.</p>
+        <div class="tools"><span class="tool">AirPods</span><span class="tool">Pixel Buds</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Apple n'est pas seul : Google, Samsung et quelques marques de traceurs ont leur propre réseau de relais.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Réseau Localiser (Apple)</h3><div class="cp"><b>AirTag, iPhone, iPad, Mac, accessoires compatibles</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">iPhone, iPad, Mac</span></div>
+        <p>Bon pour : le réseau le plus dense : des centaines de millions d'appareils Apple servent de relais.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Find Hub (Google)</h3><div class="cp"><b>Téléphones Android, traceurs et écouteurs compatibles</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">Android 9 ou plus</span></div>
+        <p>Bon pour : les utilisateurs Android : même principe, positions chiffrées de bout en bout (ex. Pixel Tag, Chipolo, Pebblebee).</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>SmartThings Find (Samsung)</h3><div class="cp"><b>Galaxy, Galaxy SmartTag</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Proche</span><span class="on">Samsung Galaxy</span></div>
+        <p>Bon pour : les appareils Samsung, qui servent de relais entre eux.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Tile</h3><div class="cp"><b>Traceurs Tile</b><small>Gratuit (options payantes)</small></div></div>
+        <div class="cm"><span class="lvl m">Proche</span><span class="on">Android, iOS</span></div>
+        <p>Bon pour : un traceur qui marche sur les deux systèmes, avec un réseau plus petit.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>COMPAGNIES AÉRIENNES (2024)</b><span>En novembre 2024, Apple lance « Partager la position de l'objet » (iOS 18.2) et annonce des partenariats avec des compagnies aériennes. En janvier 2026, 36 compagnies l'acceptent, dont Air France, KLM, Lufthansa, British Airways et Delta : le service bagages ouvre ton lien et voit où se trouve ta valise.</span></li>
+        <li><b>AIRTAG 2 (2026)</b><span>En janvier 2026, Apple sort un nouvel AirTag avec une portée Bluetooth plus longue, une recherche précise étendue et un haut-parleur 50 % plus fort, au même prix que le premier (29 $ pièce aux États-Unis).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°40 · Localiser un appareil éteint · informations vérifiées le 26 novembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://support.apple.com/guide/security/sec6cbc80fd0/web">Apple : sécurité du réseau Localiser (guide de sécurité des plateformes)</a> · <a href="https://www.apple.com/legal/privacy/data/en/find-my/">Apple : Localiser et confidentialité</a> · <a href="https://www.apple.com/fr/newsroom/2024/11/apples-find-my-enables-sharing-location-of-lost-items-with-third-parties/">Apple Newsroom : partager la position d'objets perdus avec des tiers (11 novembre 2024)</a> · <a href="https://www.macrumors.com/2026/01/12/iphone-airtag-bag-tracking-airlines-list">MacRumors : les 36 compagnies qui acceptent Partager la position de l'objet (janvier 2026)</a> · <a href="https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/">Apple Newsroom : le nouvel AirTag (janvier 2026)</a> · <a href="https://support.google.com/android/answer/14796936">Google : comment Find Hub protège tes données</a> · <a href="https://www.engadget.com/2247577/how-to-find-iphone-when-off/">Engadget : retrouver un iPhone éteint</a></span>
+  </footer>
+</main>
+</body>
+</html>

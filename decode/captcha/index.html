@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · CAPTCHA · RepoPop</title>
+<meta name="description" content="CAPTCHA et reCAPTCHA de Google : comment marche la case « Je ne suis pas un robot », la note de confiance (souris, cookies, navigateur, appareil), les images de feux rouges et de passages piétons, leur usage pour entraîner l'IA, l'histoire des mots tordus qui ont numérisé les archives du New York Times, et les alternatives (Cloudflare Turnstile, hCaptcha, Friendly Captcha).">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°34 · CAPTCHA">
+<meta property="og:description" content="« Je ne suis pas un robot » : ce que cache vraiment la case. En français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-captcha.png">
+<meta property="og:url" content="https://repopop.github.io/decode/captcha/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de CAPTCHA">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°34</div>
+        <h1>Le <span>CAPTCHA</span></h1>
+        <p class="tag">Cocher « Je ne suis pas un robot », ce n'est pas le test : tout se joue avant ton clic. Comment reCAPTCHA te juge, à quoi servent les images de feux rouges, et quelles alternatives respectent mieux ta vie privée.</p>
+        <div class="chips">
+          <span class="chip">reCAPTCHA · Turnstile · hCaptcha</span>
+          <span class="chip">Gratuit</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>reCAPTCHA et ses alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un <b>CAPTCHA</b> (« test de Turing public et automatique pour distinguer les ordinateurs des humains ») est un petit contrôle qui bloque les <b>robots</b> : création de faux comptes, spam, achat de billets en masse. Le plus répandu est <b>reCAPTCHA</b>, de <b>Google</b>, présent sur des millions de sites. Sa case « Je ne suis pas un robot » cache une <b>analyse de ton comportement</b>.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Le clic n'est pas le test</h3>
+        <p>Avant même ton clic, reCAPTCHA observe la façon dont ta <b>souris</b> approche de la case, tes <b>cookies Google</b>, ton <b>navigateur</b> et ton <b>appareil</b>.</p>
+        <span class="pill mid">Tout se joue avant</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Une note de confiance</h3>
+        <p>Il en tire une <b>note</b> : haute, la case passe au vert ; basse, il te demande de trouver des <b>feux rouges</b> ou des <b>passages piétons</b>. La version 3 ne montre même plus de case : elle note chaque visite en silence.</p>
+        <span class="pill mid">Note haute ou basse</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Des images qui servent à l'IA</h3>
+        <p>Google l'a écrit sur le site de reCAPTCHA (2019) : le temps passé à résoudre des CAPTCHA sert à <b>annoter des images</b> et à <b>construire des jeux de données</b> pour l'apprentissage automatique, notamment pour améliorer les cartes.</p>
+        <span class="pill mid">Ton aide, gratuite</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Les robots ont rattrapé les humains</h3>
+        <p>En 2024, des chercheurs de l'<b>ETH Zurich</b> ont résolu <b>100 %</b> des tests d'images de reCAPTCHA v2 avec une IA. La protection repose donc surtout sur l'analyse du comportement, pas sur les images.</p>
+        <span class="pill ok">Les images ne suffisent plus</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">📰</span><span><b>Les mots tordus ont numérisé des journaux et des livres.</b> Le premier reCAPTCHA (université Carnegie Mellon, 2007) montrait <b>deux mots</b> : un mot témoin dont la réponse était connue, et un mot tiré d'une page scannée que l'ordinateur n'arrivait pas à lire. En les tapant, les internautes ont transcrit les archives du <b>New York Times</b> (depuis 1851). Google a racheté reCAPTCHA le <b>16 septembre 2009</b> pour Google Books et Google News Archive. Ensuite sont venus les numéros de maison de Street View (2012).</span></li>
+        <li><span class="dot y">!</span><span><b>Plus d'images avec un VPN ou en navigation privée.</b> Sans cookies Google et avec une adresse IP partagée, reCAPTCHA a moins d'indices : la note baisse et les images arrivent plus souvent. Ce n'est pas une punition, c'est le manque d'historique.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Faux CAPTCHA : ne colle jamais une commande.</b> Des pages piégées imitent la case « Je ne suis pas un robot » puis demandent d'appuyer sur <b>Windows + R</b> et de coller un texte. C'est une <b>arnaque</b> qui installe un logiciel malveillant : un vrai CAPTCHA ne demande jamais ça.</span></li>
+        <li><span class="dot y">%</span><span><b>Une étude très critique, à prendre avec recul.</b> Des chercheurs de l'université de Californie à Irvine (« Dazed &amp; Confused », 2023) <b>estiment</b> à 819 millions d'heures le temps passé sur reCAPTCHA v2 et jugent qu'il sert surtout à collecter des données. Ce sont des <b>estimations</b>, discutées, pas des chiffres publiés par Google.</span></li>
+        <li><span class="dot g">✓</span><span><b>Accessibilité.</b> Les CAPTCHA à images posent problème aux personnes malvoyantes : la plupart proposent une version <b>audio</b> (icône casque), et les solutions sans énigme (comme Turnstile) évitent le problème.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe entre l'ouverture de la page et la petite coche verte.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>La page charge reCAPTCHA</h3></div>
+        <div class="chemin">Page du site › Script Google › Observation</div>
+        <p>Dès l'ouverture, un script de Google regarde ton <b>navigateur</b>, ton <b>appareil</b>, tes <b>cookies Google</b> et ta façon de bouger dans la page.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Tu approches de la case</h3></div>
+        <div class="chemin">Souris › Trajectoire › Clic</div>
+        <p>Un humain bouge la souris en <b>courbes hésitantes</b> ; un robot simple va <b>tout droit</b> ou clique sans bouger. Ce n'est qu'un indice parmi d'autres.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Google calcule une note</h3></div>
+        <div class="chemin">Indices › Note de confiance › Décision</div>
+        <p>Tous les indices partent chez Google, qui renvoie une <b>note</b>. La version 3 donne directement une note de 0 à 1 au site, sans rien te montrer.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Case verte ou images</h3></div>
+        <div class="chemin">Note haute → ✓ › Note basse → images › Réponses → données</div>
+        <p>Note haute : la case passe au <b>vert</b>. Note basse : il faut cocher les <b>feux rouges</b> ou les <b>passages piétons</b> ; tes réponses étiquettent des images.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Comprendre pourquoi tu as des images</h3></div>
+        <p>VPN, navigation privée, cookies effacés : moins d'indices, donc une note plus basse et plus de feux rouges.</p>
+        <div class="flow"><span>Peu d'indices</span><i>→</i><span>Note basse</span><i>→</i><span>Images</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Protéger ta vie privée</h3></div>
+        <p>Sur ton propre site, préfère une solution qui collecte peu de données (Turnstile, Friendly Captcha).</p>
+        <div class="tools"><span class="tool">Turnstile</span><span class="tool">Friendly Captcha</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Repérer un faux CAPTCHA</h3></div>
+        <p>Une case qui te demande de coller une commande ou d'ouvrir Windows + R est une arnaque.</p>
+        <div class="flow"><span>Case piégée</span><i>→</i><span>Windows + R</span><i>→</i><span>Ferme la page</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Rendre ton site accessible</h3></div>
+        <p>Évite les énigmes d'images : une vérification invisible ne bloque pas les personnes malvoyantes.</p>
+        <div class="tools"><span class="tool">Sans énigme</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Raconter l'histoire</h3></div>
+        <p>Les mots tordus de reCAPTCHA ont aidé à numériser les archives du New York Times depuis 1851.</p>
+        <div class="tools"><span class="tool">reCAPTCHA v1</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>reCAPTCHA et ses alternatives</h2></div>
+    <p class="lead">Même but (bloquer les robots), mais pas la même quantité de données collectées.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>reCAPTCHA (Google)</h3><div class="cp"><b>Case, images ou note invisible</b><small>Gratuit (quota)</small></div></div>
+        <div class="cm"><span class="lvl m">Cookies Google</span><span class="on">Web, applis</span></div>
+        <p>Bon pour : les sites déjà dans l'écosystème Google.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Cloudflare Turnstile</h3><div class="cp"><b>Vérification sans énigme</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Sans images</span><span class="on">Web</span></div>
+        <p>Bon pour : un site simple qui veut éviter les feux rouges.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>hCaptcha</h3><div class="cp"><b>Images ou vérification passive</b><small>Gratuit / payant</small></div></div>
+        <div class="cm"><span class="lvl y">Axé vie privée</span><span class="on">Web, applis</span></div>
+        <p>Bon pour : remplacer reCAPTCHA (Wikimedia l'a adopté en 2026).</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Friendly Captcha</h3><div class="cp"><b>Calcul fait par l'appareil</b><small>Gratuit / payant</small></div></div>
+        <div class="cm"><span class="lvl y">Société européenne</span><span class="on">Web</span></div>
+        <p>Bon pour : les sites européens soucieux du RGPD.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>UTILISATEUR</b><span>des images à répétition = peu d'indices sur toi (VPN, cookies effacés), pas un bug.</span></li>
+        <li><b>SITE</b><span>une alternative sans énigme protège aussi bien et collecte moins de données.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°34 · CAPTCHA · informations vérifiées le 26 novembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://googleblog.blogspot.com/2009/09/teaching-computers-to-read-google.html">Google : Teaching computers to read: Google acquires reCAPTCHA (16 septembre 2009)</a> · <a href="https://web.archive.org/web/20191231212429/https://www.google.com/recaptcha/intro/v3.html">Site reCAPTCHA de Google (archive de 2019), section « Creation of Value »</a> · <a href="https://www.science.org/doi/10.1126/science.1160379">von Ahn et al., « reCAPTCHA: Human-Based Character Recognition via Web Security Measures », Science, 2008</a> · <a href="https://www.npr.org/2008/08/14/93605988/web-security-words-help-digitize-old-books">NPR : Web Security Words Help Digitize Old Books (2008)</a> · <a href="https://www.cloudflare.com/learning/bots/how-captchas-work/">Cloudflare : comment fonctionnent les CAPTCHA</a> · <a href="https://www.mediawiki.org/wiki/Problems_with_Wikimedia%27s_old_CAPTCHA_implementation">MediaWiki : hCaptcha déployé sur les wikis Wikimedia (2026)</a> · <a href="https://arxiv.org/abs/2409.08831">ETH Zurich (Plesner, Vontobel, Wattenhofer) : Breaking reCAPTCHAv2 (2024)</a> · <a href="https://arxiv.org/abs/2311.10911">UC Irvine (Searles, Prapty, Tsudik) : Dazed &amp; Confused, étude de reCAPTCHAv2</a> · <a href="https://techcrunch.com/2012/03/29/google-now-using-recaptcha-to-decode-street-view-addresses/">TechCrunch : Google utilise reCAPTCHA pour lire les numéros de Street View (2012)</a> · <a href="https://www.flickr.com/photos/wufoo/3683064794/">Image de l'ancien reCAPTCHA : The Wufoo Team, Flickr, licence CC BY 2.0</a></span>
+  </footer>
+</main>
+</body>
+</html>
