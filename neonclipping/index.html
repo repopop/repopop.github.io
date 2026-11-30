@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · NeonClipping</title>
+<meta name="description" content="NeonClipping expliqué simplement : comment il repère les meilleurs moments d'une vidéo, l'installation sur Windows, Mac et Linux, ce qu'il faut savoir avant de commencer, 5 usages, note de confiance et comparatif avec OpusClip, les clippers auto-hébergés et le montage à la main.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°60 · NeonClipping">
+<meta property="og:description" content="Installation, fonctionnement, limites, 5 usages, note de confiance et comparatif avec OpusClip, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/neonclipping.png">
+<meta property="og:url" content="https://repopop.github.io/neonclipping/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de NeonClipping">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°60</div>
+        <h1>Neon<span>Clipping</span></h1>
+        <p class="tag">Un logiciel gratuit et open source qui transforme une longue vidéo YouTube, un live Twitch ou Kick en shorts verticaux sous-titrés, directement sur ton PC. Le mode d'emploi en français, avec les réglages, les limites et le comparatif avec OpusClip.</p>
+        <div class="chips">
+          <span class="chip">★ 3 000+ étoiles</span>
+          <span class="chip">Version 1.1.0</span>
+          <span class="chip">Gratuit · licence AGPL-3.0</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">NeonClipping est une application qui tourne <b>sur ton ordinateur</b> et s'ouvre dans ton navigateur (adresse locale 127.0.0.1:8770). Tu colles un lien YouTube, Twitch ou Kick, ou tu déposes ton propre MP4. En mode rapide, il ne télécharge d'abord <b>que le son</b> : il repère les pics de volume et les voix qui montent, récupère la transcription (sous-titres de YouTube, ou un modèle Whisper sur ton PC), puis une petite IA locale (Ollama) lit les meilleurs passages, leur donne une note, un titre et une accroche, et coupe sur les fins de phrases. Il ne télécharge ensuite <b>que les passages choisis</b> et les rend en 1080 × 1920 avec les sous-titres incrustés. Pas de compte, pas d'abonnement, rien n'est envoyé en ligne par défaut.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Windows : l'installation en un clic</h3>
+        <p>Télécharge NeonClipping-Setup.bat depuis le site du projet ou la page Releases du dépôt, puis double-clique dessus. Il vérifie ton PC, installe Python et FFmpeg s'il le faut, crée un raccourci sur le Bureau et ouvre l'application.</p>
+        <span class="pill ok">Le plus simple</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Mac et Linux : install.sh</h3>
+        <p>Le script install.sh choisit une version de Python compatible (3.10 à 3.13). L'auteur précise qu'il n'a pas encore essayé l'installeur sur un vrai Mac : signale-lui un éventuel souci avec le bouton « Report a problem ».</p>
+        <span class="pill mid">Encore jeune</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>L'IA locale (recommandée)</h3>
+        <p>Installe Ollama puis le modèle llama3.2:3b pour les titres, les accroches et les notes des moments. Sans elle, les clips sont choisis seulement au son et à l'image. Une carte graphique NVIDIA accélère l'export et la transcription, mais n'est pas obligatoire.</p>
+        <span class="pill ok">Gratuit</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot g">€</span><span><b>Gratuit et open source.</b> Licence AGPL-3.0 depuis le 24 novembre 2026 (les versions plus anciennes restent sous MIT). Pas de compte, pas de crédits, rien de bloqué derrière un don. Créé par Ajay K Meena, réalisateur, chef opérateur et formateur DaVinci Resolve à Jaipur (Inde).</span></li>
+        <li><span class="dot g">🔒</span><span><b>Tes vidéos restent chez toi.</b> Le traitement et la bibliothèque de clips sont sur ton PC, le serveur n'écoute que ton ordinateur (127.0.0.1). Seuls les services que tu choisis sont contactés : le téléchargement depuis YouTube, Twitch ou Kick, l'IA dans le cloud (Groq, OpenRouter, Gemini, OpenAI) si tu l'actives, et la publication directe si tu la configures.</span></li>
+        <li><span class="dot y">⏱</span><span><b>« Deux minutes » :</b> c'est la mesure de l'auteur, sur sa machine (carte RTX 2060) : 97 secondes pour un live YouTube de 85 minutes, 136 secondes pour un replay Twitch de 3 heures sans sous-titres. Le temps dépend de ta connexion et de ton processeur.</span></li>
+        <li><span class="dot y">!</span><span><b>Il ne voit pas l'écran.</b> Les moments sont choisis au son, à la transcription et à quelques indices d'image simples : il trouve les passages forts et drôles, pas forcément « viraux ». Relis chaque clip avant de le publier. Tes notes (étoiles) l'aident à mieux viser.</span></li>
+        <li><span class="dot y">⚙</span><span><b>Publication directe :</b> envoyer un clip sur YouTube, Instagram ou TikTok depuis l'appli demande de créer ses propres identifiants de développeur sur chaque plateforme. Le plus simple reste de télécharger le MP4 et de le publier toi-même.</span></li>
+        <li><span class="dot r">⚖</span><span><b>Droits d'auteur :</b> découpe tes propres vidéos ou celles dont tu as l'accord du créateur. Republier les vidéos d'un autre sans autorisation peut faire retirer tes clips ou bloquer ton compte. Je ne suis pas juriste : renseigne-toi sur les règles de chaque plateforme.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « près de 3 000 étoiles » = 2 984 étoiles le 28/11/2026 (API GitHub), pour un dépôt créé le 19/11/2026. La capture de l'écran des résultats vient du README officiel.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Clipper ton live de la veille</h3></div>
+        <p>Colle le lien de ton replay Twitch ou YouTube : il repère les moments où ça s'emballe et te sort les meilleurs passages en vertical, prêts pour TikTok, Reels et Shorts.</p>
+        <div class="flow"><span>Lien du live</span><i>→</i><span>Pics repérés</span><i>→</i><span>Clips 9:16</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Clipper pendant le live</h3></div>
+        <p>Le panneau « Live clipping » enregistre ton stream en cours et coupe un clip à chaque pic de messages dans le chat, environ 24 secondes avant, car le chat réagit après le moment. Tu peux aussi piloter depuis ton téléphone, sur le même Wi-Fi, avec un code PIN.</p>
+        <div class="tools"><span class="tool">Live clipping</span><span class="tool">Pic du chat</span><span class="tool">Télécommande téléphone</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Gaming avec facecam</h3></div>
+        <p>11 mises en page (caméra au-dessus du jeu, en bulle ronde, dans un coin…) et un détecteur automatique de facecam : ta tête et ton jeu restent lisibles en vertical.</p>
+        <div class="tools"><span class="tool">Face + gameplay</span><span class="tool">Circle camera</span><span class="tool">Find my facecam</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Podcast ou interview en shorts</h3></div>
+        <p>Le mode « Dialogue » privilégie les passages qui racontent quelque chose, font rire ou apportent une idée. L'explorateur de transcription te permet de chercher une phrase et d'exporter juste ce passage.</p>
+        <div class="flow"><span>Transcription</span><i>→</i><span>Recherche</span><i>→</i><span>Export du passage</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Sous-titres pour tes vidéos</h3></div>
+        <p>5 styles de sous-titres (Néon, Impact, Clean, Hormozi, MrBeast), 52 langues, mots modifiables un par un, et export SRT ou WebVTT pour réutiliser les sous-titres ailleurs.</p>
+        <div class="tools"><span class="tool">5 styles</span><span class="tool">52 langues</span><span class="tool">SRT / WebVTT</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 6,8 sur 10" style="background:conic-gradient(#FF9F1C 0 68%,#E7E2F2 68% 100%)"><div>6,8<small>/10</small></div></div>
+        <div>
+          <h3>Très prometteur, mais tout jeune</h3>
+          <p>Un projet très actif et déjà très suivi, qui garde tes vidéos sur ton PC, mais qui n'a que quelques jours et repose sur un seul développeur.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Nouvelles fonctions presque chaque jour (notes de version du 21/11/2026), mise à jour automatique intégrée à l'appli, 187 contrôles automatiques réussis d'après le rapport de tests.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>2 984 étoiles et 198 copies (forks) en 9 jours, mais une seule personne derrière le code.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Traitement 100 % local, serveur limité à ton ordinateur ; rapport de problème envoyé seulement si tu appuies sur le bouton, avec les données sensibles retirées.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Gratuit, financé par des dons facultatifs ; passage en AGPL-3.0 avec licence commerciale possible auprès de l'auteur.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>1/5</span></div>
+          <div class="bar mid"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <p>Dépôt créé le 19/11/2026, installeur Mac pas encore testé sur un vrai Mac, mode « Deep » vérifié seulement sur une vidéo courte.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub, l'API GitHub, le README officiel et les pages de prix d'OpusClip le 28 novembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>NeonClipping</h3><div class="cp"><b>Gratuit</b><small>open source (AGPL-3.0)</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows, Mac, Linux</span></div>
+        <p>Bon pour : Streamers et gamers : lives Twitch et Kick, facecam, sans abonnement</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>OpusClip</h3><div class="cp"><b>15 à 29 $/mois</b><small>Starter 15 $, Pro 29 $ ; offre gratuite limitée</small></div></div>
+        <div class="cm"><span class="lvl m">Dans le cloud (leurs serveurs)</span><span class="on">Navigateur</span></div>
+        <p>Bon pour : Podcasts et interviews, sans rien installer ; crédits comptés à la minute de vidéo</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Clippers auto-hébergés (SupoClip, OpenShorts…)</h3><div class="cp"><b>Gratuit</b><small>open source</small></div></div>
+        <div class="cm"><span class="lvl y">Ton PC ou ton serveur</span><span class="on">Docker</span></div>
+        <p>Bon pour : Ceux qui ont déjà un serveur Docker (certains demandent une clé d'IA payante)</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Montage à la main (DaVinci Resolve, CapCut)</h3><div class="cp"><b>Gratuit</b><small>versions gratuites</small></div></div>
+        <div class="cm"><span class="lvl m">Sur ton PC</span><span class="on">Windows, Mac, Linux</span></div>
+        <p>Bon pour : Un contrôle total, au prix de longues heures de découpe</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>NEONCLIPPING</b><span>si tu streames ou que tu publies de longues vidéos, que tu as un PC correct et que tu veux des clips sans payer chaque mois.</span></li>
+        <li><b>OPUSCLIP</b><span>si tu ne veux rien installer et que tu acceptes de payer et d'envoyer tes vidéos sur leurs serveurs.</span></li>
+        <li><b>MONTAGE À LA MAIN</b><span>pour tes clips les plus importants, à peaufiner image par image.</span></li>
+      </ul>
+      <p class="warnline">Ne télécharge NeonClipping que depuis le dépôt officiel iamajmeena/neonclipping ou son site. Et ne republie que tes vidéos ou celles dont tu as l'accord.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/iamajmeena/neonclipping">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">iamajmeena/<wbr>neonclipping</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°60 · NeonClipping · informations vérifiées le 28 novembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/iamajmeena/neonclipping">dépôt GitHub iamajmeena/neonclipping (README, licence, notes de version)</a> · <a href="https://github.com/iamajmeena/neonclipping/blob/main/docs/neonclipping-ui.jpg">Capture de l'écran des résultats (docs/neonclipping-ui.jpg, README)</a> · <a href="https://iamajmeena.github.io/neonclipping/">Site officiel et installation Windows en un clic</a> · <a href="https://github.com/iamajmeena/neonclipping/blob/main/tests/REPORT.md">Rapport de tests du projet (tests/REPORT.md)</a> · <a href="https://www.castmagic.io/fr/blog/opus-clip-pricing">Castmagic : prix d'OpusClip vérifiés en août 2026</a> · <a href="https://www.eesel.ai/fr/blog/tarifs-opusclip">eesel AI : tarifs OpusClip en 2026</a></span>
+  </footer>
+</main>
+</body>
+</html>

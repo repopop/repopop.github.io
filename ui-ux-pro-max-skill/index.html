@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · UI UX Pro Max</title>
+<meta name="description" content="UI UX Pro Max expliqué simplement : comment il choisit un design selon ton secteur, l'installation sur Claude Code et les autres assistants, ce qu'il faut savoir avant (version Premium, Python, limites), 5 usages, note de confiance et comparatif avec la skill frontend-design d'Anthropic, v0 et Lovable.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°61 · UI UX Pro Max">
+<meta property="og:description" content="Installation, à savoir, 5 usages, note de confiance et comparatif, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/ui-ux-pro-max-skill.png">
+<meta property="og:url" content="https://repopop.github.io/ui-ux-pro-max-skill/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de UI UX Pro Max">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°61</div>
+        <h1>UI UX<span>Pro Max</span></h1>
+        <p class="tag">La skill open source qui donne un œil de designer à ton assistant de code IA : style, couleurs, polices et erreurs à éviter, choisis selon ton projet. Le mode d'emploi en français.</p>
+        <div class="chips">
+          <span class="chip">★ 155 000+ étoiles</span>
+          <span class="chip">Version 2.15.0</span>
+          <span class="chip">Gratuit · licence MIT</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">UI UX Pro Max n'est pas une IA de plus : c'est une <b>skill</b> (un ensemble de fiches et de petites bases de données) que ton assistant de code consulte <b>avant de dessiner une interface</b>. Tu demandes « une page pour mon salon de toilettage » : il cherche ton secteur parmi <b>194 types de produits</b>, choisit un style (80 au catalogue, dont 51 actifs), une palette, un duo de polices et une structure de page, liste les <b>erreurs à éviter</b> (par exemple les dégradés violets « typiques d'IA » pour une banque), puis code l'interface et la vérifie (contrastes, mobile, clavier). Elle se déclenche <b>toute seule</b> dès que tu parles d'interface.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Dans Claude Code</h3>
+        <p>En une commande, sans rien installer de global : npx ui-ux-pro-max-cli init --ai claude, lancée dans le dossier de ton projet (Node.js requis). Ou depuis la boutique de plugins : /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill puis /plugin install ui-ux-pro-max@ui-ux-pro-max-skill.</p>
+        <span class="pill ok">Le plus simple</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Avec un autre assistant</h3>
+        <p>Même commande en changeant --ai : cursor, windsurf, copilot, codex, gemini, kiro, roocode, continue, warp, amazonq… ou all pour tous d'un coup. Sur Kiro, Roo Code et KiloCode, elle s'appelle avec la commande /ui-ux-pro-max ; sur Trae, il faut passer en mode SOLO.</p>
+        <span class="pill ok">25+ assistants</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Python et l'assistant</h3>
+        <p>Il faut Python 3 sur ton PC (le moteur de recherche est en Python). Et l'assistant lui-même n'est pas toujours gratuit : Claude Code demande un abonnement Claude payant (ou une clé API), Cursor et Copilot ont leurs propres offres.</p>
+        <span class="pill mid">À prévoir</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot g">€</span><span><b>Gratuit et open source.</b> Licence MIT, dépôt créé le 30 novembre 2025 par l'équipe NextLevelBuilder. Les données (styles, palettes, polices, règles) sont de simples fichiers CSV, lisibles et modifiables.</span></li>
+        <li><span class="dot g">◉</span><span><b>Rien ne part sur Internet.</b> D'après le README, les scripts n'utilisent que la bibliothèque standard de Python, n'installent rien et ne font aucun appel réseau. Ton code part seulement vers l'IA que tu utilises déjà.</span></li>
+        <li><span class="dot y">$</span><span><b>Une version Premium existe :</b> elle ajoute identité de marque, logos, bannières, slides, icônes et génération d'images (détails et prix sur uupm.cc). La version gratuite de ce dépôt couvre tout ce qui est montré dans la vidéo.</span></li>
+        <li><span class="dot y">!</span><span><b>Des conseils, pas de la magie :</b> la skill guide ton assistant, elle ne réécrit pas ton appli toute seule. Pour changer le style d'un projet existant, le README donne un message type à copier (« retheme my existing app », style visé à préciser).</span></li>
+        <li><span class="dot y">?</span><span><b>Les chiffres bougent vite :</b> le site uupm.cc affiche encore d'anciens chiffres (57 styles, 95 palettes). Les chiffres à jour sont dans le README : 80 styles (51 actifs), 194 palettes, 74 duos de polices, 25 types de graphiques, 22 technologies.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « 155 000 étoiles » = 155 393 étoiles le 28/11/2026 (API GitHub), pour un dépôt créé le 30/11/2025. « Une commande » : vrai avec npx dans Claude Code. La démo du salon de toilettage est la page d'exemple du site officiel (uupm.cc/demo/pet-grooming) ; la page ne précise pas comment elle a été générée. Les versions « brutalisme », « verre dépoli » et « sombre » de la vidéo sont des illustrations RepoPop des styles du catalogue.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Faire une landing page qui ne sent pas l'IA</h3></div>
+        <p>Décris ton produit : la skill choisit la structure de page (34 modèles), le style, la palette et les polices adaptés à ton secteur, puis l'assistant code la page et la vérifie.</p>
+        <div class="flow"><span>Ton secteur</span><i>→</i><span>Design system</span><i>→</i><span>Page codée</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Changer le style d'une appli existante</h3></div>
+        <p>Demande « minimalisme suisse », « brutalisme » ou « mode sombre » : l'assistant reprend tes couleurs, polices et espacements composant par composant, sans toucher à la logique.</p>
+        <div class="tools"><span class="tool">Minimalism</span><span class="tool">Brutalism</span><span class="tool">Dark Mode</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Un tableau de bord lisible</h3></div>
+        <p>25 types de graphiques avec leurs règles : quel graphique pour quelle donnée, couleurs accessibles, légendes, tableaux de bord denses mais lisibles.</p>
+        <div class="flow"><span>Données</span><i>→</i><span>Bon graphique</span><i>→</i><span>Tableau de bord</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Une appli mobile ou de bureau</h3></div>
+        <p>Des consignes propres à 22 technologies : React, Next.js, Vue, Svelte, SwiftUI, Jetpack Compose, Flutter, React Native, WPF… Par défaut, HTML + Tailwind.</p>
+        <div class="tools"><span class="tool">SwiftUI</span><span class="tool">Flutter</span><span class="tool">React Native</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Relire une interface avant de la livrer</h3></div>
+        <p>La liste de contrôle finale : contraste du texte, focus clavier visible, pas d'emoji à la place des icônes, affichage du téléphone au grand écran, animations réduites si l'utilisateur le demande.</p>
+        <div class="flow"><span>Contrastes</span><i>→</i><span>Mobile</span><i>→</i><span>Accessibilité</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 8,8 sur 10" style="background:conic-gradient(#16C47F 0 88%,#E7E2F2 88% 100%)"><div>8,8<small>/10</small></div></div>
+        <div>
+          <h3>Très suivi, gratuit, encore jeune</h3>
+          <p>L'une des skills de design les plus étoilées de GitHub, mise à jour presque tous les jours, entièrement locale, mais qui a à peine un an et dont la version complète (marque, logos) est payante.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Version 2.15.0 publiée le 13 août 2026, modifications quasi quotidiennes (dernière le 27/11/2026), 309 commits.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>155 393 étoiles et 16 391 copies (forks) le 28/11/2026, des dizaines de reprises et d'adaptations pour d'autres assistants.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Des fichiers CSV et des scripts Python sur ton PC, sans aucun appel réseau d'après le README.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Gratuit, licence MIT, porté par NextLevelBuilder, qui vend une version Premium plus complète : modèle clair, la version gratuite n'est pas bridée.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Créé fin novembre 2025, déjà en version 2.15 ; 88 tickets et propositions ouverts. Les chiffres changent souvent d'une version à l'autre.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub, l'API GitHub, le README officiel et le site uupm.cc le 28 novembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>UI UX Pro Max</h3><div class="cp"><b>Gratuit</b><small>open source (MIT)</small></div></div>
+        <div class="cm"><span class="lvl y">Dans ton assistant (fichiers locaux)</span><span class="on">25+ assistants : Claude Code, Cursor, Copilot, Codex…</span></div>
+        <p>Bon pour : Un design adapté à ton secteur, avec les erreurs à éviter</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Skill frontend-design (Anthropic)</h3><div class="cp"><b>Gratuit</b><small>skill officielle</small></div></div>
+        <div class="cm"><span class="lvl y">Dans Claude Code ou claude.ai</span><span class="on">Claude</span></div>
+        <p>Bon pour : Des interfaces plus soignées, sans base de styles à choisir</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>v0 (Vercel)</h3><div class="cp"><b>0 à 30 $/mois</b><small>gratuit 7 messages/jour, Plus 30 $/utilisateur</small></div></div>
+        <div class="cm"><span class="lvl m">Cloud de Vercel</span><span class="on">Navigateur</span></div>
+        <p>Bon pour : Générer une interface en ligne, sans installer d'assistant</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Lovable</h3><div class="cp"><b>0 à 25 $/mois</b><small>gratuit 5 crédits/jour, Pro 25 $/mois</small></div></div>
+        <div class="cm"><span class="lvl m">Cloud de Lovable</span><span class="on">Navigateur</span></div>
+        <p>Bon pour : Une appli complète hébergée, pour qui ne code pas</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>UI UX PRO MAX</b><span>si tu codes déjà avec un assistant IA et que tu veux des interfaces qui ne ressemblent pas à toutes les autres.</span></li>
+        <li><b>FRONTEND-DESIGN</b><span>si tu es sur Claude et que tu veux juste un coup de pouce, sans catalogue de styles.</span></li>
+        <li><b>V0 OU LOVABLE</b><span>si tu préfères tout faire en ligne, sans éditeur de code, et que l'abonnement ne te gêne pas.</span></li>
+      </ul>
+      <p class="warnline">UI UX Pro Max est gratuit, mais il lui faut un assistant de code (Claude Code, Cursor, Copilot…), souvent payant, et Python 3. Un bon design ne remplace pas un vrai test : regarde ton site sur téléphone avant de le mettre en ligne.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">nextlevelbuilder/<wbr>ui-ux-pro-max-skill</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°61 · UI UX Pro Max · informations vérifiées le 28 novembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">dépôt GitHub nextlevelbuilder/ui-ux-pro-max-skill (README)</a> · <a href="https://uupm.cc">site officiel UI UX Pro Max</a> · <a href="https://uupm.cc/demo/pet-grooming">démo officielle « Pet Grooming » (capture de la vidéo)</a> · <a href="https://www.star-history.com/nextlevelbuilder/ui-ux-pro-max-skill">Star History : ui-ux-pro-max-skill</a> · <a href="https://github.com/anthropics/skills">skills officielles d'Anthropic (frontend-design)</a> · <a href="https://v0.app/docs/pricing">v0 : offres et prix</a> · <a href="https://lovable.dev/pricing">Lovable : offres et prix</a></span>
+  </footer>
+</main>
+</body>
+</html>

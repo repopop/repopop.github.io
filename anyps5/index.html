@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · AnyPS5</title>
+<meta name="description" content="AnyPS5 expliqué simplement : comment il transforme un jeu PS5 en programme PC, le convertisseur web, ce qu'il faut avant de commencer, le cadre légal, 5 usages, note de confiance et comparatif avec KytyPS5, les portages officiels et une PS5.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°58 · AnyPS5">
+<meta property="og:description" content="Fonctionnement, convertisseur web, cadre légal, sécurité, 5 usages, note de confiance et comparatif, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/anyps5.png">
+<meta property="og:url" content="https://repopop.github.io/anyps5/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de AnyPS5">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°58</div>
+        <h1>Any<span>PS5</span></h1>
+        <p class="tag">Un outil open source qui transforme un jeu PS5 en vrai programme Windows ou Linux, sans émulateur. Le mode d'emploi en français, avec le cadre légal, les risques et la polémique GitHub / Take-Two.</p>
+        <div class="chips">
+          <span class="chip">★ 63 000+ étoiles</span>
+          <span class="chip">Version 0.1.5</span>
+          <span class="chip">Gratuit · licence GPL-2.0</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">AnyPS5 n'est <b>pas un émulateur</b>. La PS5 et les PC utilisent la même famille de processeurs (x86-64) : l'outil prend le programme du jeu (un fichier <span class="k">ELF</span>), le <b>réécrit au format de Windows (.exe) ou de Linux</b> et le relie à des versions refaites des bibliothèques système de la PS5. Les shaders (le code graphique) sont recompilés en SPIR-V pour Vulkan. Résultat : le jeu tourne directement sur ton processeur, sans console simulée. <b>L'outil ne contient aucun jeu</b> et n'aide pas à en obtenir.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Le convertisseur web</h3>
+        <p>Sur boykopovar.github.io/AnyPS5 : tu glisses le ZIP ou le dossier du jeu, tu choisis Windows (.exe) ou Linux (.elf), et tu enregistres le résultat. La conversion se fait dans ton navigateur, les fichiers restent sur ton ordinateur. Limite : 256 Mo par application (exécutable et modules).</p>
+        <span class="pill ok">Le plus simple</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Le « relinker » en ligne de commande</h3>
+        <p>Pour les gros jeux : à télécharger dans les Releases officielles du dépôt (v0.1.5 du 11/11/2026). Sorties Windows, Linux, et macOS (relinker seul, sous Rosetta). Vérifie l'empreinte SHA-256 du fichier avant de l'ouvrir, comme l'explique la doc.</p>
+        <span class="pill mid">Pour les avancés</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Obtenir le jeu</h3>
+        <p>Impossible avec AnyPS5 : il lui faut un programme de jeu déjà extrait et déchiffré, avec ses dossiers sce_sys et sce_module. En pratique, cela suppose une PS5 modifiée (« jailbreak »), que l'outil ne fournit pas.</p>
+        <span class="pill no">Pas fourni</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot g">€</span><span><b>Gratuit et open source.</b> Licence GPL-2.0, code public sur GitHub (développeur boykopovar), projet créé le 3 août 2026. Indépendant de Sony : « PlayStation » et « PS5 » sont des marques de Sony Interactive Entertainment.</span></li>
+        <li><span class="dot r">⚖</span><span><b>Cadre légal :</b> le projet se présente comme un outil d'interopérabilité, de recherche et de préservation, et dit ne contenir aucun code, clé ni bibliothèque de Sony. Mais extraire et déchiffrer un jeu demande de contourner ses protections, ce que le droit français (Code de la propriété intellectuelle) interdit en principe, même pour un jeu acheté. Renseigne-toi avant : je ne suis pas juriste, et télécharger un jeu que tu ne possèdes pas reste du piratage.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Sécurité :</b> un jeu converti est un programme ordinaire, sans le « bac à sable » de la console : il peut lire et écrire tout ce que ton compte peut toucher. La doc conseille de le lancer avec un compte séparé, dans un conteneur ou une machine virtuelle. Et de faux dépôts « AnyPS5 » ont diffusé un logiciel voleur de mots de passe : ne télécharge que depuis github.com/boykopovar/AnyPS5.</span></li>
+        <li><span class="dot y">!</span><span><b>Très jeune :</b> version 0.1.x. Seule une poignée de jeux tournent bien (Minecraft, Animal Well ou Hollow Knight: Silksong étaient signalés jouables mi-octobre). Le site prévient que la conversion « ne garantit pas » qu'un jeu se lance. État jeu par jeu : discussions « Game bring-up » du dépôt.</span></li>
+        <li><span class="dot y">⚙</span><span><b>Ton PC :</b> le processeur doit avoir les instructions du processeur de la PS5 (AVX2, FMA, F16C, BMI1/2…). Sur un processeur Intel, coche « Convert AMD-specific instructions for Intel CPUs ». Sous Linux, il faut au moins glibc 2.38 (Ubuntu 24.04, Debian 13, Fedora 39 ou plus récents).</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « 62 000 étoiles » = 62 650 étoiles le 27/11/2026 (API GitHub). Le 26/11/2026, le compte X de GitHub (filiale de Microsoft) a célébré AnyPS5 et ses 58 000 étoiles en souhaitant un « Happy GTA VImas! », puis a effacé le post après des critiques. Deux jours plus tôt, une demande de retrait (DMCA) de Take-Two avait fait supprimer 3 007 dépôts liés à « Leonida », un portage PC non officiel de GTA 6 (sans rapport avec notre vidéo n°50 du même nom). AnyPS5, lui, n'a pas été visé. Le patron de Take-Two, Strauss Zelnick, a dit renforcer ses défenses techniques et juridiques contre l'ingénierie inverse par IA et les portages PC non officiels.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Jouer à une exclu sur PC</h3></div>
+        <p>Un fan a déjà sorti AstroHybrid, un portage PC non officiel d'Astro Bot (jeu de l'année 2024) construit avec AnyPS5 et KytyPS5, avec le DLSS. Il faut ta propre copie du jeu, extraite de ta console.</p>
+        <div class="flow"><span>Jeu extrait</span><i>→</i><span>AnyPS5</span><i>→</i><span>Lancement sur PC</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Jouer sous Linux</h3></div>
+        <p>Choisis « Linux .elf » dans le convertisseur : le jeu devient un programme Linux natif, sans Wine ni émulateur.</p>
+        <div class="tools"><span class="tool">Linux .elf</span><span class="tool">glibc 2.38+</span><span class="tool">Vulkan</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Retrouver un jeu indé PS5</h3></div>
+        <p>Les petits jeux 2D sont ceux qui marchent le mieux pour l'instant : Dreaming Sarah a été le premier jeu connu à tourner avec AnyPS5.</p>
+        <div class="flow"><span>Game bring-up</span><i>→</i><span>Convertir</span><i>→</i><span>Tester</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Convertir un homebrew</h3></div>
+        <p>Un programme homebrew PS5 avec ses bibliothèques à côté se convertit avec l'option --module-dir . du relinker.</p>
+        <div class="tools"><span class="tool">relinker</span><span class="tool">--module-dir .</span><span class="tool">--dry-run</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Suivre et aider le projet</h3></div>
+        <p>Les pages « Implementation progress » et « Progress history » montrent la part des fonctions système déjà refaites ; les retours de tests se postent dans les discussions du dépôt.</p>
+        <div class="flow"><span>Tester un jeu</span><i>→</i><span>Rapport</span><i>→</i><span>Game bring-up</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 6,8 sur 10" style="background:conic-gradient(#FF9F1C 0 68%,#E7E2F2 68% 100%)"><div>6,8<small>/10</small></div></div>
+        <div>
+          <h3>Prometteur, mais très jeune</h3>
+          <p>Un projet très actif et très suivi, qui ne fournit aucun jeu, mais encore en version 0.1, avec peu de jeux jouables et un terrain juridique sensible.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Version 0.1.5 publiée le 11 novembre 2026, modifications quotidiennes (dernière le 27/11/2026).</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>62 650 étoiles, 6 111 copies (forks), un Discord, un README traduit en 15 langues et des discussions de test jeu par jeu.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Conversion faite dans ton navigateur ou sur ton PC : rien n'est envoyé. Mais un jeu converti tourne sans le bac à sable de la console.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>2/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <p>Gratuit, licence GPL-2.0, projet bénévole d'un développeur indépendant, exposé aux pressions juridiques de l'industrie du jeu.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>1/5</span></div>
+          <div class="bar mid"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <p>Version 0.1.x, une poignée de jeux jouables, plus de 2 300 tickets ouverts ; la conversion ne garantit pas qu'un jeu se lance.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub, l'API GitHub, le README et la doc officielle (USAGE.md), le site du convertisseur et la presse spécialisée le 27 novembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>AnyPS5</h3><div class="cp"><b>Gratuit</b><small>open source (GPL-2.0)</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC (conversion locale)</span><span class="on">Windows, Linux (+ relinker macOS)</span></div>
+        <p>Bon pour : Faire du jeu un vrai programme PC, sans émulation</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>KytyPS5</h3><div class="cp"><b>Gratuit</b><small>émulateur open source</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows, Linux, macOS</span></div>
+        <p>Bon pour : Émuler la PS5 ; sa partie graphique sert aussi aux portages faits avec AnyPS5</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Portage PC officiel</h3><div class="cp"><b>Prix du jeu</b><small>Steam, Epic…</small></div></div>
+        <div class="cm"><span class="lvl m">Officiel</span><span class="on">Windows</span></div>
+        <p>Bon pour : Jouer sans risque, quand l'éditeur sort le jeu sur PC</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>PS5 Édition Numérique</h3><div class="cp"><b>599,99 €</b><small>prix conseillé en France</small></div></div>
+        <div class="cm"><span class="lvl m">Officiel Sony</span><span class="on">Console</span></div>
+        <p>Bon pour : Toutes les exclus, tout de suite, en ligne compris</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>ANYPS5</b><span>si tu aimes bidouiller, que tu as tes propres jeux extraits de ta console et que tu acceptes un outil encore expérimental.</span></li>
+        <li><b>PORTAGE OFFICIEL</b><span>si le jeu existe déjà sur PC : c'est plus simple, plus sûr et légal.</span></li>
+        <li><b>PS5</b><span>si tu veux jouer aux exclus dès leur sortie, sans risque ni bricolage.</span></li>
+      </ul>
+      <p class="warnline">AnyPS5 ne fournit aucun jeu : télécharger un jeu que tu ne possèdes pas reste du piratage. Et ne télécharge l'outil que depuis le dépôt officiel boykopovar/AnyPS5.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/boykopovar/AnyPS5">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">boykopovar/<wbr>AnyPS5</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°58 · AnyPS5 · informations vérifiées le 27 novembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/boykopovar/AnyPS5">dépôt GitHub boykopovar/AnyPS5 (README, Releases)</a> · <a href="https://github.com/boykopovar/AnyPS5/blob/main/docs/user/USAGE.md">Mode d'emploi officiel (docs/user/USAGE.md)</a> · <a href="https://boykopovar.github.io/AnyPS5/">Convertisseur web officiel (capture du bloc 2, prise le 27/11/2026)</a> · <a href="https://www.windowscentral.com/gaming/microsofts-github-promoted-a-project-bringing-ps5-games-to-pc-but-quickly-deleted-the-post-after-backlash">Windows Central : GitHub efface son post sur AnyPS5 (26/11/2026)</a> · <a href="https://www.xda-developers.com/microsoft-github-spotlighted-ps5-to-pc-translation-layer-gta-6-dmca-strikes-deleted-post/">XDA : GitHub met en avant AnyPS5 en pleine vague de DMCA GTA 6</a> · <a href="https://tldrdailynews.com/news/technology/technology/github-deletes-post-praising-anyps5-amid-gta-vi-takedown-controversy-nx50loqcxk">TL;DR Daily : 3 007 dépôts du portage Leonida supprimés</a> · <a href="https://www.tweaktown.com/news/114606/take-two-strengthens-legal-defenses-against-ai-built-gta-6-pc-clones/index.html">TweakTown : Take-Two renforce ses défenses contre les portages PC de GTA 6</a> · <a href="https://www.tweaktown.com/news/114679/astro-bot-becomes-the-first-ps5-exclusive-to-get-an-unofficial-native-pc-port-with-dlss-pushing-it-past-120-fps/index.html">TweakTown : Astro Bot, première exclu PS5 portée nativement sur PC</a> · <a href="https://www.tweaktown.com/news/114386/fake-anyps5-and-kytyps5-repositories-on-github-are-spreading-password-stealing-malware/index.html">TweakTown : de faux dépôts AnyPS5 diffusent un logiciel malveillant</a> · <a href="https://pasqualepillitteri.it/fr/news/24953/anyps5-cinq-jeux-ps5-jouables-pc-minecraft">Pasquale Pillitteri : cinq jeux PS5 jouables sur PC (17/10/2026)</a> · <a href="https://www.redbull.com/fr-fr/ps5-quel-modele-choisir">Red Bull : prix des PS5 en France (2026)</a></span>
+  </footer>
+</main>
+</body>
+</html>

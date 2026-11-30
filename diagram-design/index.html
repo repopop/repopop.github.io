@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · Diagram Design</title>
+<meta name="description" content="Diagram Design expliqué simplement : la compétence (skill) open source qui fait dessiner à Claude Code, Codex, Cursor ou Copilot plus de 50 types de schémas en un seul fichier HTML + SVG. Installation, ce qu'il faut savoir avant (données, polices Google, limites), 5 usages, note de confiance et comparatif avec Mermaid, draw.io, Excalidraw, Lucidchart et Napkin AI.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°64 · Diagram Design">
+<meta property="og:description" content="Installation, à savoir, 5 usages, note de confiance et comparatif, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/diagram-design.png">
+<meta property="og:url" content="https://repopop.github.io/diagram-design/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Diagram Design">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°64</div>
+        <h1>Diagram<span> Design</span></h1>
+        <p class="tag">La compétence gratuite qui fait dessiner à ton assistant de code des schémas propres, alignés et aux couleurs de ton site, pour documenter ton projet. Le mode d'emploi en français.</p>
+        <div class="chips">
+          <span class="chip">★ 75 000+ étoiles</span>
+          <span class="chip">Gratuit · licence MIT</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">Diagram Design n'est pas une appli de dessin : c'est une <b>compétence (skill)</b> que tu ajoutes à ton assistant de code. Quand tu lui demandes un schéma en langage courant (« fais-moi le schéma de mon appli : le site, le serveur, la base de données »), l'agent lit les règles de la compétence, <b>choisit le bon type de schéma</b>, annonce son plan, puis écrit <b>un seul fichier HTML</b> avec le dessin en SVG : il s'ouvre d'un double-clic dans ton navigateur, sans rien installer de plus. Le style est volontairement sobre (une seule couleur d'accent, des traits fins, tout aligné sur une grille de 4 px), et une étape « onboarding » reprend les couleurs et les polices de ton site.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Avec Claude Code</h3>
+        <p>Dans Claude Code : /plugin marketplace add cathrynlavery/diagram-design puis /plugin install diagram-design@diagram-design. Pense à activer la mise à jour automatique (/plugin → Marketplaces → diagram-design → Enable auto-update). Tu gagnes aussi les commandes d'export et d'import.</p>
+        <span class="pill ok">Le plus complet</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Avec un autre agent</h3>
+        <p>Une seule commande pour Cursor, Cline, Gemini CLI, Windsurf, Amp et les autres hôtes de compétences : npx skills add cathrynlavery/diagram-design (mise à jour : npx skills update diagram-design). Codex, GitHub Copilot, Factory Droid, Qoder, Pi, Kiro et OpenCode ont leurs propres étapes dans le README.</p>
+        <span class="pill ok">Une commande</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>L'agent lui-même</h3>
+        <p>Diagram Design est gratuit, mais c'est ton assistant qui dessine : Claude Code demande un abonnement Claude payant (ou une clé API), Codex un compte ChatGPT ou une clé API. La qualité du schéma dépend du modèle utilisé.</p>
+        <span class="pill mid">À prévoir</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot g">€</span><span><b>Gratuit et open source.</b> Licence MIT, publié par LittleMight, l'entreprise de Cathryn Lavery. Seules les versions de ce dépôt sont officielles : une fiche publiée sous un autre nom est une copie non officielle.</span></li>
+        <li><span class="dot g">◉</span><span><b>Pas de compte ni de télémétrie :</b> la compétence n'a pas de serveur et LittleMight ne reçoit rien. Ta demande passe par le fournisseur de ton agent (Anthropic, OpenAI…), comme toute conversation avec lui. Les schémas et profils de marque restent dans tes fichiers.</span></li>
+        <li><span class="dot y">!</span><span><b>Les polices viennent de Google Fonts :</b> par défaut, chaque schéma charge ses polices depuis Google Fonts à l'ouverture (seule requête réseau du fichier). Demande des « system fonts » pour un fichier 100 % hors ligne.</span></li>
+        <li><span class="dot y">⚠</span><span><b>Pas un fichier qu'on retouche à la souris :</b> le résultat est un HTML + SVG, pas un .drawio : pour changer le schéma, tu redemandes à l'agent ou tu modifies le SVG. La même demande peut donner deux mises en page différentes. Pour une doc dans Git qui change à chaque sprint, le README conseille lui-même Mermaid.</span></li>
+        <li><span class="dot g">+</span><span><b>Les petits plus :</b> il redessine tes schémas Mermaid, draw.io, Excalidraw et PlantUML ; export SVG ou PNG (le PNG demande Playwright : pip install playwright) ; profils de marque par client ; animations facultatives qui respectent le réglage « réduire les animations » ; schémas lisibles par les lecteurs d'écran.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « Près de trois mille étoiles en une seule journée » : 2 951 étoiles en un jour selon BestHub (article du 14/08/2026) ; le dépôt a dépassé 60 000 étoiles (60 673 le 24/10/2026). « Plus de cinquante types » : 52 types dans le README. « Une commande » : npx skills add ; dans Claude Code, le plugin demande 2 commandes. « Les couleurs de ton site » (textes de publication) : après un onboarding sur l'adresse du site. L'appli de l'exemple est une illustration.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Documenter l'architecture de ton appli</h3></div>
+        <p>« Fais-moi le schéma de mon appli : le site, le serveur, la base de données, le cache. » Tu obtiens un fichier prêt à mettre dans ta doc ou ton README.</p>
+        <div class="flow"><span>Ta description</span><i>→</i><span>Architecture</span><i>→</i><span>architecture.html</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Expliquer un parcours utilisateur</h3></div>
+        <p>Pour la partie fonctionnelle : inscription, paiement, relance… L'agent choisit un organigramme, un parcours utilisateur ou un diagramme de séquence selon ce que tu veux montrer.</p>
+        <div class="tools"><span class="tool">Flowchart</span><span class="tool">Parcours utilisateur</span><span class="tool">Séquence</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Planifier ton projet</h3></div>
+        <p>Un Gantt des phases, une frise des versions ou une matrice impact / effort pour trier les tâches, à coller dans une présentation (export PNG au format 16:9).</p>
+        <div class="tools"><span class="tool">Gantt</span><span class="tool">Frise</span><span class="tool">Quadrant</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Redessiner tes vieux schémas</h3></div>
+        <p>Donne-lui un fichier draw.io, un bloc Mermaid d'un README, un dessin Excalidraw ou un PlantUML : il garde le contenu et le redessine proprement, en simplifiant si tu veux (pour un public technique ou pour la direction).</p>
+        <div class="flow"><span>Mermaid</span><i>→</i><span>Redessin</span><i>→</i><span>Schéma propre</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Tes schémas à tes couleurs</h3></div>
+        <p>« Onboard diagram-design to https://tonsite.fr » : il reprend la palette et les polices de ton site, vérifie les contrastes, et tous les schémas suivants suivent ta charte. Un profil par client si tu travailles pour plusieurs marques.</p>
+        <div class="flow"><span>Ton site</span><i>→</i><span>Palette</span><i>→</i><span>Tous tes schémas</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 8,8 sur 10" style="background:conic-gradient(#16C47F 0 88%,#E7E2F2 88% 100%)"><div>8,8<small>/10</small></div></div>
+        <div>
+          <h3>Très suivi, gratuit, dépend du modèle</h3>
+          <p>Un des dépôts les plus suivis de 2026 parmi les compétences pour agents, mis à jour sans arrêt et sans télémétrie ; le résultat dépend du modèle d'IA et n'est pas un fichier éditable à la souris.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Version 2.6.181 du plugin, nouvelles fonctions ajoutées en continu (import PlantUML, contrôles de contraste, mode hors ligne).</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Plus de 60 000 étoiles (60 673 le 24/10/2026) et environ 3 900 copies (forks) ; repris par les principaux annuaires de compétences.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Ni compte, ni serveur, ni télémétrie. Ta demande passe par ton agent, et les polices par Google Fonts sauf option « system fonts ».</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Gratuit, licence MIT, sans offre payante. Seul l'agent qui l'utilise peut être payant.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Projet de 2026, déjà en version 2, avec des tests automatiques ; mais la mise en page varie d'une fois à l'autre et dépend du modèle.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub, le README, PRIVACY.md, le CHANGELOG officiel et diagramdesign.dev le 29 novembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Diagram Design</h3><div class="cp"><b>Gratuit</b><small>open source (MIT) ; il faut un assistant de code</small></div></div>
+        <div class="cm"><span class="lvl m">Fichiers chez toi ; ta demande passe par ton agent</span><span class="on">Claude Code, Codex, Cursor, Copilot…</span></div>
+        <p>Bon pour : Des schémas soignés pour une doc ou une présentation, en une phrase</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Mermaid</h3><div class="cp"><b>Gratuit</b><small>open source</small></div></div>
+        <div class="cm"><span class="lvl y">Du texte dans ton dépôt</span><span class="on">GitHub, GitLab, Notion, VS Code…</span></div>
+        <p>Bon pour : La doc dans Git qui change souvent</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>draw.io</h3><div class="cp"><b>Gratuit</b><small>open source, appli de bureau ou web</small></div></div>
+        <div class="cm"><span class="lvl y">Fichier chez toi (ou ton Drive)</span><span class="on">Windows, Mac, Linux, web</span></div>
+        <p>Bon pour : Dessiner et retoucher à la souris</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Excalidraw</h3><div class="cp"><b>Gratuit</b><small>Excalidraw+ payant pour les équipes</small></div></div>
+        <div class="cm"><span class="lvl y">Dans ton navigateur</span><span class="on">Web</span></div>
+        <p>Bon pour : Croquis façon tableau blanc</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Lucidchart</h3><div class="cp"><b>9 $/mois</b><small>offre Individual, facturée à l'année ; gratuit limité</small></div></div>
+        <div class="cm"><span class="lvl n">Cloud de Lucid</span><span class="on">Web</span></div>
+        <p>Bon pour : Schémas en équipe, modèles prêts à l'emploi</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Napkin AI</h3><div class="cp"><b>12 $/mois</b><small>Plus (9 $ à l'année) ; gratuit avec filigrane</small></div></div>
+        <div class="cm"><span class="lvl n">Cloud de Napkin</span><span class="on">Web</span></div>
+        <p>Bon pour : Visuels générés depuis un texte, pour des slides</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>DIAGRAM DESIGN</b><span>si tu codes déjà avec un assistant IA et que tu veux des schémas propres pour ta doc, sans ouvrir d'appli de dessin.</span></li>
+        <li><b>MERMAID</b><span>si tes schémas vivent dans Git et changent à chaque modification du projet.</span></li>
+        <li><b>DRAW.IO</b><span>si tu veux retoucher chaque case à la souris, gratuitement.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/cathrynlavery/diagram-design">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">cathrynlavery/<wbr>diagram-design</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°64 · Diagram Design · informations vérifiées le 29 novembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/cathrynlavery/diagram-design">dépôt GitHub cathrynlavery/diagram-design (README, PRIVACY.md, CHANGELOG)</a> · <a href="https://diagramdesign.dev">site officiel diagramdesign.dev</a> · <a href="https://github.com/cathrynlavery/diagram-design/blob/main/docs/hero/demo-light.gif">GIF de démonstration (capture de la vidéo)</a> · <a href="https://www.besthub.dev/articles/diagram-design-gains-2951-stars-in-a-day-claude-s-premium-skill-replaces-cheap-mermaid-charts-c89d2c7d9dfe">BestHub — Diagram Design Gains 2951 Stars in a Day (14/08/2026)</a> · <a href="https://enterprisedna.co/directories/skills/diagram-design">EnterpriseDNA — fiche diagram-design (60 673 étoiles le 24/10/2026)</a> · <a href="https://www.capterra.com/p/146136/Lucidchart/pricing/">Tarifs Lucidchart (Capterra)</a> · <a href="https://www.napkin.ai/pricing">Tarifs Napkin AI</a></span>
+  </footer>
+</main>
+</body>
+</html>
