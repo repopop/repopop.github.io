@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · Superpowers</title>
+<meta name="description" content="Superpowers expliqué simplement : les 7 étapes de la méthode, l'installation sur Claude Code et les autres agents, ce qu'il faut savoir avant (abonnement, consommation, télémétrie), 5 usages, note de confiance et comparatif avec Spec Kit, Kiro et le mode plan de Claude Code.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°59 · Superpowers">
+<meta property="og:description" content="Les 7 étapes, installation, à savoir, 5 usages, note de confiance et comparatif, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/superpowers.png">
+<meta property="og:url" content="https://repopop.github.io/superpowers/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Superpowers">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°59</div>
+        <h1>Super<span>powers</span></h1>
+        <p class="tag">Le plugin open source qui donne une méthode d'ingénieur à ton agent IA : questions, plan, tests et relecture avant de livrer. Le mode d'emploi en français.</p>
+        <div class="chips">
+          <span class="chip">★ 329 000+ étoiles</span>
+          <span class="chip">Version 7.0.2</span>
+          <span class="chip">Gratuit · licence MIT</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">Superpowers n'est pas une IA de plus : c'est un <b>ensemble de 15 « skills »</b> (des fiches méthode en Markdown) et quelques consignes de départ qui obligent ton agent de code à <b>travailler comme un ingénieur</b>. Avant de coder, il te pose des questions et te fait valider le projet ; il écrit ensuite un plan découpé en tâches de 2 à 5 minutes ; des sous-agents codent chaque tâche en écrivant <b>les tests d'abord</b>, puis le travail est relu et vérifié avant d'être livré. Les skills se déclenchent <b>toutes seules</b>, sans commande à retenir.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Dans Claude Code</h3>
+        <p>Une commande, depuis la boutique officielle des plugins : /plugin install superpowers@claude-plugins-official. Ou depuis la boutique du projet : /plugin marketplace add obra/superpowers-marketplace puis /plugin install superpowers@superpowers-marketplace.</p>
+        <span class="pill ok">Le plus simple</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Avec un autre agent</h3>
+        <p>16 agents pris en charge, chacun avec sa commande : Codex (barre Plugins), Cursor (/add-plugin superpowers), Gemini CLI (gemini extensions install https://github.com/obra/superpowers), GitHub Copilot CLI, Antigravity, OpenCode, Devin CLI, Qwen Code, Kimi Code, Grok Build… Il faut l'installer séparément dans chaque agent que tu utilises.</p>
+        <span class="pill ok">16 agents</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>L'agent lui-même</h3>
+        <p>Superpowers est gratuit, mais l'agent ne l'est pas toujours : Claude Code demande un abonnement Claude payant (ou une clé API), Codex un compte ChatGPT ou une clé API, Cursor son propre abonnement au-delà de l'offre gratuite.</p>
+        <span class="pill mid">À prévoir</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot g">€</span><span><b>Gratuit et open source.</b> Licence MIT, créé le 9 octobre 2025 par Jesse Vincent et l'équipe de Prime Radiant (son laboratoire de recherche en IA appliquée, qui propose aussi un support pour les entreprises). Les skills sont de simples fichiers Markdown, lisibles et modifiables.</span></li>
+        <li><span class="dot y">⚡</span><span><b>Ça consomme :</b> le mode le plus complet lance un sous-agent neuf par tâche, avec une relecture après chacune. Plus fiable, mais plus gourmand en messages. Le mode « executing-plans » fait tout d'un trait avec une seule relecture à la fin : c'est le moins cher.</span></li>
+        <li><span class="dot y">!</span><span><b>Plus lent au départ :</b> pour une petite retouche, la discussion se fait directement dans la conversation ; pour un vrai projet, l'agent rédige d'abord un document de conception. C'est voulu : il comprend avant de coder. Le code écrit avant ses tests est supprimé (TDD strict).</span></li>
+        <li><span class="dot y">◉</span><span><b>Télémétrie optionnelle :</b> le compagnon visuel (facultatif) du brainstorming charge un logo de Prime Radiant qui transmet la version de Superpowers. Pour le couper : variable SUPERPOWERS_DISABLE_TELEMETRY. Les réglages DISABLE_TELEMETRY et CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC de Claude Code sont aussi respectés.</span></li>
+        <li><span class="dot g">?</span><span><b>Un souci ?</b> Demande à ton agent « figure out what went wrong with superpowers in this session » : la skill diagnosing-superpowers analyse la session et prépare un rapport de bug nettoyé.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « 320 000 étoiles » = 328 656 étoiles le 28/11/2026 (API GitHub). « Deux heures » : le README indique que l'agent peut souvent travailler seul quelques heures sans s'écarter du plan ; ce n'est pas une garantie, et la durée dépend du projet. « Une commande » : vrai pour Claude Code (boutique officielle). L'appli mail : Jesse Vincent a publié K-9 Mail le 27 octobre 2008 ; elle est devenue Thunderbird pour Android en octobre 2024.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Lancer une nouvelle appli</h3></div>
+        <p>Décris ton idée : l'agent te questionne, te fait valider la conception par petits morceaux, puis écrit un plan que des sous-agents exécutent tâche par tâche.</p>
+        <div class="flow"><span>Brainstorming</span><i>→</i><span>Plan</span><i>→</i><span>Sous-agents</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Faire un site web propre</h3></div>
+        <p>Chaque page ou fonction devient une tâche de 2 à 5 minutes, avec les chemins de fichiers exacts et l'étape de vérification. Tu vois où en est le chantier à tout moment.</p>
+        <div class="tools"><span class="tool">writing-plans</span><span class="tool">TDD</span><span class="tool">worktree</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Trouver la vraie cause d'un bug</h3></div>
+        <p>La skill systematic-debugging suit 4 phases pour remonter à la cause du problème au lieu de coller un pansement, puis vérifie que c'est vraiment réparé avant de dire « c'est fini ».</p>
+        <div class="flow"><span>Reproduire</span><i>→</i><span>Cause</span><i>→</i><span>Vérifier</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Faire relire le code</h3></div>
+        <p>requesting-code-review compare le travail au plan et classe les problèmes par gravité : un problème critique bloque la suite. receiving-code-review aide l'agent à traiter les retours.</p>
+        <div class="tools"><span class="tool">requesting-code-review</span><span class="tool">receiving-code-review</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Travailler sans casser l'existant</h3></div>
+        <p>Le travail se fait sur une branche à part (git worktree), avec des tests qui passent au départ. À la fin, tu choisis : fusionner, ouvrir une pull request, garder ou jeter.</p>
+        <div class="flow"><span>Branche à part</span><i>→</i><span>Tests verts</span><i>→</i><span>Fusion ou PR</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 8,4 sur 10" style="background:conic-gradient(#16C47F 0 84%,#E7E2F2 84% 100%)"><div>8,4<small>/10</small></div></div>
+        <div>
+          <h3>Très suivi, gratuit, encore jeune</h3>
+          <p>L'un des dépôts les plus étoilés de GitHub en 2026, mis à jour tous les jours et proposé dans la boutique officielle de Claude Code, mais qui a à peine un an et dépend d'un agent souvent payant.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Version 7.0.2 publiée le 3 novembre 2026, modifications quasi quotidiennes (dernière le 28/11/2026).</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>328 656 étoiles et 29 224 copies (forks) le 28/11/2026, un Discord, et une place dans les listes « awesome » de Claude Code.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Des fichiers Markdown sur ton PC ; ton code part seulement vers l'IA que tu utilises déjà. Petite télémétrie optionnelle (version) via le compagnon visuel, désactivable.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Gratuit, licence MIT, porté par Prime Radiant, qui vend du support aux entreprises : un modèle clair, sans offre payante cachée dans le plugin.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Créé en octobre 2025, déjà en version 7 ; 377 tickets et propositions ouverts. Les nouvelles skills sont rarement acceptées, pour garder une méthode stable.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub, l'API GitHub, le README officiel, le blog de l'auteur (blog.fsck.com) et la presse spécialisée le 28 novembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Superpowers</h3><div class="cp"><b>Gratuit</b><small>open source (MIT)</small></div></div>
+        <div class="cm"><span class="lvl y">Dans ton agent (fichiers locaux)</span><span class="on">16 agents : Claude Code, Codex, Cursor, Gemini CLI…</span></div>
+        <p>Bon pour : Toute la chaîne : questions, plan, TDD, sous-agents, relecture</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>GitHub Spec Kit</h3><div class="cp"><b>Gratuit</b><small>open source (MIT)</small></div></div>
+        <div class="cm"><span class="lvl y">Dans ton agent (fichiers locaux)</span><span class="on">Copilot, Claude Code, Gemini CLI, Cursor…</span></div>
+        <p>Bon pour : Écrire une spécification détaillée avant de coder</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Mode plan de Claude Code</h3><div class="cp"><b>Inclus</b><small>avec ton abonnement Claude</small></div></div>
+        <div class="cm"><span class="lvl m">Dans Claude Code</span><span class="on">Claude Code</span></div>
+        <p>Bon pour : Faire réfléchir l'agent avant une modification, sans méthode imposée</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Kiro (AWS)</h3><div class="cp"><b>0 à 200 $/mois</b><small>gratuit 50 crédits, Pro 20 $/mois</small></div></div>
+        <div class="cm"><span class="lvl m">Éditeur et cloud d'AWS</span><span class="on">Windows, macOS, Linux</span></div>
+        <p>Bon pour : Un éditeur tout-en-un qui écrit les specs avant le code</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>SUPERPOWERS</b><span>si tu codes déjà avec un agent IA et que tu veux qu'il travaille avec méthode, du premier échange jusqu'aux tests.</span></li>
+        <li><b>SPEC KIT</b><span>si tu veux surtout des spécifications écrites et partagées en équipe.</span></li>
+        <li><b>KIRO</b><span>si tu préfères un éditeur clé en main, et que l'abonnement ne te gêne pas.</span></li>
+      </ul>
+      <p class="warnline">Superpowers est gratuit, mais il lui faut un agent de code (Claude Code, Codex, Cursor…), souvent payant. Et une méthode n'empêche pas tout : relis et teste avant de mettre en ligne.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/obra/superpowers">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">obra/<wbr>superpowers</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°59 · Superpowers · informations vérifiées le 28 novembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/obra/superpowers">dépôt GitHub obra/superpowers (README, Releases)</a> · <a href="https://blog.fsck.com/2025/10/09/superpowers/">Jesse Vincent : Superpowers, how I'm using coding agents (9/10/2025)</a> · <a href="https://simonwillison.net/2025/Oct/10/superpowers/">Simon Willison : Superpowers (10/10/2025)</a> · <a href="https://blog.marcnuri.com/superpowers-claude-code-skills-framework">Marc Nuri : Superpowers, the Claude Code skills framework</a> · <a href="https://en.wikipedia.org/wiki/K-9_Mail">Wikipédia : K-9 Mail (auteur, 2008, Thunderbird pour Android)</a> · <a href="https://k9mail.app/about">k9mail.app : l'histoire de K-9 Mail</a> · <a href="https://github.github.com/spec-kit/">GitHub Spec Kit</a> · <a href="https://kiro.dev/docs/billing/">Kiro : facturation et offres</a></span>
+  </footer>
+</main>
+</body>
+</html>
