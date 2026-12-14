@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · iDroid</title>
+<meta name="description" content="iDroid fait tourner le vrai iOS 27 de l'iPhone dans une simple appli Android, sans root ni flashage. Kit en français : téléphones compatibles, ce qui marche, les limites, la licence d'Apple et les autres façons de tester iOS.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°66 · iDroid">
+<meta property="og:description" content="Le vrai iOS dans une appli Android : téléphones compatibles, limites et points à connaître, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/idroid.png">
+<meta property="og:url" content="https://repopop.github.io/idroid/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de iDroid">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°66</div>
+        <h1>iOS <span>sur Android</span></h1>
+        <p class="tag">iDroid est une appli Android qui démarre le vrai iOS de l'iPhone, sans root et sans toucher à ton téléphone. Les téléphones compatibles, ce qui marche, ce qui ne marche pas encore, et les points à connaître avant d'essayer.</p>
+        <div class="chips">
+          <span class="chip">Appli Android, sans root</span>
+          <span class="chip">Projet expérimental</span>
+          <span class="chip">10 000+ étoiles sur GitHub</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">iDroid s'installe comme <span class="k">une appli Android ordinaire</span> (fichier APK), <b>sans root ni flashage</b> : ton Android et tes données ne sont pas touchés. Au premier lancement, l'appli vérifie ton téléphone puis télécharge le système de l'iPhone directement chez Apple. Où l'essayer :</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Sur un Android récent et puissant</h3>
+        <p>Processeur arm64 récent (pas de Cortex-A53/A73), 8 Go de mémoire conseillés (6 Go au minimum), 50 Go libres. Le mieux : une puce Snapdragon (GPU Adreno) pour l'affichage accéléré.</p>
+        <span class="pill ok">Le plus simple</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h16a3 3 0 0 0 2-1c-1-1-2-1-3-.5C17 9 15 9 15 9v4"/><path d="M3 13c0 4 3 6 8 6 5 0 8-3 9-6"/><path d="M6 10h3v3H6zM9 10h3v3H9zM12 10h3v3h-3zM9 7h3v3H9z"/></svg></span>
+        <h3>Sur un Mac Apple Silicon ou un Linux arm64</h3>
+        <p>Avec Docker (8 Go de mémoire, ~40 Go de disque) : iOS s'affiche dans ton navigateur. Pour les curieux à l'aise avec un terminal.</p>
+        <span class="pill mid">Avancé</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Sur un vieil Android ou un téléphone d'entrée de gamme</h3>
+        <p>Les processeurs trop anciens (Snapdragon 685 par exemple) ne seront jamais pris en charge, et Android 10 reste sans affichage accéléré.</p>
+        <span class="pill no">Incompatible</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>La licence d'Apple :</b> iDroid ne contient aucun logiciel d'Apple, mais le système qu'il télécharge reste sous la licence d'Apple, qui ne prévoit son usage que sur du matériel Apple. Le projet le dit lui-même : respecter cette licence, c'est à toi de voir. Ce kit est une information, pas une incitation.</span></li>
+        <li><span class="dot y">!</span><span><b>Encore expérimental :</b> le projet a été publié le 9 décembre 2026 et sort une nouvelle version presque chaque jour (v0.7 le 13 décembre). Attends-toi à des bugs : réseau absent dans certaines applis, photos qui s'affichent en noir, gestes d'Android qui gênent ceux d'iOS.</span></li>
+        <li><span class="dot y">▢</span><span><b>Pas d'App Store :</b> les applis téléchargées sur l'App Store sont chiffrées et ne tournent pas. On peut seulement installer des fichiers .ipa non chiffrés (ses propres applis, par exemple). Pas de réseau mobile ni d'appels côté iOS.</span></li>
+        <li><span class="dot y">▣</span><span><b>Place et téléchargement :</b> environ 11 Go téléchargés chez Apple (reprise possible), plus de 20 Go une fois installé : prévois 50 Go libres et une connexion Wi-Fi.</span></li>
+        <li><span class="dot g">↔</span><span><b>Comment ça marche :</b> un iPhone et un Android récent utilisent la même famille de processeurs (arm64). iDroid exécute donc le code d'iOS directement, sans émulation, et remplace seulement le cœur du système d'Apple (le noyau XNU) par son propre programme, ikernel. L'affichage d'Apple (Metal) est traduit pour la puce graphique d'Android (Vulkan).</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « moins d'une minute » = démarrages après le premier, d'après le README ; « jusqu'à 120 images par seconde » = sur un écran 120 Hz avec une puce graphique compatible (115 à 120 mesurées par le projet) ; « plus de 10 000 étoiles en quatre jours » = dépôt créé le 9 décembre 2026, 10 951 étoiles le 13 décembre 2026. Images : démo officielle du projet.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Goûter à iOS avant d'acheter un iPhone</h3></div>
+        <p>Écran d'accueil, Réglages, gestes, Centre de contrôle : tu te fais une idée de l'iPhone sans quitter ton Android.</p>
+        <div class="flow"><span>Ouvrir iDroid</span><i>→</i><span>iOS démarre</span><i>→</i><span>Tester les gestes</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Vérifier si ton téléphone est compatible</h3></div>
+        <p>Au premier lancement, l'appli contrôle le processeur, le noyau, la mémoire, la place et la puce graphique. Un point rouge = pas compatible pour l'instant.</p>
+        <div class="tools"><span class="tool">Snapdragon 8 Gen 2 et +</span><span class="tool">Pixel 6 et +</span><span class="tool">Dimensity 9500</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Revenir à Android en un geste</h3></div>
+        <p>Tu quittes l'appli, Android revient comme avant, et iOS continue en arrière-plan. Forcer l'arrêt ou désinstaller l'appli éteint iOS proprement.</p>
+        <div class="flow"><span>iOS ouvert</span><i>→</i><span>Tu quittes l'appli</span><i>→</i><span>Android intact</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Installer une appli .ipa</h3></div>
+        <p>Partage un fichier .ipa non chiffré vers iDroid (« Installer dans iOS ») et l'appli apparaît sur l'écran d'accueil. Utile pour un développeur qui veut tester sa propre appli.</p>
+        <div class="tools"><span class="tool">.ipa non chiffré</span><span class="tool">Pas l'App Store</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Comprendre une prouesse technique</h3></div>
+        <p>Même processeur des deux côtés : seul le noyau d'iOS est remplacé, et l'affichage est traduit pour la puce graphique d'Android.</p>
+        <div class="flow"><span>Code d'iOS</span><i>→</i><span>Exécuté direct</span><i>→</i><span>Noyau remplacé</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 6,8 sur 10" style="background:conic-gradient(#FF9F1C 0 68%,#E7E2F2 68% 100%)"><div>6,8<small>/10</small></div></div>
+        <div>
+          <h3>Une prouesse réelle, encore très jeune</h3>
+          <p>Code public et très actif, mais le projet a quelques jours, il est expérimental, et le système qu'il fait tourner reste sous la licence d'Apple.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Sept versions en quatre jours (v0.1 à v0.7, du 9 au 13 décembre 2026).</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Près de 11 000 étoiles et 1 200 copies (forks) sur GitHub en quatre jours, des centaines de signalements de bugs.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Tout tourne sur le téléphone, dans l'espace isolé de l'appli ; le système est téléchargé depuis les serveurs d'Apple. Les applis iOS partagent la connexion d'Android.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Gratuit et public (GPL-3.0), mais il fait tourner le système d'Apple, sous la licence d'Apple.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>1/5</span></div>
+          <div class="bar mid"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <p>Projet de quelques jours, décrit par son auteur comme un travail en cours, avec des fonctions manquantes.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub (page du projet, notes de version, problèmes connus) et dans la presse le 13 décembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>iDroid</h3><div class="cp"><b>Gratuit</b><small>expérimental</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton Android</span><span class="on">Android récent, Docker</span></div>
+        <p>Bon pour : Goûter au vrai iOS sans iPhone</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Démo en Apple Store</h3><div class="cp"><b>Gratuit</b><small>en magasin</small></div></div>
+        <div class="cm"><span class="lvl m">Chez Apple</span><span class="on">iPhone d'exposition</span></div>
+        <p>Bon pour : Tester un vrai iPhone quelques minutes</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>iPhone 14 reconditionné</h3><div class="cp"><b>≈ 295 €</b><small>Back Market, 128 Go</small></div></div>
+        <div class="cm"><span class="lvl m">Ta poche</span><span class="on">iPhone</span></div>
+        <p>Bon pour : Passer à iOS sans payer le neuf</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>iPhone 17</h3><div class="cp"><b>969 €</b><small>neuf, 256 Go</small></div></div>
+        <div class="cm"><span class="lvl m">Ta poche</span><span class="on">iPhone</span></div>
+        <p>Bon pour : iOS complet, App Store compris</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Appetize.io</h3><div class="cp"><b>Gratuit</b><small>30 min/mois ; puis 59 $/mois</small></div></div>
+        <div class="cm"><span class="lvl n">Dans le navigateur (serveurs d'Appetize)</span><span class="on">Navigateur</span></div>
+        <p>Bon pour : Développeurs qui testent leur appli</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>iDROID</b><span>si tu as un Android puissant et que tu veux voir iOS de près, par curiosité.</span></li>
+        <li><b>L'APPLE STORE</b><span>si tu veux juste savoir si l'iPhone te plaît, sans rien installer.</span></li>
+        <li><b>UN RECONDITIONNÉ</b><span>si tu veux vraiment passer à iOS, avec l'App Store.</span></li>
+      </ul>
+      <p class="warnline">iDroid est une prouesse à découvrir, pas un remplaçant d'iPhone : pas d'App Store, et le système d'Apple reste sous sa licence.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/tiann/iDroid">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">tiann/<wbr>iDroid</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°66 · iDroid · informations vérifiées le 13 décembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/tiann/iDroid">Dépôt GitHub tiann/iDroid (README, notes de version, problèmes connus)</a> · <a href="https://idroid.run/">Site officiel d'iDroid</a> · <a href="https://youtube.com/shorts/Af5EwiU-crM">Démo officielle (YouTube Shorts)</a> · <a href="https://www.macrumors.com/2026/12/10/ios-27-runs-on-android-open-source/">MacRumors — iOS 27 Runs on Android Phones in New Open-Source Project (10/12/2026)</a> · <a href="https://www.phonearena.com/news/idroid-lets-you-install-ios-27-on-a-pixel-6-but-there-are-some-restrictions_id185490">PhoneArena — iDroid lets you install iOS 27 on a Pixel 6 (12/12/2026)</a> · <a href="https://global.techradar.com/fr-fr/phones/iphone/tous-les-prix-de-la-gamme-iphone-17-devoiles">Prix de l'iPhone 17 en France (969 € en 256 Go)</a> · <a href="https://www.backmarket.fr/fr-fr/l/iphone-14-256-go/2066b48e-473f-4565-bc5f-9d740d83f89e">Back Market — iPhone 14 reconditionné à partir d'environ 295 €</a> · <a href="https://appetize.io/pricing">Tarifs d'Appetize.io</a></span>
+  </footer>
+</main>
+</body>
+</html>

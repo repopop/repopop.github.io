@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · Larp</title>
+<meta name="description" content="GTA 6 sur PC avec Larp : comment ce projet GitHub fait tourner la version Xbox du jeu sur Windows, pourquoi Take-Two a fait effacer des milliers de dépôts, les risques (piratage, virus) et comment jouer légalement. Sans tuto.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°65 · Larp">
+<meta property="og:description" content="L'exploit expliqué, la riposte de Take-Two, les risques et les façons légales de jouer à GTA 6, en français. Sans tuto.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/gta6-pc-larp.png">
+<meta property="og:url" content="https://repopop.github.io/gta6-pc-larp/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Larp">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°65</div>
+        <h1>GTA 6 <span>sur PC</span></h1>
+        <p class="tag">Larp fait tourner la version Xbox de GTA 6 sur PC alors qu'aucune version PC n'existe. L'exploit technique expliqué, la riposte de Take-Two, les vrais risques et les façons légales de jouer. Sans tuto.</p>
+        <div class="chips">
+          <span class="chip">Vidéo d'info, pas de tuto</span>
+          <span class="chip">Jeu non fourni</span>
+          <span class="chip">13 000+ étoiles sur GitHub</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">Ici, <span class="k">rien à installer</span> et <b>aucun tuto</b> : ce kit explique l'exploit technique, pas comment le reproduire. Larp ne contient pas le jeu, et les fichiers qui circulent viennent d'une <b>version Xbox volée</b> et partagée en ligne. Les façons de jouer à GTA 6 aujourd'hui :</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Sur PS5 ou Xbox Series</h3>
+        <p>La seule version officielle, sortie le 19 novembre 2026. Édition Standard à 79,99 €, Ultime à 99,99 €.</p>
+        <span class="pill ok">Légal</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Sur ton PC, depuis ta console</h3>
+        <p>PS Remote Play (ou la lecture à distance de l'appli Xbox) : le jeu tourne sur ta console et l'image arrive sur ton PC. Il faut la console et le jeu.</p>
+        <span class="pill mid">Console requise</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Larp + fichiers du jeu</h3>
+        <p>Ne marche qu'avec les fichiers de la version Xbox, qui circulent depuis une fuite : jouer avec, c'est utiliser une copie piratée. Sans compter les virus.</p>
+        <span class="pill no">Illégal</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot y">↔</span><span><b>Comment ça marche :</b> la Xbox Series et un PC utilisent la même famille de processeurs (x86-64). Larp exécute directement le code du jeu et ne traduit que ses appels au système de la console et à Direct3D 12. Ce n'est donc pas un émulateur, d'où les performances.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Copie volée :</b> d'après Take-Two, des versions Xbox et PS5 du jeu ont été obtenues et diffusées illégalement à partir du 20 novembre 2026 environ. Larp ne fournit pas le jeu : ceux qui y jouent utilisent ces fichiers piratés.</span></li>
+        <li><span class="dot r">!</span><span><b>Virus :</b> les « GTA 6 PC download », installeurs et gros paquets tout-en-un sont la cible parfaite des logiciels malveillants, qui volent comptes et mots de passe.</span></li>
+        <li><span class="dot y">€</span><span><b>La riposte :</b> environ 3 000 dépôts retirés vers le 25 novembre, puis 11 plaintes de Take-Two le 1er décembre 2026 (environ 7 800 dépôts, dont VIctory, le projet dont Larp est tiré), et une nouvelle vague le 3 décembre. GitHub a même jugé une partie des accusations pas assez prouvée… et a quand même tout retiré pour atteinte au droit d'auteur.</span></li>
+        <li><span class="dot g">⌂</span><span><b>Version PC officielle :</b> Rockstar n'a annoncé ni version PC ni date. Les plaintes de Take-Two parlent d'une future sortie commerciale du jeu sur PC.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « près de 8 000 projets en un seul jour » = les 11 plaintes du 1er décembre 2026, environ 7 800 dépôts selon Notebookcheck (7 850 d'après les compteurs de GitHub) ; « plus de 13 000 étoiles » = 13 146 étoiles sur GitHub le 9 décembre 2026 ; les images du jeu sur PC ont été filmées par un joueur (RTX 4060 Ti), pas par RepoPop.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Pourquoi ça tourne si bien</h3></div>
+        <p>Même processeur des deux côtés : le code du jeu est exécuté tel quel, seules les commandes envoyées à la console sont traduites pour Windows.</p>
+        <div class="flow"><span>Code du jeu</span><i>→</i><span>Exécuté direct</span><i>→</i><span>Commandes traduites</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>D'où viennent les fichiers</h3></div>
+        <p>Le jour de la sortie, une version Xbox du jeu a été diffusée en ligne par un groupe de pirates. C'est elle que les projets comme Larp font tourner.</p>
+        <div class="flow"><span>19 nov. : sortie</span><i>→</i><span>Version volée</span><i>→</i><span>Partagée en ligne</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>La riposte de Take-Two</h3></div>
+        <p>Plaintes pour droit d'auteur (DMCA) envoyées à GitHub : chaque projet est retiré avec toutes ses copies (forks).</p>
+        <div class="flow"><span>Plainte DMCA</span><i>→</i><span>GitHub</span><i>→</i><span>Dépôts effacés</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Les vrais risques</h3></div>
+        <p>Jouer avec une copie volée reste du piratage, et les faux téléchargements servent souvent à voler des comptes.</p>
+        <div class="tools"><span class="tool">Piratage</span><span class="tool">Virus</span><span class="tool">Comptes volés</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Jouer légalement</h3></div>
+        <p>Sur console, ou sur ton PC avec PS Remote Play ou l'appli Xbox si tu as déjà la console et le jeu. Ou attendre la vraie version PC.</p>
+        <div class="tools"><span class="tool">PS5</span><span class="tool">Xbox Series</span><span class="tool">Remote Play</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 5,2 sur 10" style="background:conic-gradient(#E0464E 0 52%,#E7E2F2 52% 100%)"><div>5,2<small>/10</small></div></div>
+        <div>
+          <h3>Un exploit réel, un usage illégal</h3>
+          <p>Le code de Larp est public et très actif, mais il ne sert qu'avec une copie volée du jeu, et les projets de cette famille sont retirés les uns après les autres.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Plus de 800 modifications et une mise à jour le 9 décembre 2026.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Plus de 13 000 étoiles et 2 000 copies (forks) sur GitHub, beaucoup de contributeurs.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>2/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <p>Les programmes prêts à l'emploi (fichiers .zip) ne sont pas vérifiés, et de faux paquets circulent ailleurs.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>1/5</span></div>
+          <div class="bar mid"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <p>Gratuit, mais il ne sert à rien sans les fichiers du jeu, qui viennent d'une copie volée.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>1/5</span></div>
+          <div class="bar mid"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <p>Projet de quelques semaines, qui peut disparaître à la prochaine plainte de Take-Two.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub (page du projet et dépôt public des plaintes DMCA) et dans la presse le 9 décembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Larp + fichiers du jeu</h3><div class="cp"><b>Illégal</b><small>copie piratée</small></div></div>
+        <div class="cm"><span class="lvl n">Fichiers volés sur ton PC</span><span class="on">Windows, Linux</span></div>
+        <p>Bon pour : Rien : à regarder, pas à installer</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>GTA 6 sur PS5</h3><div class="cp"><b>79,99 €</b><small>Standard ; Ultime 99,99 €</small></div></div>
+        <div class="cm"><span class="lvl y">Ta console</span><span class="on">PS5, PS5 Pro</span></div>
+        <p>Bon pour : Jouer maintenant, légalement</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>GTA 6 sur Xbox Series</h3><div class="cp"><b>79,99 €</b><small>Standard ; Ultime 99,99 €</small></div></div>
+        <div class="cm"><span class="lvl y">Ta console</span><span class="on">Xbox Series X|S</span></div>
+        <p>Bon pour : Jouer maintenant, légalement</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Remote Play sur PC</h3><div class="cp"><b>Gratuit</b><small>console et jeu nécessaires</small></div></div>
+        <div class="cm"><span class="lvl m">Le jeu sur ta console, l'image sur ton PC</span><span class="on">Windows, Mac</span></div>
+        <p>Bon pour : Jouer sur l'écran du PC</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Version PC officielle</h3><div class="cp"><b>—</b><small>pas encore annoncée</small></div></div>
+        <div class="cm"><span class="lvl y">Ton PC</span><span class="on">PC</span></div>
+        <p>Bon pour : Attendre : aucune date officielle</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>LA CONSOLE</b><span>si tu veux jouer maintenant, légalement.</span></li>
+        <li><b>REMOTE PLAY</b><span>si tu as déjà la console mais préfères l'écran de ton PC.</span></li>
+        <li><b>ATTENDRE</b><span>si tu ne joues que sur PC : la vraie version viendra, sans date pour l'instant.</span></li>
+      </ul>
+      <p class="warnline">Larp est une prouesse technique à regarder, pas à installer : il ne fonctionne qu'avec une copie volée du jeu.</p>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°65 · Larp · informations vérifiées le 9 décembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html">Notebookcheck — 7 800 dépôts GitHub de portages GTA 6 retirés (01/12/2026)</a> · <a href="https://maketecheasier.com/take-two-github-notices-gta-6-pc/">Make Tech Easier — les 11 plaintes de Take-Two du 1er décembre 2026</a> · <a href="https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html">TweakTown — la fuite de la version Xbox et VIctory</a> · <a href="https://hone.gg/blog/gta-6-pc-emulator">Hone — faux téléchargements GTA 6 PC et vol de comptes</a> · <a href="https://mp1st.com/news/take-two-confirms-gta-6-pc-version">MP1st — les plaintes de Take-Two évoquent une sortie PC</a> · <a href="https://github.com/github/dmca">Dépôt public des plaintes DMCA reçues par GitHub</a> · <a href="https://expcarry.com/fr/gta-6-prix">Prix de GTA 6 en France (Standard 79,99 €, Ultime 99,99 €)</a></span>
+  </footer>
+</main>
+</body>
+</html>
