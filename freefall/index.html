@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · Freefall</title>
+<meta name="description" content="Freefall, l'alternative gratuite à Skydive d'OpenAI : un agent pour Mac qui écoute ta demande, regarde ton écran, puis clique, tape et fait défiler à ta place, avec l'IA de ton choix (OpenAI, Claude, Gemini, OpenRouter ou une IA locale). Installation, IA compatibles, réglages de sécurité, comparatif avec Skydive, HeyClicky et Contrôle vocal d'Apple.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°70 · Freefall">
+<meta property="og:description" content="L'installation, les IA gratuites compatibles et les réglages de sécurité de Freefall, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/freefall.png">
+<meta property="og:url" content="https://repopop.github.io/freefall/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Freefall">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°70</div>
+        <h1>Ton Mac obéit <span>à ta voix</span></h1>
+        <p class="tag">Freefall transforme ta voix en clics : tu dis ce que tu veux, l'IA regarde ton écran et le fait dans tes applis. L'installation, les IA gratuites compatibles et les réglages de sécurité, en français.</p>
+        <div class="chips">
+          <span class="chip">Gratuit (code sous MIT)</span>
+          <span class="chip">Mac à puce Apple (macOS 14+)</span>
+          <span class="chip">13 000+ étoiles sur GitHub</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">Freefall s'installe sur <span class="k">ton Mac</span> (puce Apple, macOS 14 ou plus récent). C'est l'agent (l'écoute, la vue de l'écran, les clics) ; <b>l'IA qui décide vient d'ailleurs</b> : ta clé d'API (OpenAI, Anthropic, Gemini, OpenRouter) ou une IA qui tourne sur ton Mac. Avant de te lancer :</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Appli Mac (DMG)</h3>
+        <p>Le plus simple : le fichier Freefall-macOS.dmg de la page « Releases » du dépôt officiel. L'appli n'est pas encore signée par Apple : au 1er lancement, il faut l'autoriser dans Réglages Système &gt; Confidentialité et sécurité.</p>
+        <span class="pill ok">Le bon choix</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Installation en une ligne ou depuis le code</h3>
+        <p>Un script d'installation (curl … install.sh | sh) ou « make app » depuis le code source (outils en ligne de commande d'Apple et Python 3.11+). Lis toujours un script avant de le lancer.</p>
+        <span class="pill mid">Pour bidouilleurs</span>
+      </div>
+      <div class="sticker opt cloud">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5z"/></svg></span>
+        <h3>L'IA derrière</h3>
+        <p>Soit ta clé d'API (OpenAI, Anthropic, Gemini, OpenRouter), payée à l'usage ; soit une IA locale gratuite avec Ollama, LM Studio ou vLLM, plus lente et moins douée. Windows et Linux existent en préversion.</p>
+        <span class="pill mid">À choisir</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot y">€</span><span><b>« Gratuit », vraiment ?</b> L'appli et son code sont gratuits (licence MIT). Ce qui peut coûter, c'est l'IA : chaque demande consomme des appels à l'API choisie. Avec une IA locale, tout reste gratuit, mais les résultats sont moins bons.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Il voit ton écran et prend ta souris :</b> il demande l'enregistrement de l'écran et l'accessibilité de macOS. Les images de l'écran (seulement ce qui change) partent chez le fournisseur de l'IA choisie, sauf avec une IA locale ; la voix est transcrite par OpenAI par défaut (une option locale existe). Ferme tes mots de passe, mails et banque avant de l'utiliser.</span></li>
+        <li><span class="dot y">!</span><span><b>Tout neuf :</b> le dépôt a été créé le 15 décembre 2026, le lendemain de l'annonce de Skydive. L'appli n'est pas signée par Apple et change tous les jours : attends quelques versions si tu n'aimes pas essuyer les plâtres.</span></li>
+        <li><span class="dot g">🛑</span><span><b>Les garde-fous :</b> un mode « Essai » (Dry-run) qui prévoit sans rien cliquer, un mode « Guide » qui montre où cliquer sans agir, un compte à rebours avant d'envoyer, supprimer, payer ou taper un mot de passe, et Échap deux fois pour tout arrêter.</span></li>
+        <li><span class="dot y">⚠</span><span><b>Pas lié à OpenAI :</b> Freefall est un projet indépendant (développeur : Walid Boulanouar), sans lien avec OpenAI ni avec Skydive.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « cent dollars par mois » = Skydive est réservé aux abonnés ChatGPT Pro (dès 100 $/mois) et Business Premium au lancement ; « sorti le lendemain » = Skydive annoncé le 14 décembre 2026, dépôt Freefall créé le 15 décembre 2026 ; « plus de 13 000 étoiles en deux jours » = 13 391 étoiles le 16 décembre 2026 (API GitHub) ; images : GIF de démonstration et captures officielles du README (comparatif et compte à rebours traduits).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Chercher dans une appli</h3></div>
+        <p>« Trouve Jev dans l'annuaire » : il clique dans la recherche, tape le nom et ouvre le bon résultat, comme dans la démo officielle.</p>
+        <div class="tools"><span class="tool">Voix</span><span class="tool">Clics</span><span class="tool">Recherche</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Remplir un formulaire à la voix</h3></div>
+        <p>Tu dictes, il passe de champ en champ. Avant d'envoyer, le compte à rebours te laisse le temps d'annuler.</p>
+        <div class="tools"><span class="tool">Formulaires</span><span class="tool">Compte à rebours</span><span class="tool">Voix</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Les mails sans les mains</h3></div>
+        <p>Le site du projet le met en avant pour l'accessibilité : lire et écrire ses mails à la voix quand on ne peut pas utiliser la souris.</p>
+        <div class="tools"><span class="tool">Accessibilité</span><span class="tool">Mails</span><span class="tool">Voix</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Apprendre un logiciel</h3></div>
+        <p>En mode « Guide », il montre où cliquer et explique, sans rien toucher : pratique dans un logiciel que tu ne connais pas.</p>
+        <div class="tools"><span class="tool">Mode Guide</span><span class="tool">Explications</span><span class="tool">Sans risque</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Les commandes instantanées</h3></div>
+        <p>« Descends », « onglet suivant » : ces ordres simples partent tout de suite, sans appeler d'IA. Et les développeurs peuvent le brancher à Claude Code, Codex ou Cursor (serveur MCP).</p>
+        <div class="tools"><span class="tool">Sans IA</span><span class="tool">MCP</span><span class="tool">Raccourcis</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 7,2 sur 10" style="background:conic-gradient(#FF9F1C 0 72%,#E7E2F2 72% 100%)"><div>7,2<small>/10</small></div></div>
+        <div>
+          <h3>Prometteur, mais tout neuf</h3>
+          <p>Le projet a explosé en deux jours, son code est public et gratuit, avec de vrais garde-fous ; mais il vient de naître, l'appli n'est pas signée par Apple, et ton écran part chez l'IA choisie.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Version 0.2.0 publiée, modifications plusieurs fois par jour (dernière le 16 décembre 2026).</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Plus de 13 000 étoiles et 2 300 copies (forks) sur GitHub en deux jours ; communauté encore toute jeune.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Pas de télémétrie annoncée, mais les images de l'écran et la voix partent chez les fournisseurs d'IA choisis, sauf en local.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Gratuit sous licence MIT ; tu ne paies que l'IA, ou rien avec une IA locale.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>1/5</span></div>
+          <div class="bar mid"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <p>Projet créé le 15 décembre 2026, version 0.x, appli pas encore signée par Apple.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub (page du projet, README et API), sur le site freefall.run et dans la presse le 16 décembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Freefall</h3><div class="cp"><b>Gratuit</b><small>appli gratuite ; l'IA : ta clé d'API, ou locale et gratuite</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton Mac (+ l'IA choisie)</span><span class="on">macOS (Windows et Linux en préversion)</span></div>
+        <p>Bon pour : Piloter son Mac à la voix avec l'IA de son choix</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>OpenAI Skydive</h3><div class="cp"><b>dès 100 $/mois</b><small>inclus dans ChatGPT Pro (100, 200 ou 500 $/mois) ou Business Premium</small></div></div>
+        <div class="cm"><span class="lvl m">Chez OpenAI (vidéo de l'écran envoyée en direct)</span><span class="on">macOS (appli ChatGPT)</span></div>
+        <p>Bon pour : Les abonnés Pro qui veulent l'agent le plus rapide</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>HeyClicky</h3><div class="cp"><b>Gratuit puis 20 $/mois</b><small>version gratuite ; Clicky Pro à 20 $/mois</small></div></div>
+        <div class="cm"><span class="lvl m">Chez HeyClicky (en ligne)</span><span class="on">macOS (Windows en liste d'attente)</span></div>
+        <p>Bon pour : Un assistant qui guide et lance des tâches en arrière-plan</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Contrôle vocal d'Apple</h3><div class="cp"><b>Gratuit</b><small>intégré à macOS, sans IA</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton Mac</span><span class="on">macOS, iPhone, iPad</span></div>
+        <p>Bon pour : Cliquer à la voix commande par commande, sans rien installer</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>FREEFALL</b><span>si tu veux tester un agent qui agit à ta place, gratuitement, avec l'IA de ton choix, et que tu acceptes un projet tout neuf.</span></li>
+        <li><b>SKYDIVE</b><span>si tu paies déjà ChatGPT Pro et veux l'agent officiel, le plus rapide.</span></li>
+        <li><b>CONTRÔLE VOCAL</b><span>si tu veux juste piloter ton Mac à la voix, sans IA et sans risque.</span></li>
+      </ul>
+      <p class="warnline">Freefall voit ton écran et contrôle ta souris : ferme ce qui est sensible, commence en mode « Essai », et garde Échap à portée de main.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/walidboulanouar/freefall">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">walidboulanouar/<wbr>freefall</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°70 · Freefall · informations vérifiées le 16 décembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/walidboulanouar/freefall">Dépôt GitHub walidboulanouar/freefall (README, GIF et captures officielles, installation)</a> · <a href="https://freefall.run">Site officiel Freefall</a> · <a href="https://openai.com/index/meet-skydive/">OpenAI — Meet Skydive (14/12/2026)</a> · <a href="https://help.openai.com/articles/9793128-about-chatgpt-pro-tiers">OpenAI Help Center — Les offres ChatGPT Pro (100, 200, 500 $)</a> · <a href="https://www.testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac/">TestingCatalog — OpenAI lance Skydive (Pro et Business Premium)</a> · <a href="https://flaviocopes.com/freefall">Flavio Copes — Piloter son Mac à la voix avec Freefall (test)</a> · <a href="https://www.everydev.ai/tools/hey-clicky">EveryDev — Prix de HeyClicky</a></span>
+  </footer>
+</main>
+</body>
+</html>
