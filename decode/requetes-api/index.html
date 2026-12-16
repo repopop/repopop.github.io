@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Les requêtes d'API · RepoPop</title>
+<meta name="description" content="Requêtes d'API : c'est quoi GET, POST, PUT et DELETE. Une requête, c'est un verbe et une adresse : lire, créer, modifier ou supprimer. Exemple sur un réseau social, la différence entre PUT et PATCH, les codes de réponse (200, 404…), comment voir les requêtes dans ton navigateur, et l'histoire du web de 1991 qui ne connaissait que GET.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°41 · Les requêtes d'API">
+<meta property="og:description" content="GET, POST, PUT, DELETE : ce que ton téléphone dit vraiment au serveur. Les requêtes d'API expliquées simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-requetes-api.png">
+<meta property="og:url" content="https://repopop.github.io/decode/requetes-api/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Les requêtes d'API">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°41</div>
+        <h1>Les <span>requêtes d'API</span></h1>
+        <p class="tag">GET, POST, PUT, DELETE : les quatre verbes qu'une appli utilise pour parler à un serveur. Ce qu'ils veulent dire, comment les reconnaître, et comment les voir passer dans ton navigateur.</p>
+        <div class="chips">
+          <span class="chip">Rien à installer</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Quand une appli parle à une <b>API</b> (voir la fiche Décode « C'est quoi une API ? »), elle lui envoie une <b>requête</b>. Une requête contient toujours au moins deux choses : <b>un verbe</b>, qui dit ce qu'on veut faire, et <b>une adresse</b>, qui dit sur quoi. Ces verbes s'appellent les <b>méthodes HTTP</b>. Il en existe une petite dizaine, mais quatre suffisent pour presque tout comprendre.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>GET : lire</h3>
+        <p>« Donne-moi… » : on demande une information sans rien changer. Ouvrir ton fil, afficher une page, lire la météo. C'est de loin le verbe le plus utilisé : chaque page web que tu ouvres commence par un GET.</p>
+        <span class="pill ok">Lecture seule</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>POST : créer</h3>
+        <p>« Voici quelque chose de nouveau » : on envoie des données au serveur pour <b>créer</b> un élément. Publier une photo, poster un commentaire, envoyer un formulaire, payer.</p>
+        <span class="pill ok">Ajoute</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>PUT (et PATCH) : modifier</h3>
+        <p>« Remplace ceci par cela » : <b>PUT</b> remplace un élément entier, <b>PATCH</b> n'en change qu'un morceau (juste la légende d'une photo, par exemple). Beaucoup d'API utilisent PATCH pour les petites modifications.</p>
+        <span class="pill mid">Change</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>DELETE : supprimer</h3>
+        <p>« Efface ça » : on demande au serveur de supprimer un élément. Effacer un commentaire, retirer un article du panier, fermer un compte.</p>
+        <span class="pill mid">Efface</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>GET ne doit rien changer.</b> C'est la règle de base du web : un GET sert seulement à <b>lire</b>. Les navigateurs et les moteurs de recherche peuvent donc l'envoyer sans risque, par exemple pour préparer une page à l'avance.</span></li>
+        <li><span class="dot g">↻</span><span><b>Rejouer ne casse rien… sauf POST.</b> Envoyer deux fois le même GET, PUT ou DELETE donne le même résultat (on dit qu'ils sont <b>idempotents</b>). Deux fois le même POST peut créer <b>deux</b> éléments : c'est pour ça que ton navigateur te prévient avant de renvoyer un formulaire.</span></li>
+        <li><span class="dot y">#</span><span><b>Le serveur répond par un code.</b> <b>200</b> : c'est bon. <b>201</b> : créé. <b>404</b> : introuvable. <b>401 / 403</b> : pas le droit. <b>500</b> : erreur du serveur. Le fameux « Erreur 404 », c'est la réponse à un GET sur une adresse qui n'existe pas.</span></li>
+        <li><span class="dot y">!</span><span><b>Toutes les API ne suivent pas la règle.</b> Ces verbes sont une convention (le style <b>REST</b>). Certaines API, comme celles en <b>GraphQL</b>, font presque tout avec POST : la documentation de l'API dit toujours quel verbe utiliser.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Le verbe ne protège rien.</b> Un DELETE ne demande pas « Tu es sûr ? ». C'est au serveur de vérifier <b>qui</b> envoie la requête (identifiant, clé d'API, jeton). Ne partage jamais une clé d'API : elle permet d'envoyer des requêtes en ton nom.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Comment se passe une requête, et comment la voir de tes propres yeux.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. L'appli prépare la requête</h3></div>
+        <div class="chemin">Verbe › Adresse › Contenu (POST, PUT)</div>
+        <p>Exemple quand tu publies une photo : le verbe <b>POST</b>, l'adresse (par exemple `/photos`) et le <b>contenu</b> : l'image et sa légende. Pour un GET, pas de contenu : le verbe et l'adresse suffisent.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. Le serveur fait l'action</h3></div>
+        <div class="chemin">Lit › Crée › Modifie › Supprime</div>
+        <p>Le serveur regarde le verbe, vérifie que tu as le droit, puis fait l'action demandée dans sa base de données.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. Il répond avec un code</h3></div>
+        <div class="chemin">Code (200, 404…) › Données</div>
+        <p>La réponse contient un <b>code</b> (200 = c'est bon, 404 = introuvable…) et souvent des données, en général au format <b>JSON</b> : le texte que ton appli transforme en jolie page.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. Les voir dans ton navigateur</h3></div>
+        <div class="chemin">Clic droit › Inspecter › Onglet Réseau</div>
+        <p>Sur ordinateur, dans Chrome, Edge ou Firefox : <b>F12</b> (ou clic droit › Inspecter), onglet <b>Réseau</b> (Network), puis recharge la page. Chaque ligne est une requête ; la colonne <b>Méthode</b> affiche GET, POST… (clic droit sur les titres de colonnes pour l'ajouter si elle n'y est pas).</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Le web de 1991 : un seul verbe</h3></div>
+        <div class="chemin">1991 : GET › 1996 : + POST › 1997 : + PUT, DELETE</div>
+        <p>La toute première version de HTTP (dite <b>HTTP/0.9</b>, 1991) ne connaissait que <b>GET</b> : on pouvait lire des pages, pas en publier. <b>POST</b> arrive avec HTTP/1.0 (1996), <b>PUT</b> et <b>DELETE</b> avec HTTP/1.1 (1997), <b>PATCH</b> en 2010.</p>
+        <figure class="shot"><img src="captures/01_http_1991.webp" alt="La page historique du W3C « The Original HTTP as defined in 1991 » : la requête consiste en un seul mot, « GET », suivi de l'adresse du document." loading="lazy"><figcaption>La page historique du W3C « The Original HTTP as defined in 1991 » : la requête consiste en un seul mot, « GET », suivi de l'adresse du document.</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Lire une doc d'API</h3></div>
+        <p>Chaque documentation liste ses adresses avec leur verbe (« GET /meteo », « POST /messages ») : tu sais tout de suite ce qui lit et ce qui modifie.</p>
+        <div class="flow"><span>Doc</span><i>→</i><span>Verbe</span><i>→</i><span>Adresse</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Comprendre une erreur</h3></div>
+        <p>« 404 », « 405 Method Not Allowed » : le code te dit si l'adresse est fausse ou si le verbe n'est pas le bon.</p>
+        <div class="tools"><span class="tool">Codes de réponse</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Tester une API</h3></div>
+        <p>Des outils gratuits comme Bruno, Insomnia, Postman ou la commande curl te laissent choisir le verbe et envoyer une requête à la main.</p>
+        <div class="tools"><span class="tool">Bruno</span><span class="tool">Postman</span><span class="tool">curl</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Automatiser</h3></div>
+        <p>Dans n8n, Make ou Zapier, le bloc « HTTP Request » te demande… une méthode (GET, POST…) et une adresse. Tu sais maintenant quoi choisir.</p>
+        <div class="flow"><span>Méthode</span><i>→</i><span>Adresse</span><i>→</i><span>Résultat</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Comprendre les IA qui agissent</h3></div>
+        <p>Quand une IA « agit pour toi » via un outil ou un connecteur, elle finit souvent par envoyer ce genre de requêtes : lire (GET) ou écrire (POST).</p>
+        <div class="tools"><span class="tool">IA</span><span class="tool">Connecteurs</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Les quatre verbes, c'est la façon la plus courante de parler à une API (le style REST). Il en existe d'autres.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>REST</h3><div class="cp"><b>Une adresse par chose, un verbe par action</b><small>Gratuit (convention)</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">La plupart des API du web</span></div>
+        <p>Bon pour : débuter : c'est ce que montre la vidéo.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>GraphQL</h3><div class="cp"><b>Une seule adresse, on décrit ce qu'on veut</b><small>Gratuit (open source)</small></div></div>
+        <div class="cm"><span class="lvl m">Partout</span><span class="on">GitHub, Shopify…</span></div>
+        <p>Bon pour : récupérer exactement les données voulues en une requête.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>gRPC</h3><div class="cp"><b>Appels rapides entre serveurs</b><small>Gratuit (open source)</small></div></div>
+        <div class="cm"><span class="lvl m">Partout</span><span class="on">Google, microservices</span></div>
+        <p>Bon pour : faire parler des serveurs entre eux, très vite.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>WebSocket</h3><div class="cp"><b>Une ligne ouverte en continu</b><small>Gratuit (standard)</small></div></div>
+        <div class="cm"><span class="lvl m">Navigateurs</span><span class="on">Chats, jeux en ligne, cours de bourse</span></div>
+        <p>Bon pour : recevoir des infos en direct sans redemander.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>une requête, c'est un verbe et une adresse. GET lit, POST crée, PUT (ou PATCH) modifie, DELETE supprime, et le serveur répond par un code. Avec ces quatre mots, tu peux lire n'importe quelle doc d'API.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°41 · Les requêtes d'API · informations et captures vérifiées le 29 novembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Methods">MDN : méthodes de requête HTTP (GET, POST, PUT, DELETE, PATCH…)</a> · <a href="https://developer.mozilla.org/en-US/docs/Glossary/Safe/HTTP">MDN : méthodes sûres (safe) et idempotentes</a> · <a href="https://www.rfc-editor.org/rfc/rfc9110">IETF : RFC 9110, la sémantique HTTP (2022)</a> · <a href="https://www.w3.org/Protocols/HTTP/AsImplemented.html">W3C : The Original HTTP as defined in 1991 (HTTP/0.9, GET seul)</a> · <a href="https://developer.mozilla.org/fr/docs/Web/HTTP/Guides/Evolution_of_HTTP">MDN : l'évolution de HTTP (0.9, 1.0, 1.1, 2, 3)</a> · <a href="https://www.rfc-editor.org/rfc/rfc1945">IETF : RFC 1945, HTTP/1.0 (GET, HEAD, POST, 1996)</a> · <a href="https://www.rfc-editor.org/rfc/rfc5789">IETF : RFC 5789, la méthode PATCH (2010)</a> · <a href="https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Status">MDN : codes de réponse HTTP</a></span>
+  </footer>
+</main>
+</body>
+</html>

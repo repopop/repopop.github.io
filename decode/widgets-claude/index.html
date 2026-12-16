@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Widgets · RepoPop</title>
+<meta name="description" content="Créer un widget iPhone avec Claude expliqué simplement : comment le demander, comment l'ajouter à l'écran d'accueil (pas à pas en captures), ce qu'il peut afficher, les limites de la bêta, et ce que propose Gemini sur Android. En français.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°44 · Widgets">
+<meta property="og:description" content="Claude fabrique tes widgets iPhone, iPad et Android à partir d'une phrase : pas à pas, idées, limites. En français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-widgets-claude.png">
+<meta property="og:url" content="https://repopop.github.io/decode/widgets-claude/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Widgets">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°44</div>
+        <h1>Claude crée<span>tes widgets</span></h1>
+        <p class="tag">Tu décris le widget que tu veux voir, Claude le fabrique pour l'écran d'accueil de ton iPhone, de ton iPad ou d'Android.</p>
+        <div class="chips">
+          <span class="chip">Claude</span>
+          <span class="chip">Offre payante (Pro et +)</span>
+          <span class="chip">5 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Où le trouver</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Et ailleurs ?</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Depuis le <b>14 décembre 2026</b>, tu peux demander à Claude de <b>fabriquer un widget</b> pour l'écran d'accueil de ton <b>iPhone, iPad ou téléphone Android</b>. Tu décris ce que tu veux voir et à quoi ça doit ressembler, Claude code le widget dans la conversation, puis tu l'ajoutes à ton écran d'accueil comme n'importe quel widget. C'est en <b>bêta</b>.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Tu décris, il fabrique</h3>
+        <p>Une phrase suffit : « Crée-moi un widget pour suivre l'eau que je bois. » Tu peux ensuite demander des changements : <b>une couleur, une ligne en moins, une autre taille</b>.</p>
+        <span class="pill ok">En une phrase</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5z"/></svg></span>
+        <h3>Branché sur tes données</h3>
+        <p>Chaque widget peut utiliser <b>une appli connectée à Claude</b> ou <b>des sites que tu autorises</b>. Claude demande d'abord ta permission.</p>
+        <span class="pill ok">Avec ton accord</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <h3>À jour tout seul</h3>
+        <p>Le widget se met à jour en général <b>toutes les 15 à 60 minutes</b>, même quand l'appli Claude est fermée. Si tu n'ouvres pas l'appli pendant <b>7 jours</b>, les mises à jour s'arrêtent.</p>
+        <span class="pill ok">Appli fermée</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">€</span><span><b>Offres payantes uniquement.</b> Les widgets sont en bêta sur les offres <b>Pro, Max et Ultra</b>. Créer un widget, et les demandes qu'il envoie à Claude, comptent dans tes limites d'utilisation.</span></li>
+        <li><span class="dot y">!</span><span><b>iOS 26.4 minimum.</b> Il faut la dernière version de l'appli Claude et <b>iOS 26.4 / iPadOS 26.4</b> ou plus (Android 12 ou plus). La <b>très grande taille</b> demande iOS 27.</span></li>
+        <li><span class="dot r">✗</span><span><b>Pas dans une conversation incognito.</b> On ne peut pas créer de widget en mode incognito. Et on ne peut <b>pas encore partager</b> un widget avec quelqu'un.</span></li>
+        <li><span class="dot g">✓</span><span><b>Des modèles prêts à l'emploi.</b> Dans l'appli Claude, <b>Réglages › Widgets</b> propose des modèles pour démarrer sans rien écrire.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Bêta : il peut se tromper.</b> Claude ne réussit pas toujours le widget du premier coup : redemande-lui en précisant ce qui ne va pas. Les données tapées dans le widget restent sur le téléphone (pas de sauvegarde).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Où le trouver, pas à pas</h2></div>
+    <p class="lead">Il te faut une offre Claude payante, la dernière version de l'appli Claude et iOS 26.4 ou plus. Commence par demander ton widget dans une conversation (par exemple : « Crée-moi un widget pour RepoPop avec mes abonnés et mes vues par jour et par semaine »), puis ouvre une fois l'appli Claude sur ton téléphone.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Appui long sur l'écran d'accueil</h3></div>
+        <div class="chemin">Écran d'accueil › Modifier › Ajouter un widget</div>
+        <p>Touche et maintiens l'écran d'accueil, appuie sur le bouton en haut à gauche, puis sur <b>Ajouter un widget</b>.</p>
+        <figure class="shot"><img src="captures/01_menu_ajouter.webp" alt="Le menu de l'écran d'accueil (iOS 26)." loading="lazy"><figcaption>Le menu de l'écran d'accueil (iOS 26).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Cherche Claude</h3></div>
+        <div class="chemin">Rechercher des widgets › Claude</div>
+        <p>Tape <b>Claude</b> dans la recherche et touche l'appli.</p>
+        <figure class="shot"><img src="captures/02_recherche_claude.webp" alt="Claude dans la liste des widgets." loading="lazy"><figcaption>Claude dans la liste des widgets.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Va jusqu'à « Widgets »</h3></div>
+        <div class="chemin">Claude › Widgets › Ajouter le widget</div>
+        <p>Fais glisser les modèles jusqu'à <b>Widgets</b> (« Demandez à Claude d'en créer un »), choisis la taille, puis touche <b>Ajouter le widget</b>.</p>
+        <figure class="shot"><img src="captures/03_widgets_claude.webp" alt="La page « Widgets » de Claude, en taille moyenne." loading="lazy"><figcaption>La page « Widgets » de Claude, en taille moyenne.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Choisis ton widget</h3></div>
+        <div class="chemin">Appui long sur le widget › Widget › Choisir › RepoPop semaine</div>
+        <p>Le widget affiche « Touchez longuement pour choisir un widget ». Fais un appui long, touche <b>Choisir</b>, puis le widget que Claude t'a fait.</p>
+        <figure class="shot"><img src="captures/04_choisir_widget.webp" alt="Les trois widgets RepoPop créés par Claude." loading="lazy"><figcaption>Les trois widgets RepoPop créés par Claude.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>C'est prêt</h3></div>
+        <div class="chemin">✓ Sur l'écran d'accueil</div>
+        <p>Ton widget s'affiche et se met à jour tout seul. Ici : les vues des 7 derniers jours, jour par jour, par plateforme, et le top des vidéos.</p>
+        <figure class="shot"><img src="captures/05_resultat.webp" alt="Le widget « RepoPop semaine » en grande taille (16/12/2026)." loading="lazy"><figcaption>Le widget « RepoPop semaine » en grande taille (16/12/2026).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Tes stats en un coup d'œil</h3></div>
+        <p>Abonnés, vues, ventes : branche le widget sur ton outil de stats (avec ton accord) et regarde tes chiffres sans ouvrir d'appli.</p>
+        <div class="flow"><span>Tes stats</span><i>→</i><span>Widget</span><i>→</i><span>Écran d'accueil</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Suivre ce que tu bois</h3></div>
+        <p>« Crée-moi un widget pour compter mes verres d'eau » : un bouton pour ajouter un verre, le total du jour.</p>
+        <div class="flow"><span>Un verre</span><i>→</i><span>+1</span><i>→</i><span>Total du jour</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Un compte à rebours</h3></div>
+        <p>Vacances, examen, anniversaire : un widget qui affiche les jours restants, à tes couleurs.</p>
+        <div class="tools"><span class="tool">Vacances</span><span class="tool">Examen</span><span class="tool">Anniversaire</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Ton prochain rendez-vous</h3></div>
+        <p>Avec un agenda connecté à Claude : le prochain rendez-vous, l'heure et le lieu, toujours à jour.</p>
+        <div class="flow"><span>Agenda</span><i>→</i><span>Prochain RDV</span><i>→</i><span>Widget</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Une info du web</h3></div>
+        <p>La météo de ta ville, un prix, le score de ton équipe : à partir d'un site que tu autorises.</p>
+        <div class="tools"><span class="tool">Météo</span><span class="tool">Prix</span><span class="tool">Scores</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Et ailleurs ?</h2></div>
+    <p class="lead">Créer un widget en le décrivant, c'est nouveau. Voici où en sont les autres.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Claude</h3><div class="cp"><b>Widgets (bêta)</b><small>Pro, Max, Ultra</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">iPhone, iPad, Android</span></div>
+        <p>Bon pour : fabriquer <b>n'importe quel widget</b> à partir d'une phrase, branché sur une appli connectée ou un site autorisé.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Gemini</h3><div class="cp"><b>Create My Widget</b><small>Selon l'appareil</small></div></div>
+        <div class="cm"><span class="lvl m">Android</span><span class="on">Android</span></div>
+        <p>Bon pour : le même principe, mais <b>seulement sur Android</b> (Gemini Intelligence).</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Applis de widgets</h3><div class="cp"><b>Widgetsmith et autres</b><small>Gratuites (options payantes)</small></div></div>
+        <div class="cm"><span class="lvl n">Oui</span><span class="on">iPhone, iPad</span></div>
+        <p>Bon pour : personnaliser l'apparence (heure, météo, photos), mais <b>seulement avec les modèles prévus</b> par l'appli.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>CLAUDE</b><span>le plus libre : tu décris, il code, même avec tes propres données.</span></li>
+        <li><b>GEMINI</b><span>si tu es sur Android et que tu utilises déjà Gemini.</span></li>
+        <li><b>APPLIS</b><span>gratuites et simples pour un écran d'accueil joli, mais limitées à leurs modèles.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°44 · Widgets · informations et captures vérifiées le 16 décembre 2026. Les menus et les offres changent souvent : vérifie sur le site de l'éditeur.</span>
+    <span>Sources : <a href="https://claude.com/blog/make-widgets">Claude : Make your own phone widgets with Claude</a> · <a href="https://support.claude.com/fr/articles/18999074-creez-vos-propres-widgets-d-ecran-d-accueil-avec-claude-pour-ios">Aide Claude : Créez vos propres widgets d'écran d'accueil avec Claude pour iOS</a> · <a href="https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/">MacRumors : Claude Can Now Build Custom Home Screen Widgets (14/12/2026)</a> · <a href="https://android-developers.googleblog.com/2009/04/introducing-home-screen-widgets-and.html">Android Developers Blog : Introducing home screen widgets (avril 2009)</a> · <a href="https://www.david-smith.org/blog/2025/09/18/widgetsmith-at-five/">David Smith : iOS 14 apporte les widgets d'écran d'accueil sur iPhone (2020)</a></span>
+  </footer>
+</main>
+</body>
+</html>
