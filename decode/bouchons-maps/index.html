@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Google Maps et les bouchons · RepoPop</title>
+<meta name="description" content="Google Maps et les bouchons expliqués simplement : position et vitesse des téléphones, données regroupées et anonymes, comparaison avec la vitesse normale, prévision par les habitudes, réglages de position et le faux bouchon de Simon Weckert avec 99 téléphones.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°51 · Google Maps et les bouchons">
+<meta property="og:description" content="Maps voit le bouchon avant toi grâce aux téléphones des conducteurs. Expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-bouchons-maps.png">
+<meta property="og:url" content="https://repopop.github.io/decode/bouchons-maps/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Google Maps et les bouchons">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°51</div>
+        <h1>Google Maps <span>et les bouchons</span></h1>
+        <p class="tag">Maps voit le bouchon avant toi parce que les téléphones des conducteurs, dont le tien, lui disent à quelle vitesse on roule. Comment ça marche, comment on l'a piégé, et comment régler ta position.</p>
+        <div class="chips">
+          <span class="chip">Google Maps</span>
+          <span class="chip">Gratuit</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Le trafic de Google Maps vient surtout des <b>téléphones des conducteurs</b>. Ceux qui utilisent Maps avec la position activée envoient où ils sont et à quelle vitesse ils avancent. Google regroupe ces données et en tire la vitesse réelle sur chaque route.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Les téléphones</h3>
+        <p>La source la plus importante selon Google : des données de Maps <b>regroupées et anonymisées</b>, qui donnent la vitesse en temps réel.</p>
+        <span class="pill ok">Source n°1</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>L'historique</h3>
+        <p>Le trafic passé montre ce qui est « normal » pour une route, à une heure et un jour donnés.</p>
+        <span class="pill ok">Pour prévoir</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <h3>Les autorités et les conducteurs</h3>
+        <p>Les autorités locales donnent les limitations, les péages et les routes fermées. Les conducteurs signalent accidents et travaux.</p>
+        <span class="pill mid">En complément</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Regroupé et anonyme.</b> Google dit utiliser des données regroupées et anonymisées pour le trafic. Il ne détaille pas publiquement la méthode exacte ni le nombre minimum de téléphones.</span></li>
+        <li><span class="dot y">!</span><span><b>Le trafic et ton historique, c'est différent.</b> « Vos trajets » enregistre tes déplacements pour toi, si tu l'actives. Ce n'est pas la même chose que la mesure du trafic.</span></li>
+        <li><span class="dot y">?</span><span><b>Le piège des 99 téléphones a ses limites.</b> Selon l'artiste, il fallait que le chariot reste en mouvement, et une voiture qui passait avec Maps effaçait le bouchon. Google n'a pas commenté le cas en détail.</span></li>
+        <li><span class="dot y">≈</span><span><b>Une prévision reste une prévision.</b> Google annonçait en 2020 des heures d'arrivée justes pour plus de 97 % des trajets. Un accident soudain peut toujours tout changer.</span></li>
+        <li><span class="dot r">✗</span><span><b>Pas de téléphone en main au volant.</b> Règle ton trajet et signale un incident à l'arrêt, ou laisse faire le passager.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe entre ton téléphone et la route rouge sur la carte.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. Le signal</h3></div>
+        <div class="chemin">Maps ouvert › Position › Vitesse</div>
+        <p>Ton téléphone sait où il est. En suivant ses positions, on obtient sa <b>vitesse</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. Le mélange</h3></div>
+        <div class="chemin">Ton signal › Celui des autres › Sans les noms</div>
+        <p>Google regroupe les données de nombreux téléphones sur la même route. Un seul téléphone lent ne prouve rien : beaucoup de téléphones lents, si.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. La couleur</h3></div>
+        <div class="chemin">Vitesse mesurée › Vitesse normale › Couleur</div>
+        <p>Sur la carte du trafic, <b>vert</b> veut dire fluide, <b>orange</b> ralenti, <b>rouge</b> bouché, et <b>rouge foncé</b> presque à l'arrêt.</p>
+        <figure class="shot"><img src="captures/01_trafic_paris.webp" alt="Le trafic autour de Paris dans Google Maps, un samedi soir (26 décembre 2026)." loading="lazy"><figcaption>Le trafic autour de Paris dans Google Maps, un samedi soir (26 décembre 2026).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. La prévision</h3></div>
+        <div class="chemin">Trafic en direct › Habitudes › Dans 30 minutes</div>
+        <p>Google combine le direct et les <b>habitudes de la route</b> pour estimer le trafic au moment où tu y arriveras. C'est l'apprentissage automatique qui s'en charge, amélioré avec DeepMind.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>5. Le détour</h3></div>
+        <div class="chemin">Bouchon prévu › Autre route › Nouvel itinéraire</div>
+        <p>Si une autre route devient plus rapide, Maps te la propose, parfois alors que tout roule encore devant toi.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>L'histoire : 99 téléphones dans un chariot</h3></div>
+        <div class="chemin">Berlin › 99 téléphones › Route rouge</div>
+        <p>L'artiste <b>Simon Weckert</b> a eu l'idée lors d'une manifestation du 1er mai à Berlin : Maps y affichait un énorme bouchon, sans une seule voiture. Il a réuni 99 téléphones, chacun avec sa carte SIM et la navigation lancée, dans un petit chariot. La vidéo est sortie en février 2020. Google a répondu avec humour qu'il aimait les usages créatifs de Maps, en voiture, en chariot ou à dos de chameau.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Voir le trafic avant de partir</h3></div>
+        <p>Dans Maps, touche le bouton des calques, puis « Trafic ».</p>
+        <div class="flow"><span>Calques</span><i>→</i><span>Trafic</span><i>→</i><span>Carte en couleurs</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Choisir ton heure de départ</h3></div>
+        <p>Prépare l'itinéraire et change l'heure de départ : la durée estimée suit les habitudes de la route.</p>
+        <div class="flow"><span>Itinéraire</span><i>→</i><span>Heure de départ</span><i>→</i><span>Durée estimée</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Signaler un incident</h3></div>
+        <p>Un accident ou une voie fermée ? Le signalement aide ceux qui arrivent derrière. À faire par le passager.</p>
+        <div class="tools"><span class="tool">Signaler</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Limiter la position</h3></div>
+        <p>Dans les réglages du téléphone, autorise la position pour Maps « seulement pendant l'utilisation ».</p>
+        <div class="flow"><span>Réglages</span><i>→</i><span>Maps</span><i>→</i><span>Position</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Vérifier ton historique</h3></div>
+        <p>Ouvre « Vos trajets » dans Maps pour voir s'il est actif, supprimer des lieux ou le désactiver.</p>
+        <div class="tools"><span class="tool">Vos trajets</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">D'autres services montrent le trafic, avec des recettes proches.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Google Maps</h3><div class="cp"><b>Téléphones + historique</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Android, iPhone, web</span></div>
+        <p>Bon pour : tout faire dans une seule appli.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Waze</h3><div class="cp"><b>Vitesse + signalements</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Android, iPhone</span></div>
+        <p>Bon pour : les alertes entre conducteurs. Appartient aussi à Google.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Plans d'Apple</h3><div class="cp"><b>Données anonymes regroupées</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Appareils Apple</span><span class="on">iPhone, Mac</span></div>
+        <p>Bon pour : ceux qui restent chez Apple, avec des identifiants aléatoires.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Bison Futé</h3><div class="cp"><b>Prévisions de l'État</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">France</span><span class="on">Web</span></div>
+        <p>Bon pour : choisir son jour de départ en vacances.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>ton téléphone donne sa position et sa vitesse, Google les mélange à celles des autres, compare avec la normale et devine la suite. Coincé dans un bouchon, tu préviens ceux de derrière.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°51 · Google Maps et les bouchons · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://developers.google.com/maps/documentation/roads-management-insights/data?hl=fr">Google Maps Platform : les sources des données de trafic</a> · <a href="https://blog.google/products-and-platforms/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/">Google : comment Maps prévoit le trafic (2020)</a> · <a href="https://googleblog.blogspot.com/2009/08/bright-side-of-sitting-in-traffic.html">Google : la mesure des bouchons par les téléphones (2009)</a> · <a href="https://9to5google.com/2020/02/04/google-maps-hack/">9to5Google : les 99 téléphones et la réponse de Google</a> · <a href="https://androidauthority.com/fake-google-maps-traffic-simon-weckert-1084376">Android Authority : entretien avec Simon Weckert</a> · <a href="https://www.apple.com/legal/privacy/data/fr/apple-maps/">Apple : Plans et confidentialité</a></span>
+  </footer>
+</main>
+</body>
+</html>
