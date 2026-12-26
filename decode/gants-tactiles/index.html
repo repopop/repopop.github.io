@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Les gants tactiles · RepoPop</title>
+<meta name="description" content="Pourquoi un écran tactile ne marche pas avec des gants : la grille invisible sous la vitre, le champ électrique, le doigt qui conduit, la laine qui isole, le fil conducteur des gants tactiles, le réglage Sensibilité tactile des Samsung Galaxy et l'histoire de la saucisse coréenne.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°57 · Les gants tactiles">
+<meta property="og:description" content="Ton écran ignore ton gant, mais obéit à une saucisse. Expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-gants-tactiles.png">
+<meta property="og:url" content="https://repopop.github.io/decode/gants-tactiles/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Les gants tactiles">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°57</div>
+        <h1>Les gants <span>tactiles</span></h1>
+        <p class="tag">Ton téléphone ignore ton gant en laine, mais il répond à une saucisse. Ce que ton écran sent vraiment, pourquoi la laine le bloque, et comment le toucher sans te geler les doigts.</p>
+        <div class="chips">
+          <span class="chip">Rien à installer</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">L'écran de ton téléphone est dit <b>capacitif</b>. Il ne mesure ni la force ni la chaleur de ton doigt : il surveille un minuscule <b>champ électrique</b> à la surface de la vitre, et repère ce qui le perturbe. Pour ça, il faut une matière qui <b>conduit l'électricité</b>, comme ton corps.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Écran capacitif</h3>
+        <p>Celui des smartphones et des tablettes. Il réagit à un doigt nu, à un stylet conducteur… ou à une saucisse.</p>
+        <span class="pill ok">Doigt nu</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Écran résistif</h3>
+        <p>Celui de certains terminaux et machines. Deux couches se touchent quand tu appuies : il marche donc avec un gant ordinaire.</p>
+        <span class="pill ok">Pression</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Gant tactile</h3>
+        <p>Un gant avec un <b>fil conducteur</b>, ou une matière conductrice, au bout des doigts. Il fait le lien entre ta peau et l'écran.</p>
+        <span class="pill mid">Selon le gant</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Ce n'est pas la chaleur.</b> Un doigt froid conduit aussi. Si l'écran répond mal l'hiver, regarde plutôt du côté d'une peau très sèche ou d'un écran mouillé.</span></li>
+        <li><span class="dot y">!</span><span><b>Certains gants fins marchent.</b> Un gant très fin, en latex ou en nitrile par exemple, laisse parfois passer assez d'effet électrique. La laine, épaisse et pleine d'air, éloigne trop le doigt.</span></li>
+        <li><span class="dot y">⚠</span><span><b>Un gant tactile peut s'user.</b> Quand la matière conductrice est un simple revêtement, elle part avec les frottements et les lavages. Un fil tissé dans le gant tient mieux.</span></li>
+        <li><span class="dot r">✗</span><span><b>L'eau trouble l'écran.</b> Pluie ou neige fondue peuvent créer de faux appuis. Essuie l'écran avant d'accuser tes gants.</span></li>
+        <li><span class="dot y">?</span><span><b>La saucisse : une histoire de presse.</b> Le chiffre de +39 % vient d'un article coréen repris par la presse tech en février 2010. Le lien avec l'iPhone n'est pas prouvé.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe quand tu touches ton écran, avec puis sans gant.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. La grille</h3></div>
+        <div class="chemin">Vitre › Lignes et colonnes</div>
+        <p>Sous la vitre, des lignes et des colonnes conductrices et transparentes forment une <b>grille</b>. À chaque croisement, l'écran entretient un petit champ électrique.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. Le doigt nu</h3></div>
+        <div class="chemin">Contact › Champ modifié</div>
+        <p>Ton corps conduit l'électricité. Près d'un croisement, ton doigt <b>détourne un peu de charge</b>. C'est sans danger et tu ne sens rien.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. Le calcul</h3></div>
+        <div class="chemin">Croisements touchés › Position</div>
+        <p>Une puce compare les croisements, trouve ceux qui ont changé et en déduit l'endroit exact.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. Le gant en laine</h3></div>
+        <div class="chemin">Laine › Isolant › Rien</div>
+        <p>La laine n'est pas conductrice et tient ton doigt à distance. Le champ bouge trop peu : pour l'écran, personne n'a touché.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>5. Le gant tactile</h3></div>
+        <div class="chemin">Peau › Fil conducteur › Écran</div>
+        <p>Un fil très fin, souvent avec du cuivre ou de l'argent, relie ta peau à la vitre. L'écran croit voir un doigt nu.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>L'histoire de la saucisse</h3></div>
+        <div class="chemin">Hiver 2010 › Corée du Sud › +39 %</div>
+        <p>En plein froid, des utilisateurs d'iPhone gardent leurs gants et se servent d'une petite saucisse comme <b>stylet</b>. Selon un article coréen, les ventes de la marque en supérette ont augmenté de 39 % en un an.</p>
+        <figure class="shot"><img src="captures/01_saucisse_the_register.webp" alt="L'article de The Register, 12 février 2010." loading="lazy"><figcaption>L'article de The Register, 12 février 2010.</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Samsung : active le bon réglage</h3></div>
+        <p>« Sensibilité tactile » rend l'écran plus réactif avec des gants ou un film de protection. L'option peut manquer sur certains modèles.</p>
+        <div class="flow"><span>Paramètres</span><i>→</i><span>Affichage</span><i>→</i><span>Sensibilité tactile</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Bien choisir ses gants</h3></div>
+        <p>Cherche un fil conducteur <b>tissé</b>, sur plusieurs doigts. Un gant bien ajusté marche mieux : l'air au bout du doigt gêne.</p>
+        <div class="tools"><span class="tool">Fil tissé</span><span class="tool">Bonne taille</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Utiliser un stylet</h3></div>
+        <p>Un stylet « capacitif » a une pointe conductrice. Un capuchon de stylo en plastique, lui, ne fera rien.</p>
+        <div class="tools"><span class="tool">Stylet capacitif</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Répondre sans toucher</h3></div>
+        <p>Prends l'appel avec tes écouteurs, ta montre ou la voix : les gants restent en place.</p>
+        <div class="tools"><span class="tool">Écouteurs</span><span class="tool">Montre</span><span class="tool">Voix</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Dépanner un écran capricieux</h3></div>
+        <p>Essuie l'écran, retire le film de protection s'il se décolle, puis redémarre.</p>
+        <div class="flow"><span>Essuyer</span><i>→</i><span>Vérifier le film</span><i>→</i><span>Redémarrer</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Avec quoi peux-tu toucher un écran de smartphone ?</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Doigt nu</h3><div class="cp"><b>Il conduit</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">Tous les smartphones</span></div>
+        <p>Bon pour : tout, sauf par grand froid.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Gant en laine</h3><div class="cp"><b>Il isole</b><small>Déjà chez toi</small></div></div>
+        <div class="cm"><span class="lvl n">Non</span><span class="on">Aucun, sauf exception</span></div>
+        <p>Bon pour : garder les mains au chaud.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Gant tactile</h3><div class="cp"><b>Fil conducteur</b><small>Payant</small></div></div>
+        <div class="cm"><span class="lvl m">Oui, selon le gant</span><span class="on">Tous les smartphones</span></div>
+        <p>Bon pour : répondre vite dehors.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Gant fin (nitrile)</h3><div class="cp"><b>Très mince</b><small>Payant</small></div></div>
+        <div class="cm"><span class="lvl m">Parfois</span><span class="on">Selon le téléphone</span></div>
+        <p>Bon pour : le bricolage ou le travail.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Stylet capacitif</h3><div class="cp"><b>Pointe conductrice</b><small>Payant</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">Tous les smartphones</span></div>
+        <p>Bon pour : les gros gants d'hiver.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>ton écran repère ce qui conduit l'électricité. Le doigt conduit, la laine isole, le fil conducteur remplace la peau. Sur un Samsung Galaxy, essaie d'abord « Sensibilité tactile ».</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°57 · Les gants tactiles · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://ti.com/document-viewer/lit/html/TIDUE90/mutual-capacitance-t5367504-9">Texas Instruments : la capacité mutuelle, lignes, colonnes et doigt</a> · <a href="https://scienceline.org/2012/01/okay-but-how-do-touch-screens-actually-work/">Scienceline : comment marche un écran tactile</a> · <a href="https://ushl.samsung.com/ch_fr/support/mobile-devices/comment-utiliser-ton-ecran-avec-des-gants">Samsung : utiliser son écran avec des gants</a> · <a href="https://www.theregister.com/2010/02/12/korean_sausage_stylus/">The Register : la saucisse et l'iPhone (12 février 2010)</a> · <a href="https://mediadevil.com/blogs/guides/how-do-touchscreen-gloves-actually-work-and-why-cheap-ones-stop-working">MediaDevil : les gants tactiles et leur usure</a></span>
+  </footer>
+</main>
+</body>
+</html>

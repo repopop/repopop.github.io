@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le spam · RepoPop</title>
+<meta name="description" content="Le spam : c'est quoi, comment marche un filtre antispam, pourquoi ne pas cliquer sur « Se désabonner » dans un mail louche, comment signaler un spam dans Gmail, Outlook et sur iPhone, les SMS au 33700, et l'histoire du premier spam connu en 1978.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°58 · Le spam">
+<meta property="og:description" content="Pourquoi « Se désabonner » peut être une mauvaise idée, expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-spam.png">
+<meta property="og:url" content="https://repopop.github.io/decode/spam/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le spam">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°58</div>
+        <h1>Le <span>spam</span></h1>
+        <p class="tag">Ta messagerie a un videur. Voici comment il trie tes mails, quand « Se désabonner » est une bonne idée, et quand c'est un piège.</p>
+        <div class="chips">
+          <span class="chip">Gmail · Outlook · iPhone</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un <b>spam</b> est un message que tu n'as pas demandé, envoyé en masse. Certains font juste de la publicité, d'autres cherchent à te voler des données ou de l'argent : c'est l'<b>hameçonnage</b>.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Une affaire de nombre</h3>
+        <p>En 2008, des chercheurs américains ont observé près de 350 millions de spams : <b>28 commandes</b> au total, soit une pour 12,5 millions de messages.</p>
+        <span class="pill mid">Presque rien</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>Un tri avant ta boîte</h3>
+        <p>Le filtre examine chaque mail avant toi. Google annonce que Gmail bloque <b>plus de 99,9 %</b> du spam, de l'hameçonnage et des logiciels malveillants.</p>
+        <span class="pill ok">Automatique</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>« Se désabonner », oui ou non ?</h3>
+        <p><b>Oui</b> pour une marque que tu connais. <b>Non</b> pour un inconnu : le clic peut confirmer que ton adresse est active, ou mener à un site piégé.</p>
+        <span class="pill no">Inconnu = non</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Ne réponds jamais à un spam.</b> La CNIL le rappelle : répondre confirme que ton adresse est valide. N'ouvre pas non plus les pièces jointes et ne clique pas sur les liens.</span></li>
+        <li><span class="dot y">!</span><span><b>« Peut-être », pas « toujours ».</b> Un clic sur un faux « Se désabonner » ne déclenche pas forcément une avalanche de spams. C'est un risque inutile, puisque signaler suffit.</span></li>
+        <li><span class="dot y">↔</span><span><b>Le filtre se trompe parfois.</b> Regarde ton dossier spam de temps en temps. Un mail normal s'y trouve ? Indique que ce n'est pas un spam : le filtre apprend aussi de ça.</span></li>
+        <li><span class="dot g">✓</span><span><b>Une adresse par usage.</b> La CNIL conseille d'avoir plusieurs adresses : une pour les achats, une pour les réseaux sociaux, une pour tes proches.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce que regarde le videur, puis comment lui donner un coup de main.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>D'où vient le mail ?</h3></div>
+        <div class="chemin">Serveur › Domaine</div>
+        <p>Le filtre regarde l'adresse du serveur qui envoie (adresse IP) et le nom de domaine : ont-ils bonne ou mauvaise réputation ?</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>L'expéditeur est-il authentifié ?</h3></div>
+        <div class="chemin">Signature › Vérifiée ou non</div>
+        <p>Un mail sérieux porte une preuve technique que son domaine a bien autorisé l'envoi. Sans elle, n'importe qui peut écrire un faux nom d'expéditeur.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>D'autres l'ont-ils signalé ?</h3></div>
+        <div class="chemin">Signalements › Apprentissage</div>
+        <p>Quand tu marques un mail comme spam, ou comme normal, le filtre en tient compte. C'est ce que montre l'entraînement du videur dans la vidéo.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Signaler dans Gmail</h3></div>
+        <div class="chemin">Ouvre ou coche le mail › Signaler comme spam</div>
+        <p>Le bouton est en haut, avec un point d'exclamation. Pour un expéditeur que tu connais, Gmail propose souvent son propre lien <b>Se désabonner</b> à côté du nom.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Signaler dans Outlook</h3></div>
+        <div class="chemin">Signaler › Courrier indésirable</div>
+        <p>Sélectionne le message, ouvre le menu <b>Signaler</b>, puis choisis de le signaler comme indésirable.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Sur iPhone (Mail)</h3></div>
+        <div class="chemin">Glisse vers la gauche › Options › Placer dans Indésirables</div>
+        <p>Fais glisser le mail vers la gauche, touche Options, puis place-le dans les indésirables.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>Pour un SMS : le 33700</h3></div>
+        <div class="chemin">Transférer › 33700</div>
+        <p>Transfère le SMS au <b>33700</b>, sans commentaire. Tu reçois ensuite un message qui te demande de compléter le signalement.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">8</span><h3>L'histoire : 3 mai 1978</h3></div>
+        <div class="chemin">1978 › 397 adresses</div>
+        <p><b>Gary Thuerk</b>, qui travaille pour le fabricant d'ordinateurs DEC, invite d'un coup 397 comptes d'Arpanet, l'ancêtre d'Internet, à une démonstration. On lui fait promettre de ne pas recommencer. Il affirme en avoir tiré <b>13 ou 14 millions de dollars</b> de ventes ; dans une autre interview, il parle de 10 à 12 millions. Le mot « spam » vient d'une marque de viande en boîte, répétée sans fin dans un sketch des Monty Python de 1970.</p>
+        <figure class="shot"><img src="captures/01_guinness_1978.webp" alt="Fiche du record chez Guinness World Records (26/12/2026, collage de photos retiré)." loading="lazy"><figcaption>Fiche du record chez Guinness World Records (26/12/2026, collage de photos retiré).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Trier un mail en 5 secondes</h3></div>
+        <p>Tu connais l'expéditeur ? Désabonne-toi. Tu ne le connais pas ? Signale.</p>
+        <div class="flow"><span>Mail</span><i>→</i><span>Connu ?</span><i>→</i><span>Signaler</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Faire le ménage dans les newsletters</h3></div>
+        <p>Pour les marques où tu as un compte, le désabonnement est la bonne solution.</p>
+        <div class="tools"><span class="tool">Se désabonner</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Aider la CNIL</h3></div>
+        <p>Sur signal-spam.fr, tes signalements servent à repérer les principaux expéditeurs de spam en France.</p>
+        <div class="tools"><span class="tool">Signal Spam</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Cacher ta vraie adresse</h3></div>
+        <p>Avec iCloud+ (payant), « Masquer mon adresse e-mail » crée une adresse unique qui renvoie vers la tienne. Elle reçoit du spam ? Tu la désactives.</p>
+        <div class="flow"><span>Adresse unique</span><i>→</i><span>Ta boîte</span><i>→</i><span>Désactiver</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Stopper un SMS louche</h3></div>
+        <p>Colis, amende, compte bloqué : transfère au 33700, puis bloque le numéro.</p>
+        <div class="flow"><span>SMS</span><i>→</i><span>33700</span><i>→</i><span>Bloquer</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Le bon geste dépend du message, pas de la messagerie.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Signaler comme spam</h3><div class="cp"><b>Range le mail et entraîne le filtre</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Mail inconnu</span><span class="on">Gmail, Outlook, Mail</span></div>
+        <p>Bon pour : tout ce que tu n'as pas demandé.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Se désabonner</h3><div class="cp"><b>Demande à la marque d'arrêter</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Marque connue</span><span class="on">Lien du mail ou bouton de la messagerie</span></div>
+        <p>Bon pour : les newsletters d'une vraie marque.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Bloquer l'expéditeur</h3><div class="cp"><b>Écarte une adresse précise</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Une seule adresse</span><span class="on">Toutes</span></div>
+        <p>Bon pour : une personne qui insiste.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Répondre « stop »</h3><div class="cp"><b>Confirme que tu lis tes mails</b><small>À éviter</small></div></div>
+        <div class="cm"><span class="lvl n">Jamais à un spam</span><span class="on">Mail</span></div>
+        <p>Bon pour : rien : ton adresse est confirmée.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>expéditeur inconnu : tu signales, sans cliquer ni répondre. Marque connue : tu te désabonnes. Chaque signalement rend le filtre un peu meilleur.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°58 · Le spam · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.cnil.fr/fr/cnil-direct/question/que-faire-contre-les-spams?visiteur=part">CNIL : que faire contre les spams ?</a> · <a href="https://www.avg.com/fr/signal/how-to-unsubscribe-from-emails">AVG : se désabonner, quand et comment</a> · <a href="https://workspace.google.com/blog/ja/identity-and-security/an-overview-of-gmails-spam-filters">Google : les filtres antispam de Gmail</a> · <a href="https://support.google.com/mail/answer/1366858?hl=fr">Aide Gmail : signaler du spam</a> · <a href="https://cacm.acm.org/?p=25745">Étude « Spamalytics » (Communications of the ACM, 2009)</a> · <a href="https://www.guinnessworldrecords.com/world-records/oldest-electronic-spam">Guinness World Records : le plus ancien spam</a> · <a href="https://www.datamation.com/security/father-of-spam-speaks-out-on-his-legacy/">Datamation : entretien avec Gary Thuerk</a> · <a href="https://merriam-webster.com/wordplay/how-junk-email-came-to-be-called-spam">Merriam-Webster : l'origine du mot spam</a> · <a href="https://www.cnil.fr/fr/cnil-direct/question/comment-lutter-contre-les-spams-par-sms-ou-mms">CNIL : les spams par SMS et le 33700</a> · <a href="https://support.apple.com/fr-afri/guide/icloud/mm9d9012c9e8/icloud">Apple : Masquer mon adresse e-mail</a></span>
+  </footer>
+</main>
+</body>
+</html>

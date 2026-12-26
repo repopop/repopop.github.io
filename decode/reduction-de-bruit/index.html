@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · La réduction de bruit · RepoPop</title>
+<meta name="description" content="La réduction de bruit active expliquée simplement : les micros, la vague inverse, pourquoi elle marche sur un train et moins sur une voix, le rôle de la mousse, les bons réglages, et l'idée d'Amar Bose née dans un avion en 1978.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°55 · La réduction de bruit">
+<meta property="og:description" content="Ton casque ajoute du son pour effacer le bruit. La réduction de bruit expliquée simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-reduction-de-bruit.png">
+<meta property="og:url" content="https://repopop.github.io/decode/reduction-de-bruit/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de La réduction de bruit">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°55</div>
+        <h1>La réduction <span>de bruit</span></h1>
+        <p class="tag">Ton casque ajoute du son pour effacer celui de l'avion. Comment deux vagues s'annulent, pourquoi tu entends encore ton voisin, et comment gagner en silence.</p>
+        <div class="chips">
+          <span class="chip">Rien à installer</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">La <b>réduction de bruit active</b> (souvent notée <b>ANC</b>) efface une partie du bruit extérieur avec… un autre son. Des <b>micros</b> écoutent ce qui t'entoure, et le casque joue la <b>vague inverse</b> : quand l'une monte, l'autre descend, et les deux s'annulent.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>La réduction active</h3>
+        <p>De l'électronique : des micros, un calcul, une vague inverse. Très forte sur les sons <b>graves et réguliers</b> : avion, train, climatisation.</p>
+        <span class="pill ok">Sons graves</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>L'isolation passive</h3>
+        <p>La coque et la mousse, qui bloquent le son comme un mur. Surtout utile sur les sons <b>aigus ou soudains</b>, que l'électronique rattrape mal.</p>
+        <span class="pill ok">Sons aigus</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 12h.01M11 12h6"/></svg></span>
+        <h3>Les deux ensemble</h3>
+        <p>Un bon casque combine les deux. Si la mousse colle mal à tes oreilles, le bruit entre par la fuite.</p>
+        <span class="pill mid">Dépend du port</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>Moins de bruit, pas zéro bruit.</b> « Fait taire l'avion » est un raccourci : le grondement baisse beaucoup, il ne disparaît pas.</span></li>
+        <li><span class="dot g">✓</span><span><b>Ça marche sans musique.</b> Tu peux allumer la réduction de bruit seule, pour lire ou travailler au calme.</span></li>
+        <li><span class="dot y">⚡</span><span><b>Ça consomme de la batterie.</b> Les micros et le calcul tournent en continu : l'autonomie baisse quand la fonction est allumée.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Prudence dans la rue.</b> Tu entends moins ce qui arrive. À pied ou à vélo, coupe-la ou passe en mode transparence.</span></li>
+        <li><span class="dot y">?</span><span><b>Bose n'a pas inventé le principe.</b> L'Allemand Paul Lueg a obtenu un brevet américain sur l'idée dès 1936. Amar Bose a imaginé sa version pour casque en 1978.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe entre le moteur de l'avion et ton oreille.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. Le bruit arrive</h3></div>
+        <div class="chemin">Moteur › Vague › Ton oreille</div>
+        <p>Un son est une vibration de l'air : la pression monte, puis descend, encore et encore.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. Les micros écoutent</h3></div>
+        <div class="chemin">Micros › Mesure</div>
+        <p>De petits micros, sur le casque, captent le bruit autour de toi en continu.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. Le casque calcule</h3></div>
+        <div class="chemin">Bruit mesuré › Vague inversée</div>
+        <p>Une puce fabrique la même vague, mais <b>à l'envers</b> : un creux en face de chaque bosse.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. Les vagues s'annulent</h3></div>
+        <div class="chemin">+ 1 › - 1 › 0</div>
+        <p>Le haut-parleur joue la vague inverse <b>en plus</b> de ta musique. Dans l'oreille, bruit et vague inverse se compensent.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>5. La voix passe encore</h3></div>
+        <div class="chemin">Voix › Change vite › Trop tard</div>
+        <p>Un grondement est lent et régulier, donc facile à suivre. Une voix est plus aiguë et change sans arrêt : le moindre retard suffit à rater l'annulation. La mousse prend le relais.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>L'histoire : un crayon dans un avion</h3></div>
+        <div class="chemin">1978 : l'idée › 1986 : le Voyager › 1989 : en vente</div>
+        <p>Le 19 avril 1978, entre Zurich et Boston, Amar Bose essaie les nouveaux écouteurs de la compagnie : le bruit de l'avion gâche la musique. À l'arrivée, il a son concept. En 1986, deux prototypes accompagnent Dick Rutan et Jeana Yeager dans leur tour du monde sans escale, à bord du Voyager. En 1989, Bose vend un premier casque antibruit pour pilotes.</p>
+        <figure class="shot"><img src="captures/02_page_bose_1978.webp" alt="La chronologie officielle de Bose, année 1978 (timeline.bose.com)." loading="lazy"><figcaption>La chronologie officielle de Bose, année 1978 (timeline.bose.com).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Vérifie la mousse</h3></div>
+        <p>Cheveux, lunettes ou coussinet usé laissent passer le bruit. Replace le casque, et change les coussinets s'ils sont craquelés.</p>
+        <div class="flow"><span>Fuite</span><i>→</i><span>Replacer</span><i>→</i><span>Plus calme</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Écouteurs : change d'embout</h3></div>
+        <p>Essaie les autres tailles fournies : le bon embout ferme bien l'oreille sans faire mal.</p>
+        <div class="tools"><span class="tool">Embouts S / M / L</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Avion et train</h3></div>
+        <p>C'est là que la réduction active est la plus forte. Allume-la avant de monter le volume : tu écouteras moins fort.</p>
+        <div class="flow"><span>Allumer</span><i>→</i><span>Baisser le volume</span><i>→</i><span>Écouter</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Voisin bavard</h3></div>
+        <p>Ajoute une musique douce ou un bruit de pluie : ce son couvre une partie des voix que le casque ne sait pas effacer.</p>
+        <div class="tools"><span class="tool">Bruit blanc</span><span class="tool">Pluie</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Annonce en gare</h3></div>
+        <p>Passe en mode transparence : les micros te laissent entendre l'extérieur sans retirer le casque.</p>
+        <div class="tools"><span class="tool">Mode transparence</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">D'autres façons d'avoir moins de bruit. Chacune a son point fort.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Réduction active</h3><div class="cp"><b>Vague inverse</b><small>Casque compatible</small></div></div>
+        <div class="cm"><span class="lvl y">Très courant</span><span class="on">Casques et écouteurs</span></div>
+        <p>Bon pour : l'avion, le train, la climatisation.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Casque fermé</h3><div class="cp"><b>Isolation par la mousse</b><small>Tous les prix</small></div></div>
+        <div class="cm"><span class="lvl m">Partout</span><span class="on">Tous les casques fermés</span></div>
+        <p>Bon pour : les sons aigus, sans batterie.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Bouchons d'oreilles</h3><div class="cp"><b>Bloquent le son</b><small>Petit prix</small></div></div>
+        <div class="cm"><span class="lvl m">Pharmacie, magasin</span><span class="on">Aucun appareil</span></div>
+        <p>Bon pour : dormir, sans musique.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Bruit blanc</h3><div class="cp"><b>Couvre les sons</b><small>Souvent gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Applis, enceintes</span><span class="on">Téléphone, enceinte</span></div>
+        <p>Bon pour : masquer des voix.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Mode transparence</h3><div class="cp"><b>Laisse entrer le son</b><small>Intégré</small></div></div>
+        <div class="cm"><span class="lvl n">Beaucoup de modèles</span><span class="on">Casques et écouteurs</span></div>
+        <p>Bon pour : rester attentif dans la rue.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>des micros, une vague inverse, et les deux s'annulent. Le casque gère les graves, la mousse gère les aigus : si ça isole mal, commence par la mousse.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°55 · La réduction de bruit · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://timeline.bose.com/decade/the-seventies">Bose : l'idée de 1978 (chronologie officielle)</a> · <a href="https://timeline.bose.com/decade/the-eighties">Bose : le Voyager en 1986, le casque de 1989</a> · <a href="https://www.bose.com/about/our-history">Bose : l'histoire de la marque</a> · <a href="https://www.sonos.com/en-us/blog/how-does-noise-canceling-work">Sonos : comment marche la réduction de bruit</a> · <a href="https://www.whathifi.com/advice/how-things-work-active-noise-cancelling-headphones">What Hi-Fi? : la réduction de bruit active</a> · <a href="https://patents.google.com/patent/US2043416">Brevet de Paul Lueg (US 2043416, 1936)</a></span>
+  </footer>
+</main>
+</body>
+</html>

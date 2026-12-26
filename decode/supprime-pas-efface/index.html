@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Supprimé, pas effacé · RepoPop</title>
+<meta name="description" content="Fichier supprimé : pourquoi il est souvent encore récupérable, la différence entre disque dur et SSD, comment détruire un disque avant de le jeter, vendre ou donner son PC sans risque, et retrouver un fichier effacé par erreur.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°54 · Supprimé, pas effacé">
+<meta property="og:description" content="Vider la corbeille n'efface pas tes fichiers. Que faire avant de jeter un disque, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-supprime-pas-efface.png">
+<meta property="og:url" content="https://repopop.github.io/decode/supprime-pas-efface/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Supprimé, pas effacé">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°54</div>
+        <h1>Supprimé, <span>pas effacé</span></h1>
+        <p class="tag">Vider la corbeille raye le nom du fichier, pas son contenu. Voici ce qui reste sur ton disque, et comment le détruire avant de le jeter.</p>
+        <div class="chips">
+          <span class="chip">Windows · Mac</span>
+          <span class="chip">Gratuit</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Quand tu supprimes un fichier et vides la corbeille, l'ordinateur ne détruit pas le contenu : il marque sa place comme <b>libre</b>. Tant que rien de neuf ne s'écrit dessus, un logiciel de récupération peut souvent le retrouver.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Disque dur : le contenu reste</h3>
+        <p>Les données restent sur les plateaux jusqu'à ce que d'autres les remplacent. Ça peut durer longtemps.</p>
+        <span class="pill no">Souvent récupérable</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>SSD : souvent nettoyé</h3>
+        <p>La commande <b>TRIM</b> prévient le SSD, qui vide ensuite les cases libérées. Selon le branchement et les réglages, elle peut ne pas passer, par exemple sur certains SSD externes.</p>
+        <span class="pill mid">Pas garanti</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Disque en panne : pareil</h3>
+        <p>Un disque qui ne démarre plus garde ses données. Un spécialiste peut parfois les lire.</p>
+        <span class="pill no">À détruire aussi</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Protège-toi avant de percer.</b> Lunettes et gants, disque <b>sorti du PC</b>, débranché et bien serré dans un étau. Les plateaux en verre peuvent éclater. Jamais de feu ni de micro-ondes.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Ne perce jamais un téléphone ou un PC entier.</b> Leur <b>batterie</b> peut prendre feu. Sors le disque d'abord. Pour un téléphone : réinitialisation, puis point de collecte.</span></li>
+        <li><span class="dot y">!</span><span><b>Sauvegarde avant.</b> Une fois percé, c'est perdu pour de bon. Vérifie que tes photos et tes papiers sont ailleurs, et ouvre la copie pour être sûr.</span></li>
+        <li><span class="dot y">↔</span><span><b>Percer n'est pas parfait.</b> C'est très dissuasif à la maison, mais un laboratoire pourrait lire des morceaux. Pour des données très sensibles : <b>broyage</b> par un professionnel.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe quand tu supprimes, puis quoi faire avant de te séparer d'un disque.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. Le nom est rayé</h3></div>
+        <div class="chemin">Supprimer › Corbeille vidée</div>
+        <p>Ton disque est un gros livre avec un sommaire. Supprimer raye <b>une ligne du sommaire</b>. La page reste écrite, sa place est juste marquée « libre ».</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. La page attend</h3></div>
+        <div class="chemin">Place libre › Nouveau fichier</div>
+        <p>Tant qu'aucun fichier ne s'écrit par-dessus, on peut la relire. Le <b>formatage rapide</b> ne fait pas mieux : il refait surtout le sommaire.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. Tu jettes un disque dur</h3></div>
+        <div class="chemin">Sauvegarder › Sortir le disque › Percer › Déchetterie</div>
+        <p>Perce-le de part en part à <b>plusieurs endroits</b>, à travers les plateaux (la partie ronde). Vaut aussi pour un disque <b>en panne</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. Tu jettes un SSD</h3></div>
+        <div class="chemin">Ouvrir › Repérer les puces › Percer chaque puce</div>
+        <p>Un SSD n'a pas de plateau : tout est dans les <b>puces noires</b>. Un trou à côté ne sert à rien. Il peut y en avoir des deux côtés.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>5. Puis la déchetterie</h3></div>
+        <div class="chemin">Point de collecte › Pas la poubelle</div>
+        <p>Un disque est un déchet électronique. Dépose-le en <b>déchetterie</b> ou dans un magasin d'au moins 400 m² qui vend ce type d'appareils : il reprend les petits appareils sans achat.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Tu vends ou donnes un PC Windows</h3></div>
+        <div class="chemin">Paramètres › Système › Récupération › Réinitialiser</div>
+        <p>Ne perce rien ! Choisis <b>Supprimer tout</b>, puis dans les paramètres active <b>Nettoyer les données</b>. C'est plus long, mais c'est l'option prévue avant de céder un PC.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>Tu as supprimé par erreur</h3></div>
+        <div class="chemin">Arrêter d'utiliser le disque › Récupération</div>
+        <p>Arrête tout de suite d'écrire sur ce disque. Regarde la corbeille et tes sauvegardes, puis essaie <b>Windows File Recovery</b>, l'outil gratuit de Microsoft, en récupérant vers un <b>autre</b> disque.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">8</span><h3>L'expérience du MIT, 2003</h3></div>
+        <div class="chemin">158 disques › 5 000 cartes › 12 propres</div>
+        <p>Simson Garfinkel et Abhi Shelat achètent <b>158 disques d'occasion</b> pour moins de 1 000 dollars. 129 fonctionnent. Ils y trouvent plus de <b>5 000 numéros de cartes bancaires</b>, des dossiers médicaux et, sur un disque venu semble-t-il d'un distributeur de billets, un an d'opérations. Seuls <b>12</b> étaient bien nettoyés.</p>
+        <figure class="shot"><img src="captures/01_mit_news_2003.webp" alt="MIT News, 15 janvier 2003 (capture du 26/12/2026)." loading="lazy"><figcaption>MIT News, 15 janvier 2003 (capture du 26/12/2026).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Jeter un vieux disque dur</h3></div>
+        <p>Sauvegarde, perceuse, déchetterie. Dans cet ordre.</p>
+        <div class="flow"><span>Sauvegarde</span><i>→</i><span>Perceuse</span><i>→</i><span>Déchetterie</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Vendre ou donner son PC</h3></div>
+        <p>Réinitialise en activant le nettoyage des données.</p>
+        <div class="flow"><span>Supprimer tout</span><i>→</i><span>Nettoyer les données</span><i>→</i><span>Vendre</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Se séparer d'un disque en panne</h3></div>
+        <p>Impossible à effacer ? Raison de plus pour le détruire.</p>
+        <div class="tools"><span class="tool">Percer</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Clés USB et cartes mémoire</h3></div>
+        <p>Même problème, même solution : c'est la puce qu'il faut détruire.</p>
+        <div class="tools"><span class="tool">Percer la puce</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Se protéger dès aujourd'hui</h3></div>
+        <p>Chiffre ton disque : sans la clé, son contenu est illisible, même récupéré.</p>
+        <div class="tools"><span class="tool">BitLocker</span><span class="tool">FileVault</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Tout dépend de ce que devient le disque : jeté, il faut le détruire ; vendu ou donné, il faut l'effacer complètement.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Percer</h3><div class="cp"><b>Détruit les plateaux ou les puces</b><small>Gratuit si tu as l'outil</small></div></div>
+        <div class="cm"><span class="lvl y">Très dissuasif</span><span class="on">Disque dur, SSD sorti du PC</span></div>
+        <p>Bon pour : jeter un disque, même en panne.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Effacement complet</h3><div class="cp"><b>Réécrit ou vide tout le disque</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Fiable si le disque marche</span><span class="on">Windows, Mac</span></div>
+        <p>Bon pour : vendre ou donner.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Broyage professionnel</h3><div class="cp"><b>Réduit le disque en morceaux</b><small>Payant en général</small></div></div>
+        <div class="cm"><span class="lvl y">Le plus sûr</span><span class="on">Tous les supports</span></div>
+        <p>Bon pour : données très sensibles, entreprises.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Formatage rapide</h3><div class="cp"><b>Refait surtout le sommaire</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl n">Récupérable</span><span class="on">Tous</span></div>
+        <p>Bon pour : réutiliser le disque soi-même.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Vider la corbeille</h3><div class="cp"><b>Raye le nom</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl n">Souvent récupérable</span><span class="on">Tous</span></div>
+        <p>Bon pour : faire de la place, rien de plus.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>supprimer n'est pas effacer. Avant de jeter un disque, même en panne, détruis-le : plateaux pour un disque dur, puces pour un SSD. Puis déchetterie.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°54 · Supprimé, pas effacé · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://news.mit.edu/2003/diskdrives">MIT News : données privées sur des ordinateurs jetés (15 janvier 2003)</a> · <a href="https://support.microsoft.com/en-us/windows/experience/backup-recovery/windows-file-recovery">Microsoft : Windows File Recovery (place marquée libre)</a> · <a href="https://cnil.fr/fr/effacer-ses-donnees-dun-ordinateur-dun-telephone-ou-dune-tablette-avant-de-sen-separer">CNIL : effacer ses données avant de se séparer d'un appareil</a> · <a href="https://www.cyber.gc.ca/fr/orientation/nettoyage-et-elimination-dappareils-electroniques-itsap40006">Centre canadien pour la cybersécurité : nettoyage et élimination d'appareils</a> · <a href="https://ts.ifixit.com/Guide/translate/140673/280875/fr">iFixit : détruire les données d'un disque dur</a> · <a href="https://ts.ifixit.com/Guide/translate/142798/288011/fr">iFixit : détruire les données d'un SSD ou d'une clé USB</a> · <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F35212/0_1?idFicheParent=F31955">Service-public.fr : déchets électroniques, petit équipement</a></span>
+  </footer>
+</main>
+</body>
+</html>

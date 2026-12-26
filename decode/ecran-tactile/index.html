@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · L'écran tactile · RepoPop</title>
+<meta name="description" content="Écran tactile : comment ça marche. Lignes et colonnes de fils transparents, condensateurs, puce de contrôle, calcul du centre du doigt, multi-touch, capacitif ou résistif, et l'histoire de l'écran tactile du CERN en 1972.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°56 · L'écran tactile">
+<meta property="og:description" content="Il ne sent pas que tu appuies : l'écran tactile expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-ecran-tactile.png">
+<meta property="og:url" content="https://repopop.github.io/decode/ecran-tactile/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de L'écran tactile">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°56</div>
+        <h1>L'écran <span>tactile</span></h1>
+        <p class="tag">Il ne sent pas que tu appuies : il sent l'électricité de ton doigt. Voici le trajet complet, du fil invisible à la lettre qui s'affiche.</p>
+        <div class="chips">
+          <span class="chip">Téléphone · Tablette</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">Schéma pas à pas</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">L'écran de ton téléphone est presque toujours <b>capacitif</b> : il mesure un <b>champ électrique</b>, pas une pression. Un simple contact suffit, et le verre n'a pas besoin de bouger.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Deux couches de fils</h3>
+        <p>Des lignes et des colonnes transparentes se croisent sous la vitre, séparées par un isolant.</p>
+        <span class="pill ok">Le capteur</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Une puce dédiée</h3>
+        <p>Elle envoie un signal dans les lignes, écoute les colonnes et calcule la position.</p>
+        <span class="pill ok">Le cerveau</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>La force ? Ignorée</h3>
+        <p>Appuyer plus fort écrase le doigt sur plus de surface, mais l'écran ne mesure pas la pression.</p>
+        <span class="pill mid">Sauf exception</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Appuyer fort ne sert à rien.</b> Quand le téléphone rame, le toucher a souvent été lu : c'est l'appli qui met du temps à répondre.</span></li>
+        <li><span class="dot y">!</span><span><b>L'exception : 3D Touch.</b> Certains iPhone (dont les iPhone 6s, 7, 8 et X) mesuraient aussi la pression, avec des capteurs en plus. Le toucher, lui, restait capacitif.</span></li>
+        <li><span class="dot y">≈</span><span><b>L'eau le perturbe.</b> L'eau modifie elle aussi le champ électrique. Des gouttes peuvent créer de faux touchers : essuie l'écran.</span></li>
+        <li><span class="dot y">↔</span><span><b>Le schéma est simplifié.</b> Le nombre de lignes et de colonnes, le rythme de lecture et la place des couches changent d'un modèle à l'autre.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le trajet complet d'un toucher, étape par étape.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>La grille cachée</h3></div>
+        <div class="chemin">Vitre › Colonnes › Isolant › Lignes</div>
+        <p>Des fils conducteurs transparents forment une grille. Ils sont espacés de quelques millimètres : un doigt en couvre donc toujours plusieurs.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Un condensateur à chaque croisement</h3></div>
+        <div class="chemin">Ligne › Champ électrique › Colonne</div>
+        <p>Deux conducteurs proches qui ne se touchent pas : c'est un <b>condensateur</b>. Un téléphone en a des centaines, un par croisement.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>La puce balaie</h3></div>
+        <div class="chemin">1 ligne › Toutes les colonnes › Ligne suivante</div>
+        <p>Elle envoie un signal dans une ligne, mesure ce qui arrive sur <b>chaque colonne</b>, puis passe à la suivante. Apple indique 60 lectures par seconde pour l'iPhone 8 et <b>120</b> pour l'iPhone X.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Ton doigt dévie le champ</h3></div>
+        <div class="chemin">Doigt › Champ dévié › Signal plus faible</div>
+        <p>Ton corps conduit l'électricité. Une partie du champ part vers ton doigt au lieu d'aller à la colonne : à cet endroit, le signal reçu <b>baisse</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>La puce calcule le centre</h3></div>
+        <div class="chemin">Carte › Moyenne › X, Y</div>
+        <p>Elle obtient une carte des baisses, puis fait une moyenne : les croisements les plus touchés comptent davantage. Le résultat est bien plus précis que l'écart entre deux fils.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Le téléphone réagit</h3></div>
+        <div class="chemin">X, Y › Système › Touche A</div>
+        <p>Les coordonnées partent vers le système, qui regarde ce qui se trouve à cet endroit : la touche A. La lettre s'affiche.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>L'histoire : le CERN, 1972</h3></div>
+        <div class="chemin">Note manuscrite › 1973 › 1976</div>
+        <p>Le 11 mars 1972, <b>Bent Stumpe</b> propose un écran tactile capacitif pour piloter le SPS, un accélérateur de près de 7 km. En 1976, la salle de contrôle en est équipée, et certains servent jusqu'en 2006. Le Britannique <b>Eric Johnson</b> avait déjà décrit un écran tactile capacitif en 1965, pour le contrôle aérien.</p>
+        <figure class="shot"><img src="captures/01_cern_courier.webp" alt="Titre de l'article du CERN Courier, 31 mars 2010 (consulté le 26/12/2026)." loading="lazy"><figcaption>Titre de l'article du CERN Courier, 31 mars 2010 (consulté le 26/12/2026).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Vérifier par toi-même</h3></div>
+        <p>Effleure l'écran sans appuyer : ça marche. Essaie ensuite avec le capuchon en plastique d'un stylo : rien.</p>
+        <div class="flow"><span>Doigt : oui</span><i>→</i><span>Plastique : non</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Voir tes touchers sur Android</h3></div>
+        <p>Dans les options pour les développeurs, active la position du pointeur : les coordonnées X et Y s'affichent en direct.</p>
+        <div class="flow"><span>Options développeurs</span><i>→</i><span>Position du pointeur</span><i>→</i><span>X, Y</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Écran mouillé</h3></div>
+        <p>Essuie l'écran et tes doigts avant de recommencer : l'eau brouille la mesure.</p>
+        <div class="tools"><span class="tool">Chiffon doux</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Zoomer à deux doigts</h3></div>
+        <p>Chaque croisement est lu séparément : la puce voit deux contacts en même temps, donc le pincement.</p>
+        <div class="flow"><span>2 contacts</span><i>→</i><span>2 positions</span><i>→</i><span>Zoom</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Écran qui répond mal</h3></div>
+        <p>Nettoie-le, retire une protection abîmée, puis redémarre. Si une zone reste morte, la dalle est peut-être en cause.</p>
+        <div class="flow"><span>Nettoyer</span><i>→</i><span>Protection</span><i>→</i><span>Redémarrer</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Le capacitif domine sur les téléphones, mais il existe d'autres façons de détecter un doigt.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Capacitif</h3><div class="cp"><b>Mesure un champ électrique</b><small>Un contact suffit</small></div></div>
+        <div class="cm"><span class="lvl y">Téléphones, tablettes</span><span class="on">Presque tous les smartphones</span></div>
+        <p>Bon pour : la précision et le multi-touch.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Résistif</h3><div class="cp"><b>Deux couches se touchent quand on appuie</b><small>Il faut appuyer</small></div></div>
+        <div class="cm"><span class="lvl m">Vieux GPS, terminaux</span><span class="on">Appareils industriels, anciens écrans</span></div>
+        <p>Bon pour : un stylet ou n'importe quel objet.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Infrarouge</h3><div class="cp"><b>Le doigt coupe des faisceaux de lumière</b><small>Un contact suffit</small></div></div>
+        <div class="cm"><span class="lvl m">Grands écrans, bornes</span><span class="on">Tableaux interactifs, bornes</span></div>
+        <p>Bon pour : les très grandes surfaces.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>ton doigt dévie un champ électrique, la puce repère où le signal baisse et calcule le centre. Appuyer plus fort n'y change rien.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°56 · L'écran tactile · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://cerncourier.com/a/the-first-capacitative-touch-screens-at-cern/">CERN Courier : les premiers écrans tactiles capacitifs du CERN (2010)</a> · <a href="https://timeline.web.cern.ch/node/805">CERN : chronologie, l'écran tactile</a> · <a href="https://onlinedocs.microchip.com/oxy/GUID-A8A0085D-58D1-4E41-A07D-B93BFDE11AFE-en-US-4/GUID-69FF5E85-92B6-41AD-B363-1058F826A57D.html">Microchip : conception d'une surface tactile (écart entre fils, interpolation)</a> · <a href="https://developer.apple.com/library/archive/documentation/DeviceInformation/Reference/iOSDeviceCompatibility/Displays/Displays.html">Apple : fréquence de lecture du toucher par appareil</a> · <a href="https://en.wikipedia.org/wiki/Touchscreen">Wikipédia : écran tactile (Eric Johnson, 1965)</a> · <a href="https://en.wikipedia.org/wiki/Capacitive_sensing">Wikipédia : détection capacitive</a></span>
+  </footer>
+</main>
+</body>
+</html>
