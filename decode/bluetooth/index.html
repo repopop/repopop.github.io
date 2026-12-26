@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le Bluetooth · RepoPop</title>
+<meta name="description" content="Le Bluetooth expliqué simplement : la bande 2,4 GHz partagée avec le Wi-Fi et le micro-ondes, l'appairage et sa clé secrète, les 79 canaux et le saut de fréquence, que faire quand le son coupe, et l'origine du nom : le roi viking Harald à la dent bleue.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°49 · Le Bluetooth">
+<meta property="og:description" content="Ton casque change de fréquence jusqu'à 1 600 fois par seconde. Le Bluetooth expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-bluetooth.png">
+<meta property="og:url" content="https://repopop.github.io/decode/bluetooth/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le Bluetooth">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°49</div>
+        <h1>Le <span>Bluetooth</span></h1>
+        <p class="tag">Une petite radio qui change de fréquence jusqu'à 1 600 fois par seconde pour que ta musique ne coupe pas. Comment ça marche, quoi faire quand ça coupe, et pourquoi il porte le nom d'un roi viking.</p>
+        <div class="chips">
+          <span class="chip">Rien à installer</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Le <b>Bluetooth</b> est une <b>radio à courte portée</b> : elle relie deux appareils proches, sans câble et sans Internet. Elle émet autour de <b>2,4 GHz</b>, une bande libre que tout le monde peut utiliser. Le Wi-Fi s'en sert aussi, et un four à micro-ondes peut la perturber. Toute l'astuce du Bluetooth est de se faufiler au milieu.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Bluetooth classique</h3>
+        <p>Celui des casques, des enceintes et des voitures. Il découpe la bande en <b>79 canaux</b> et saute de l'un à l'autre.</p>
+        <span class="pill ok">Pour le son</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 12h.01M11 12h6"/></svg></span>
+        <h3>Bluetooth basse consommation</h3>
+        <p>Souvent écrit <b>BLE</b> ou <b>Bluetooth LE</b>. Celui des montres, des capteurs et des balises : <b>40 canaux</b>, plus larges, et des échanges très courts pour ménager la pile.</p>
+        <span class="pill ok">Pour les objets</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Même bande que le Wi-Fi</h3>
+        <p>Le Wi-Fi en 2,4 GHz occupe une vingtaine de MHz d'un bloc. Le Bluetooth repère les canaux encombrés et les retire de sa liste.</p>
+        <span class="pill mid">Bande partagée</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Pas besoin d'Internet.</b> La liaison est directe entre les deux appareils : elle marche en avion ou au milieu de nulle part.</span></li>
+        <li><span class="dot y">!</span><span><b>« Jusqu'à » 1 600 sauts.</b> C'est le maximum du Bluetooth classique. Le nombre réel dépend de la taille des paquets : plus ils sont longs, moins il y a de sauts.</span></li>
+        <li><span class="dot y">⚠</span><span><b>Le métal et le micro-ondes gênent.</b> Apple conseille d'éloigner ses appareils sans fil des micro-ondes, et signale qu'une surface métallique entre deux appareils peut dégrader la liaison.</span></li>
+        <li><span class="dot r">✗</span><span><b>Refuse un appairage que tu n'as pas demandé.</b> Une demande surprise dans un lieu public ? Refuse. Et supprime de ta liste les appareils que tu n'utilises plus ou que tu as revendus.</span></li>
+        <li><span class="dot y">?</span><span><b>La dent bleue, une tradition.</b> Le surnom du roi est bien attesté, mais National Geographic rappelle qu'aucune preuve solide n'existe sur l'état de ses dents.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe entre ton téléphone et ton casque, du premier appairage à la musique.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. L'appairage</h3></div>
+        <div class="chemin">Mode appairage › Réglages › Bluetooth</div>
+        <p>Le casque se signale, ton téléphone le trouve. Ensemble, ils créent une <b>clé secrète</b>, que chacun garde en mémoire.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. La reconnaissance</h3></div>
+        <div class="chemin">Casque allumé › Clé vérifiée › Connecté</div>
+        <p>Les fois suivantes, ils vérifient qu'ils ont bien la même clé et se connectent tout seuls. La clé sert aussi à <b>chiffrer</b> leurs échanges.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. Les paquets</h3></div>
+        <div class="chemin">Musique › Compression › Paquets</div>
+        <p>Le téléphone compresse le son et le découpe en petits paquets, envoyés l'un après l'autre.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. Les sauts</h3></div>
+        <div class="chemin">79 canaux › Jusqu'à 1 600 / s</div>
+        <p>Les deux appareils suivent la <b>même suite de canaux</b>, au même rythme. Si un paquet se perd sur un canal brouillé, il repart sur un autre.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>5. L'évitement</h3></div>
+        <div class="chemin">Canal encombré › Retiré › On continue</div>
+        <p>C'est le <b>saut de fréquence adaptatif</b> : les canaux occupés, par exemple par le Wi-Fi, sortent de la liste.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Le nom : un roi viking</h3></div>
+        <div class="chemin">958 : Harald › 1996 : nom de code › Le logo : ses initiales</div>
+        <p>En 1996, Jim Kardach, d'Intel, propose « Bluetooth » comme nom provisoire : le roi Harald avait uni le Danemark et la Norvège, cette radio devait unir ordinateurs et téléphones. Deux remplaçants étaient prévus, <b>RadioWire</b> et <b>PAN</b>. Aucun n'a pu être validé à temps, et Bluetooth est resté. Le logo réunit les runes de ses initiales, <b>H</b> et <b>B</b>.</p>
+        <figure class="shot"><img src="captures/02_roi_harald.webp" alt="La page officielle du Bluetooth sur l'origine du nom (bluetooth.com)." loading="lazy"><figcaption>La page officielle du Bluetooth sur l'origine du nom (bluetooth.com).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Le son coupe : rapproche</h3></div>
+        <p>Rapproche le téléphone du casque et évite le métal entre les deux.</p>
+        <div class="flow"><span>Coupures</span><i>→</i><span>Rapprocher</span><i>→</i><span>Son stable</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Libérer la bande</h3></div>
+        <p>Connecte ton téléphone et ta box en Wi-Fi 5 GHz quand c'est possible : le 2,4 GHz se vide, le Bluetooth respire.</p>
+        <div class="tools"><span class="tool">Wi-Fi 5 GHz</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Repartir de zéro</h3></div>
+        <p>Un casque capricieux ? Supprime-le de la liste Bluetooth, puis refais l'appairage : une nouvelle clé est créée.</p>
+        <div class="flow"><span>Oublier</span><i>→</i><span>Appairer</span><i>→</i><span>Nouvelle clé</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Changer d'appareil</h3></div>
+        <p>Ton casque se connecte au mauvais appareil ? Coupe le Bluetooth de celui qui le garde, ou cherche la fonction « multipoint » de ton casque.</p>
+        <div class="tools"><span class="tool">Multipoint</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Retrouver un objet</h3></div>
+        <p>Les balises comme l'AirTag envoient un petit signal Bluetooth que les téléphones autour captent (voir la fiche Décode « Localiser un appareil éteint »).</p>
+        <div class="tools"><span class="tool">AirTag</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">D'autres radios relient des appareils proches. Chacune a son métier.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Bluetooth</h3><div class="cp"><b>Son et accessoires</b><small>Intégré</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Téléphones, PC, voitures</span></div>
+        <p>Bon pour : le casque, le clavier, la montre.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Wi-Fi</h3><div class="cp"><b>Gros débit et Internet</b><small>Intégré</small></div></div>
+        <div class="cm"><span class="lvl m">Partout</span><span class="on">Box, PC, téléphones</span></div>
+        <p>Bon pour : la vidéo et les gros fichiers, avec plus d'énergie.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>NFC</h3><div class="cp"><b>Contact à quelques centimètres</b><small>Intégré</small></div></div>
+        <div class="cm"><span class="lvl m">Très courant</span><span class="on">Téléphones, cartes</span></div>
+        <p>Bon pour : payer ou valider un titre de transport.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Zigbee / Thread</h3><div class="cp"><b>Réseau maillé d'objets</b><small>Passerelle souvent nécessaire</small></div></div>
+        <div class="cm"><span class="lvl m">Maison connectée</span><span class="on">Ampoules, capteurs</span></div>
+        <p>Bon pour : équiper toute une maison.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>UWB</h3><div class="cp"><b>Position très précise</b><small>Intégré</small></div></div>
+        <div class="cm"><span class="lvl m">Modèles récents</span><span class="on">Certains téléphones et balises</span></div>
+        <p>Bon pour : trouver un objet au centimètre près ou presque.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>une petite radio, une clé secrète, 79 canaux et des paquets qui sautent de l'un à l'autre. Si le son coupe, rapproche les appareils et éloigne-toi du micro-ondes.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°49 · Le Bluetooth · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.bluetooth.com/about-us/bluetooth-origin/">Bluetooth SIG : l'origine du nom et du logo</a> · <a href="https://www.everythingrf.com/community/how-bluetooth-avoids-wi-fi-interference-adaptive-frequency-hopping-and-coexistence-explained">everything RF : saut de fréquence adaptatif, 79 canaux (septembre 2026)</a> · <a href="https://support.apple.com/en-asia/102319">Assistance Apple : interférences Wi-Fi et Bluetooth</a> · <a href="https://www.nationalgeographic.com/premium/article/bluetooth-technology-viking-king-harald">National Geographic : les origines vikings du Bluetooth</a> · <a href="https://www.freecodecamp.org/news/how-does-bluetooth-le-secure-pairing-work/">freeCodeCamp : appairage et clés du Bluetooth LE</a></span>
+  </footer>
+</main>
+</body>
+</html>

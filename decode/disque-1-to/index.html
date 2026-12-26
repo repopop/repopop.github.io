@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Disque de 1 To · RepoPop</title>
+<meta name="description" content="Pourquoi un disque de 1 To affiche 931 Go dans Windows, expliqué simplement : gigaoctet du fabricant et gigaoctet de Windows, le calcul, les tailles affichées de 500 Go à 8 To, et comment vérifier que ton disque a sa vraie capacité.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°48 · Disque de 1 To">
+<meta property="og:description" content="1 To acheté, 931 Go affichés : où sont passés les 69 Go ? L'explication simple, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-disque-1-to.png">
+<meta property="og:url" content="https://repopop.github.io/decode/disque-1-to/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Disque de 1 To">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°48</div>
+        <h1>Disque <span>de 1 To</span></h1>
+        <p class="tag">Ton disque de 1 To n'affiche que 931 Go dans Windows ? Rien n'a disparu : le fabricant et Windows ne donnent pas la même taille au gigaoctet.</p>
+        <div class="chips">
+          <span class="chip">Windows · Mac</span>
+          <span class="chip">Rien à acheter</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Qui compte comment ?</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">La capacité d'un disque se compte en <b>octets</b>. Tout le monde est d'accord sur leur nombre. Ce qui change, c'est la taille du paquet qu'on appelle « <b>1 Go</b> » : le fabricant et Windows n'utilisent pas le même.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Le Go du fabricant</h3>
+        <p>1 Go = <b>1 000 000 000</b> d'octets, comme 1 kilo = 1 000 grammes. C'est le sens officiel de « giga ».</p>
+        <span class="pill ok">Base 10</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Le Go de Windows</h3>
+        <p>1 Go = <b>1 073 741 824</b> octets (1 024 × 1 024 × 1 024), environ <b>7 % de plus</b>. Windows écrit « Go », mais il compte en réalité en <b>gibioctets (Gio)</b>.</p>
+        <span class="pill mid">Base 2</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Sur Mac</h3>
+        <p>Depuis Mac OS X 10.6 (2009), le Mac compte <b>comme le fabricant</b> : le même disque affiche bien 1 To.</p>
+        <span class="pill ok">Base 10</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Tu n'as rien perdu.</b> Les 1 000 milliards d'octets sont bien là. Seule la façon de les compter change.</span></li>
+        <li><span class="dot y">!</span><span><b>L'écart grandit avec la taille.</b> Environ <b>7 %</b> quand Windows affiche des Go, environ <b>9 %</b> quand il affiche des To : un disque de 4 To apparaît à <b>3,63 To</b>.</span></li>
+        <li><span class="dot y">!</span><span><b>Un peu d'espace sert vraiment au système.</b> Le formatage et les partitions cachées (démarrage, récupération) prennent une petite part en plus. C'est pour ça que le disque de Windows peut afficher un peu moins que 931 Go.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Un écart énorme n'est pas normal.</b> Si un disque de 1 To affiche 500 Go, regarde la <b>Gestion des disques</b> : il reste peut-être de l'espace non alloué. Et méfie-toi des clés et disques à prix cassé qui annoncent une fausse capacité.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le calcul complet, puis la preuve sur ton propre PC.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Le fabricant compte par milliards</h3></div>
+        <div class="chemin">1 To › 1 000 Go › 1 000 000 000 000 octets</div>
+        <p>Sur la boîte, 1 To veut dire <b>1 000 milliards d'octets</b>, rangés en 1 000 paquets de 1 milliard.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Windows prend des paquets plus grands</h3></div>
+        <div class="chemin">1 024 × 1 024 × 1 024 › 1 073 741 824 octets › 1 Go (Windows)</div>
+        <p>Les ordinateurs travaillent en <b>puissances de 2</b> : 1 024 est la plus proche de 1 000. À chaque étage (kilo, méga, giga), l'écart augmente un peu.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>La division donne 931</h3></div>
+        <div class="chemin">1 000 000 000 000 › ÷ 1 073 741 824 › ≈ 931</div>
+        <p>Même contenu, paquets plus grands : il en faut moins. <b>1 000 milliards ÷ 1 073 741 824 ≈ 931</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Vérifie sur ton PC</h3></div>
+        <div class="chemin">Explorateur de fichiers › Ce PC › Clic droit sur le disque › Propriétés</div>
+        <p>La ligne <b>Capacité</b> montre les deux chiffres côte à côte : le nombre d'octets (environ 1 000 milliards) et les Go de Windows (environ 931).</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Savoir quoi attendre avant d'acheter</h3></div>
+        <p>Dans Windows : 500 Go affichent 465 Go, 1 To affiche 931 Go, 2 To affichent 1,81 To, 4 To affichent 3,63 To et 8 To affichent 7,27 To.</p>
+        <div class="flow"><span>2 To achetés</span><i>→</i><span>× 0,909</span><i>→</i><span>≈ 1,81 To</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Comprendre une clé USB ou une carte SD</h3></div>
+        <p>Même règle : une clé de 64 Go affiche un peu moins de 60 Go dans Windows.</p>
+        <div class="flow"><span>64 Go</span><i>→</i><span>× 0,931</span><i>→</i><span>≈ 59,6 Go</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Repérer un vrai manque</h3></div>
+        <p>Divise par 1,074 la capacité en Go. Si Windows affiche beaucoup moins, cherche de l'espace non alloué.</p>
+        <div class="tools"><span class="tool">Gestion des disques</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Comparer un PC et un Mac</h3></div>
+        <p>Le même fichier semble plus gros sur Mac que dans Windows : il pèse pourtant exactement le même nombre d'octets.</p>
+        <div class="tools"><span class="tool">Windows</span><span class="tool">Mac</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Prévoir une sauvegarde</h3></div>
+        <p>Compare toujours deux chiffres donnés par le même système, jamais la boîte du disque avec Windows.</p>
+        <div class="flow"><span>Données (Windows)</span><i>→</i><span>Disque (Windows)</span><i>→</i><span>Ça rentre ?</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Qui compte comment ?</h2></div>
+    <p class="lead">Le même disque de 1 To, vu par différents systèmes.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Windows</h3><div class="cp"><b>1 Go = 1 073 741 824 octets</b><small>931 Go</small></div></div>
+        <div class="cm"><span class="lvl m">Base 2</span><span class="on">PC</span></div>
+        <p>Bon pour : à savoir : il écrit « Go » alors qu'il compte en Gio.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>macOS</h3><div class="cp"><b>1 Go = 1 milliard d'octets</b><small>1 To</small></div></div>
+        <div class="cm"><span class="lvl y">Base 10</span><span class="on">Mac OS X 10.6 et plus récents</span></div>
+        <p>Bon pour : retrouver le chiffre de la boîte.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>iPhone et iPad</h3><div class="cp"><b>1 Go = 1 milliard d'octets</b><small>Comme la boîte</small></div></div>
+        <div class="cm"><span class="lvl y">Base 10</span><span class="on">iOS 11 et plus récents</span></div>
+        <p>Bon pour : iOS 10 et avant comptaient comme Windows.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Ubuntu</h3><div class="cp"><b>1 Go = 1 milliard d'octets</b><small>1 To</small></div></div>
+        <div class="cm"><span class="lvl y">Base 10</span><span class="on">Linux</span></div>
+        <p>Bon pour : un système libre qui compte comme le fabricant.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>LE PROCÈS DES ŒUFS (2005)</b><span>Aux États-Unis, Orin Safier attaque Western Digital : un disque vendu 80 Go n'en montre que 74,4. Dans un mémoire de février 2006, la marque compare sa plainte à un procès contre un vendeur d'œufs, parce que certains boulangers comptent 13 à la douzaine. L'affaire finit par un accord : un logiciel de sauvegarde proposé à environ un million de clients, sans que la marque reconnaisse une faute.</span></li>
+        <li><b>GO OU GIO ?</b><span>Depuis décembre 1998, il existe un nom officiel pour le grand paquet : le gibioctet (Gio). 1 To = 931 Gio. Si Windows écrivait « Gio », il n'y aurait plus de malentendu.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°48 · Disque de 1 To · informations vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.seagate.com/ca/en/support/kb/why-does-my-hard-drive-report-less-capacity-than-indicated-on-the-drives-label-172191en/">Seagate : pourquoi un disque affiche moins que sa capacité (tableau Windows / Mac)</a> · <a href="https://support.apple.com/102119">Apple : comment la capacité de stockage est mesurée</a> · <a href="https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html">NIST : les préfixes binaires (kibi, mébi, gibi)</a> · <a href="https://betanews.com/article/western-digital-settles-capacity-suit/">BetaNews : l'accord Western Digital (28 juin 2006)</a> · <a href="https://www.nbcnews.com/id/wbna13589972">NBC News : Western Digital règle le litige sur la capacité</a> · <a href="https://en.wikipedia.org/wiki/Binary_prefix">Wikipédia : préfixes binaires, affaire Safier (référence du mémoire de Western Digital)</a></span>
+  </footer>
+</main>
+</body>
+</html>

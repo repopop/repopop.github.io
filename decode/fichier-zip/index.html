@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le fichier ZIP · RepoPop</title>
+<meta name="description" content="Fichier ZIP : c'est quoi et comment ça marche. La compression sans perte expliquée avec un refrain de chanson, pourquoi les photos et vidéos ne maigrissent presque pas, comment compresser et décompresser sur Windows et Mac, le mot de passe, ZIP ou 7z, et l'histoire de Phil Katz.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°50 · Le fichier ZIP">
+<meta property="og:description" content="Plus léger, et rien de perdu : le fichier ZIP expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-fichier-zip.png">
+<meta property="og:url" content="https://repopop.github.io/decode/fichier-zip/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le fichier ZIP">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°50</div>
+        <h1>Le <span>fichier ZIP</span></h1>
+        <p class="tag">Une valise pour tes fichiers : elle en fait un seul, elle les tasse, et tout ressort identique. Voici comment, et pourquoi tes photos ne maigrissent pas.</p>
+        <div class="chips">
+          <span class="chip">Windows · Mac</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un fichier <b>ZIP</b> fait deux choses à la fois : il <b>range</b> plusieurs fichiers (ou tout un dossier) dans un seul, et il les <b>compresse</b>. C'est une compression <b>sans perte</b> : à l'ouverture, chaque fichier revient exactement comme avant.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Un seul fichier</h3>
+        <p>Cinquante documents deviennent un seul fichier à envoyer, avec leurs noms et leurs dossiers.</p>
+        <span class="pill ok">Range</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Plus léger, sans perte</h3>
+        <p>Il repère les répétitions et ne les écrit qu'une fois. Textes, tableaux et code fondent bien.</p>
+        <span class="pill ok">Tasse</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Photos et vidéos : presque rien</h3>
+        <p>JPEG, MP4 ou MP3 sont <b>déjà compressés</b>. Le ZIP sert alors à les regrouper, pas à les alléger.</p>
+        <span class="pill mid">≈ même poids</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Word, Excel et PowerPoint sont des ZIP.</b> Fais une <b>copie</b> d'un .docx, remplace .docx par .zip et ouvre-la : tu verras les fichiers cachés dedans (dont les images du document, dans word › media).</span></li>
+        <li><span class="dot y">!</span><span><b>Pas de mot de passe avec Windows seul.</b> L'outil intégré à Windows ne crée pas et n'ouvre pas les archives chiffrées. Il faut un logiciel comme <b>7-Zip</b> (gratuit) ou WinRAR.</span></li>
+        <li><span class="dot y">↔</span><span><b>Extrais avant de modifier.</b> Ouvrir un fichier directement dans le ZIP peut faire perdre tes modifications. Clic droit › Extraire tout d'abord.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Méfie-toi des ZIP reçus par mail.</b> Un ZIP peut cacher un programme malveillant. Si tu n'attendais rien, ne l'ouvre pas, même s'il semble venir de quelqu'un que tu connais.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe dans le ZIP, puis comment en faire un.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. Il cherche les répétitions</h3></div>
+        <div class="chemin">Texte › Répétitions</div>
+        <p>Prends les paroles d'une chanson : le refrain revient quatre fois. Le ZIP l'écrit <b>une fois</b>, puis note « recopie le refrain ». En vrai, la note dit : « recule de tant de caractères et recopies-en tant ».</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. Il raccourcit le reste</h3></div>
+        <div class="chemin">Fréquent = court › Rare = long</div>
+        <p>Les signes les plus fréquents reçoivent un code court, les plus rares un code long. Ces deux étapes forment la méthode <b>Deflate</b>, la plus courante dans les ZIP.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. À l'ouverture, il rejoue les notes</h3></div>
+        <div class="chemin">Notes › Fichier d'origine</div>
+        <p>Il suit les notes dans l'ordre et réécrit tout. Rien n'a été jeté : le fichier est identique.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Sur Windows</h3></div>
+        <div class="chemin">Clic droit › Compresser › Fichier ZIP</div>
+        <p>Sélectionne tes fichiers, clic droit, <b>Compresser</b>, puis ZIP. Sur une version plus ancienne : Afficher plus d'options › Envoyer vers › <b>Dossier compressé</b>. Pour ouvrir : clic droit › <b>Extraire tout</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Sur Mac</h3></div>
+        <div class="chemin">Clic droit › Compresser</div>
+        <p>Clic droit (ou Contrôle + clic) › <b>Compresser</b>. Plusieurs fichiers donnent « Archive.zip ». Pour ouvrir : double-clic.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Word, un ZIP déguisé</h3></div>
+        <div class="chemin">.docx › .zip</div>
+        <p>Microsoft l'explique dans son aide : les fichiers Office modernes sont stockés avec la compression ZIP.</p>
+        <figure class="shot"><img src="captures/01_microsoft_zip.webp" alt="Aide Microsoft, « Formats Open XML et extensions de noms de fichiers » (26/12/2026)." loading="lazy"><figcaption>Aide Microsoft, « Formats Open XML et extensions de noms de fichiers » (26/12/2026).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>L'histoire : PK, 1989</h3></div>
+        <div class="chemin">Procès 1988 › ZIP 1989 › PK</div>
+        <p>L'éditeur SEA accuse la société de <b>Phil Katz</b>, PKWARE, d'avoir copié son logiciel ARC. L'affaire se règle en août 1988. Katz conçoit alors le ZIP avec <b>Gary Conway</b> ; le format est laissé au domaine public le <b>14 février 1989</b>. Presque chaque ZIP commence encore par <b>PK</b>, ses initiales.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Envoyer un dossier par mail</h3></div>
+        <p>Un seul fichier joint au lieu de vingt.</p>
+        <div class="flow"><span>Dossier</span><i>→</i><span>Clic droit</span><i>→</i><span>1 pièce jointe</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Archiver un vieux projet</h3></div>
+        <p>Textes et tableaux prennent moins de place, et rien ne se perd.</p>
+        <div class="tools"><span class="tool">Archiver</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Envoyer des photos sans perte</h3></div>
+        <p>Zippées, tes photos restent dans leur qualité d'origine, là où beaucoup de messageries les réduisent.</p>
+        <div class="flow"><span>Photos</span><i>→</i><span>ZIP</span><i>→</i><span>Qualité d'origine</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Sortir les images d'un Word</h3></div>
+        <p>Copie le .docx, renomme la copie en .zip, ouvre word › media.</p>
+        <div class="flow"><span>.docx</span><i>→</i><span>.zip</span><i>→</i><span>word › media</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Protéger un envoi</h3></div>
+        <p>Avec 7-Zip, choisis le chiffrement AES-256 et donne le mot de passe par un autre moyen que le mail.</p>
+        <div class="tools"><span class="tool">7-Zip</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Le ZIP n'est pas toujours le plus petit, mais c'est celui qui s'ouvre partout.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>ZIP</h3><div class="cp"><b>Range et compresse</b><small>Gratuit, format libre</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Windows, Mac, Linux, mobiles</span></div>
+        <p>Bon pour : envoyer à n'importe qui.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>7z</h3><div class="cp"><b>Compresse souvent mieux</b><small>Gratuit (7-Zip)</small></div></div>
+        <div class="cm"><span class="lvl y">Windows 11, 7-Zip</span><span class="on">Windows, Linux ; Mac avec une appli</span></div>
+        <p>Bon pour : gagner de la place.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>RAR</h3><div class="cp"><b>Compresse, découpe, répare</b><small>WinRAR payant après l'essai</small></div></div>
+        <div class="cm"><span class="lvl m">Ouvert par Windows 11</span><span class="on">Windows ; ailleurs avec une appli</span></div>
+        <p>Bon pour : ouvrir une archive reçue.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>TAR.GZ</h3><div class="cp"><b>Range, puis compresse</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Linux, Mac, Windows 11</span><span class="on">Serveurs, développeurs</span></div>
+        <p>Bon pour : les fichiers Linux.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>un ZIP range tout dans un seul fichier et écrit une seule fois ce qui se répète. Rien n'est perdu. Pour des photos ou des vidéos, il regroupe, mais n'allège presque pas.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°50 · Le fichier ZIP · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://support.microsoft.com/fr-fr/windows/compresser-et-d%C3%A9compresser-des-fichiers-8d28fa72-f2f9-712f-67df-f80cf89fd4e5">Microsoft : compresser et décompresser des fichiers (JPEG, formats, chiffrement)</a> · <a href="https://support.microsoft.com/fr-fr/office/vba/open-xml-formats-and-file-name-extensions">Microsoft : formats Open XML (.docx et compression ZIP)</a> · <a href="https://support.apple.com/fr-afri/guide/mac-help/mchlp2528/mac">Apple : compresser et décompresser sur Mac</a> · <a href="https://en.wikipedia.org/wiki/ZIP_(file_format)">Wikipédia : ZIP (format, PK, domaine public)</a> · <a href="https://en.wikipedia.org/wiki/Phil_Katz">Wikipédia : Phil Katz (procès SEA, accord de 1988)</a> · <a href="https://blog.archive.org/?p=17873">Internet Archive : l'origine du ZIP (Phil Katz et Gary Conway)</a></span>
+  </footer>
+</main>
+</body>
+</html>

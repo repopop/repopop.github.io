@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Internet sous la mer · RepoPop</title>
+<meta name="description" content="Internet sous la mer : comment environ 600 câbles sous-marins transportent 99 % des données entre les continents. Le trajet de la lumière, les répéteurs, les pannes et leur réparation, la différence avec les satellites et Starlink, et l'histoire du premier câble transatlantique de 1858.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°47 · Internet sous la mer">
+<meta property="og:description" content="Internet ne passe pas par l'espace : il passe sous la mer. Les câbles sous-marins expliqués simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-internet-sous-la-mer.png">
+<meta property="og:url" content="https://repopop.github.io/decode/internet-sous-la-mer/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Internet sous la mer">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°47</div>
+        <h1>Internet <span>sous la mer</span></h1>
+        <p class="tag">Tes appels, tes vidéos et tes messages traversent les océans dans des câbles posés au fond de l'eau. Comment ça marche, pourquoi ça casse, et ce que changent vraiment les satellites.</p>
+        <div class="chips">
+          <span class="chip">Rien à installer</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Quand une donnée change de continent, elle prend presque toujours le même chemin : un <b>câble en fibre optique posé au fond de la mer</b>. Les satellites existent, mais ils transportent une toute petite part de ce trafic.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>≈ 600 câbles en service</h3>
+        <p>603 systèmes en service en juillet 2026 d'après les données de TeleGeography, et une petite centaine en projet. Selon les sources, ils totalisent 1,4 à 1,8 million de kilomètres : plus de 30 fois le tour de la Terre.</p>
+        <span class="pill ok">Partout</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5z"/></svg></span>
+        <h3>99 % du trafic entre continents</h3>
+        <p>Attention à la nuance : ce chiffre vaut <b>entre les continents</b>. Une vidéo stockée près de chez toi peut ne jamais passer sous la mer.</p>
+        <span class="pill ok">Vérifié</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <h3>La taille d'un tuyau d'arrosage</h3>
+        <p>Au large, 17 à 21 mm de diamètre. Près des côtes, le câble est plus épais et protégé par une armure en acier, parce que c'est là qu'il risque le plus.</p>
+        <span class="pill mid">≈ 2 cm</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Une panne se voit rarement.</b> Quand un câble casse, le trafic est en général redirigé vers d'autres câbles. Ce sont les régions reliées par un seul câble qui souffrent le plus.</span></li>
+        <li><span class="dot y">!</span><span><b>Environ 200 pannes par an.</b> Près de 9 sur 10 viennent de la <b>pêche</b> et des <b>ancres</b>. Séismes et glissements de terrain sous-marins comptent aussi.</span></li>
+        <li><span class="dot g">↔</span><span><b>Les requins sont presque innocents.</b> Quelques morsures ont existé, mais aucune panne n'a été attribuée à un poisson entre 2007 et 2014, d'après le comité international de protection des câbles.</span></li>
+        <li><span class="dot y">⌂</span><span><b>Le dixième de seconde, c'est le trajet.</b> Dans la fibre, la lumière met environ 30 à 40 millièmes de seconde pour traverser l'Atlantique (calcul RepoPop : ~6 000 km à ~200 000 km/s). Une visio ajoute le temps de traiter l'image et le son.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Une île peut être coupée.</b> En janvier 2022, une éruption a rompu l'unique câble international des <b>Tonga</b>. La liaison est revenue après un peu plus de cinq semaines.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le trajet d'un appel vidéo entre toi et New York, étape par étape.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. Ton image devient de la lumière</h3></div>
+        <div class="chemin">Téléphone › Box ou antenne › Laser</div>
+        <p>Ton téléphone transforme l'image en données. Dans le réseau, un laser les envoie sous forme d'impulsions lumineuses dans une fibre à peine plus épaisse qu'un cheveu.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. Elle rejoint la côte</h3></div>
+        <div class="chemin">Réseau terrestre › Station d'atterrage</div>
+        <p>Les câbles arrivent dans des bâtiments discrets en bord de mer, les <b>stations d'atterrage</b>. Elles relient la mer au réseau terrestre et alimentent le câble en électricité.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. Elle traverse l'océan</h3></div>
+        <div class="chemin">Fibre › Répéteur › Fibre</div>
+        <p>La lumière faiblit en route. Tous les 60 à 100 km environ, un <b>répéteur</b> l'amplifie. Un seul câble transporte de nombreuses couleurs de lumière en même temps.</p>
+        <figure class="shot"><img src="captures/01_carte_cables.webp" alt="La carte de TeleGeography (submarinecablemap.com), gratuite : chaque trait est un câble. Capture du 26 décembre 2026." loading="lazy"><figcaption>La carte de TeleGeography (submarinecablemap.com), gratuite : chaque trait est un câble. Capture du 26 décembre 2026.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. Et quand ça casse ?</h3></div>
+        <div class="chemin">Localiser › Remonter › Ressouder</div>
+        <p>Les opérateurs localisent la coupure à distance. Un <b>navire câblier</b> remonte les deux bouts, ajoute un morceau neuf, soude les fibres et repose le tout. Une réparation coûte souvent 1 à 3 millions de dollars.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>1858 : seize heures pour 98 mots</h3></div>
+        <div class="chemin">Irlande › Atlantique › Terre-Neuve</div>
+        <p>Le 16 août 1858, la reine Victoria envoie au président américain James Buchanan le premier message officiel par câble transatlantique. Il faut environ 16 heures pour passer 98 mots. Le câble cesse de fonctionner quelques semaines plus tard ; une liaison durable n'arrive qu'en <b>1866</b>.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Appeler à l'autre bout du monde</h3></div>
+        <p>Une visio avec un autre continent fait l'aller-retour sous la mer en continu.</p>
+        <div class="flow"><span>Toi</span><i>→</i><span>Câble</span><i>→</i><span>Ton ami</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Comprendre le ping en jeu</h3></div>
+        <p>Un serveur sur un autre continent répond forcément plus tard : la lumière doit faire le trajet. Choisis un serveur proche.</p>
+        <div class="tools"><span class="tool">Ping</span><span class="tool">Serveur proche</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Regarder une vidéo</h3></div>
+        <p>Les gros services gardent des copies près de toi. La vidéo traverse l'océan une fois, puis elle est servie localement.</p>
+        <div class="flow"><span>Océan</span><i>→</i><span>Copie locale</span><i>→</i><span>Toi</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Payer à l'étranger</h3></div>
+        <p>Banques et bourses échangent leurs données entre continents par ces mêmes câbles.</p>
+        <div class="tools"><span class="tool">Paiements</span><span class="tool">Bourse</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Explorer la carte</h3></div>
+        <p>Clique sur un câble pour voir son nom, sa longueur, ses points d'arrivée et ses propriétaires.</p>
+        <div class="tools"><span class="tool">submarinecablemap.com</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Pour changer de continent, il existe d'autres chemins. Aucun ne remplace les câbles aujourd'hui.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Câble sous-marin</h3><div class="cp"><b>Lumière dans une fibre au fond de la mer</b><small>Compris dans ton abonnement</small></div></div>
+        <div class="cm"><span class="lvl y">Entre presque tous les pays côtiers</span><span class="on">Opérateurs, Google, Meta, Microsoft, Amazon</span></div>
+        <p>Bon pour : les énormes volumes, avec peu de délai.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Satellites en orbite basse</h3><div class="cp"><b>Starlink et ses concurrents, à quelques centaines de km</b><small>Abonnement + antenne</small></div></div>
+        <div class="cm"><span class="lvl m">Zones isolées, bateaux, avions</span><span class="on">Starlink…</span></div>
+        <p>Bon pour : se connecter là où il n'y a ni fibre ni bonne 4G.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Satellite géostationnaire</h3><div class="cp"><b>Un satellite fixe à environ 36 000 km</b><small>Abonnement + parabole</small></div></div>
+        <div class="cm"><span class="lvl m">Très large couverture</span><span class="on">Opérateurs satellite</span></div>
+        <p>Bon pour : la télé et le secours ; le délai (environ une demi-seconde aller-retour) gêne les appels.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Fibre terrestre</h3><div class="cp"><b>Le même principe, sur la terre ferme</b><small>Compris dans ton abonnement</small></div></div>
+        <div class="cm"><span class="lvl m">Entre pays voisins</span><span class="on">Opérateurs</span></div>
+        <p>Bon pour : relier des pays sans traverser la mer.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>entre les continents, internet est surtout un réseau de câbles au fond de l'eau. Le satellite dépanne là où le câble ne va pas ; il ne le remplace pas.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°47 · Internet sous la mer · informations et captures vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://blog.telegeography.com/2023-mythbusting-part-3">TeleGeography : les câbles sous-marins transportent-ils plus de 99 % des données entre continents ?</a> · <a href="https://www.submarinecablemap.com/">TeleGeography : carte des câbles sous-marins</a> · <a href="https://www.mappr.co/submarine-internet-cables/">Mappr : 603 câbles en service (données TeleGeography, juillet 2026)</a> · <a href="https://iscpc.org/news/media-enquiries/">ICPC : questions fréquentes (longueur, pannes, causes)</a> · <a href="https://www.submarinenetworks.com/en/nv/insights/statistics-on-subsea-cable-fault-and-repair">Submarine Networks : statistiques des pannes (199 par an, 86 % pêche et ancres)</a> · <a href="https://resources.telegeography.com/what-happens-when-submarine-cables-break">TeleGeography : que se passe-t-il quand un câble casse ? (requins)</a> · <a href="https://kentik.com/blog/diving-deep-into-submarine-cables-undersea-lifelines-of-internet-connectivity">Kentik : fibres, répéteurs et structure des câbles</a> · <a href="https://spectrum.ieee.org/tech-history/heroic-failures/the-first-transatlantic-telegraph-cable-was-a-bold-beautiful-failure">IEEE Spectrum : le premier câble transatlantique de 1858</a> · <a href="https://www.npr.org/2022/02/22/1082483555/tongas-internet-restored-5-weeks-after-big-eruption">NPR : internet rétabli aux Tonga après cinq semaines (2022)</a></span>
+  </footer>
+</main>
+</body>
+</html>

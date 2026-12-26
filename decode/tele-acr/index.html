@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Télé connectée · RepoPop</title>
+<meta name="description" content="L'ACR (reconnaissance automatique de contenu) des télés connectées : comment ça marche, ce qui est concerné (antenne, box, console), les réglages à couper sur Samsung, LG et Sony, les limites et l'affaire Vizio.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°46 · Télé connectée">
+<meta property="og:description" content="Ta télé note-t-elle ce que tu regardes ? L'ACR expliquée simplement, et où la couper sur Samsung, LG et Sony.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-tele-acr.png">
+<meta property="og:url" content="https://repopop.github.io/decode/tele-acr/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Télé connectée">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°46</div>
+        <h1>La <span>télé connectée</span></h1>
+        <p class="tag">Ta télé peut reconnaître ce qui s'affiche à l'écran, même quand ça vient de ta box ou de ta console. Ça s'appelle l'ACR. Voici comment ça marche, et où le couper.</p>
+        <div class="chips">
+          <span class="chip">Télé connectée</span>
+          <span class="chip">Gratuit, dans les réglages</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Et sur ta télé ?</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">L'<b>ACR</b> (<span class="k">automatic content recognition</span>, reconnaissance automatique de contenu) est une fonction des télés connectées qui <b>identifie le programme affiché</b>, comme Shazam reconnaît une chanson. Elle sert surtout à <b>cibler les publicités</b> et les recommandations.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Elle regarde l'écran, pas toi</h3>
+        <p>L'ACR analyse <b>ce qui s'affiche</b> (image ou son du programme). Ce n'est ni la caméra ni une écoute de ton salon.</p>
+        <span class="pill mid">À savoir</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Ta box et ta console comptent</h3>
+        <p>Dans l'étude universitaire de 2024 sur Samsung et LG, les échanges étaient les plus forts avec <b>l'antenne et le HDMI</b> (box, console, ordinateur).</p>
+        <span class="pill no">Concerné</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Netflix et YouTube : bien moins</h3>
+        <p>Dans la même étude, le trafic était <b>faible ou absent</b> pendant l'usage des applis Netflix et YouTube de la télé.</p>
+        <span class="pill ok">Peu concerné</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <h3>En Europe, il faut ton accord</h3>
+        <p>Le RGPD impose un <b>consentement</b>. Il est souvent demandé au premier allumage, au milieu des autres conditions.</p>
+        <span class="pill ok">Tu peux refuser</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Couper ne suffit pas toujours.</b> Une étude de la Northeastern University (2026, 12 télés testées aux États-Unis) a encore vu des échanges ressemblant à l'ACR sur des <b>Samsung</b> et des <b>Vizio</b> après le refus. Le contenu était chiffré : les chercheurs le déduisent du trafic. Sur LG et Sony (Google TV), il s'arrêtait.</span></li>
+        <li><span class="dot y">!</span><span><b>Une empreinte, pas un film de ton écran.</b> Les chercheurs décrivent des <b>empreintes</b> envoyées par paquets, sans avoir pu les déchiffrer. LG affirme calculer une empreinte <b>audio</b>, sans capture d'écran.</span></li>
+        <li><span class="dot y">!</span><span><b>Les menus changent.</b> Les noms varient selon l'année et le modèle. Cherche les mots <b>visionnage</b>, <b>confidentialité</b> ou <b>contrats d'utilisateur</b>. Après une grosse mise à jour, revérifie.</span></li>
+        <li><span class="dot g">✓</span><span><b>Tu ne perds rien d'essentiel.</b> Sans ACR, la télé, la box et les applis marchent normalement. Tu perds surtout des recommandations et des pubs personnalisées.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le principe en 4 étapes, avec un exemple : tu regardes un match sur ta box.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>La télé prélève</h3></div>
+        <div class="chemin">Image ou son › Plusieurs fois par seconde</div>
+        <p>D'après la documentation des marques citée par l'étude : toutes les <b>500 millisecondes</b> chez Samsung, toutes les <b>10 millisecondes</b> chez LG.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Elle fabrique une empreinte</h3></div>
+        <div class="chemin">Échantillons › Empreinte</div>
+        <p>Les échantillons deviennent un petit code qui résume le passage, comme une empreinte digitale.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Elle l'envoie</h3></div>
+        <div class="chemin">Ta télé › Internet › Serveur</div>
+        <p>Dans l'étude, les envois partaient environ toutes les <b>15 secondes</b> chez LG et toutes les <b>minutes</b> chez Samsung.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Le serveur compare</h3></div>
+        <div class="chemin">Bibliothèque › Programme trouvé › Profil pub</div>
+        <p>L'empreinte est comparée à une bibliothèque de programmes et de pubs. Le résultat alimente un <b>profil publicitaire</b>.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Couper sur Samsung</h3></div>
+        <p>Décoche « Services d'informations de visionnage », et la publicité basée sur les centres d'intérêt au passage.</p>
+        <div class="flow"><span>Choix de confidentialité</span><i>→</i><span>Conditions générales</span><i>→</i><span>Décocher</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Couper sur LG</h3></div>
+        <p>Désactive Live Plus, puis retire ton accord sur les informations de visionnage dans les contrats d'utilisateur.</p>
+        <div class="flow"><span>Général</span><i>→</i><span>Système</span><i>→</i><span>Paramètres supplémentaires</span><i>→</i><span>Live Plus</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Couper sur Sony</h3></div>
+        <p>Sur les modèles qui l'ont, désactive Samba Interactive TV.</p>
+        <div class="flow"><span>Paramètres</span><i>→</i><span>Configuration initiale</span><i>→</i><span>Samba Interactive TV</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Installer une télé neuve</h3></div>
+        <p>Au premier allumage, lis chaque case : les conditions d'utilisation sont nécessaires, le visionnage et la pub ciblée sont facultatifs.</p>
+        <div class="flow"><span>Lire</span><i>→</i><span>Refuser le visionnage</span><i>→</i><span>Continuer</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Passer la télé hors ligne</h3></div>
+        <p>Débranche-la d'Internet et utilise un boîtier externe : la télé affiche l'image mais ne peut plus rien envoyer. Le boîtier a ses propres réglages de confidentialité.</p>
+        <div class="tools"><span class="tool">Le plus radical</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Et sur ta télé ?</h2></div>
+    <p class="lead">Le nom du réglage selon la marque. Les chemins peuvent changer d'un modèle à l'autre.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Samsung</h3><div class="cp"><b>Services d'informations de visionnage</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">Tizen</span></div>
+        <p>Bon pour : Menu latéral › Choix de confidentialité › Conditions générales et politique de confidentialité.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>LG</h3><div class="cp"><b>Live Plus</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">webOS</span></div>
+        <p>Bon pour : Paramètres › Tous les paramètres › Général › Système › Paramètres supplémentaires.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Sony</h3><div class="cp"><b>Samba Interactive TV</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Selon modèle</span><span class="on">Google TV, Android TV</span></div>
+        <p>Bon pour : Paramètres › Configuration initiale › Samba Interactive TV.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Boîtier externe</h3><div class="cp"><b>Télé hors ligne</b><small>Prix du boîtier</small></div></div>
+        <div class="cm"><span class="lvl m">Proche</span><span class="on">Toutes les télés HDMI</span></div>
+        <p>Bon pour : couper Internet à la télé tout en gardant le streaming.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>VIZIO (2017)</b><span>Le 6 février 2017, la FTC (autorité américaine) annonce que Vizio paie 2,2 millions de dollars pour clore des accusations : collecte de l'historique de 11 millions de télés, seconde par seconde, sans accord des clients. Selon la FTC, le logiciel avait aussi été installé à distance sur d'anciens modèles, et les données étaient vendues. Soit 20 centimes par télé (notre calcul).</span></li>
+        <li><b>TEXAS (2025-2026)</b><span>Le 15 décembre 2025, le Texas attaque Samsung, LG, Sony, Hisense et TCL au sujet de l'ACR. Samsung conclut un accord le 26 février 2026 : plus de collecte au Texas sans consentement clair. LG a suivi en mai 2026.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°46 · Télé connectée · informations vérifiées le 26 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.ftc.gov/news-events/news/press-releases/2017/02/vizio-pay-22-million-ftc-state-new-jersey-settle-charges-it-collected-viewing-histories-11-million">FTC : Vizio paie 2,2 millions de dollars (6 février 2017)</a> · <a href="https://www.ftc.gov/business-guidance/blog/2017/02/what-vizio-was-doing-behind-tv-screen">FTC : ce que Vizio faisait derrière l'écran</a> · <a href="https://arxiv.org/abs/2409.06203">Étude IMC 2024 (UCL, UC Davis…) sur l'ACR de Samsung et LG</a> · <a href="https://www.malwarebytes.com/fr/blog/news/2026/11/vizio-samsung-smart-tvs-seem-to-ignore-tracking-opt-outs">Malwarebytes : l'étude Northeastern sur le refus de l'ACR (novembre 2026)</a> · <a href="https://selectra.info/telecom/actualites/marche/tele-connectee-reglage-ce-que-vous-regardez">Selectra : télé connectée, accord et réglages (septembre 2026)</a> · <a href="https://www.phonandroid.com/?p=2704241">Phonandroid : les menus Samsung, LG et Sony</a> · <a href="https://cnil.fr/fr/televiseurs-connectes-les-conseils-de-la-cnil">CNIL : téléviseurs connectés, les conseils</a> · <a href="https://consumerrights.wiki/w/Texas_Attorney_General_sues_multiple_TV_makers_over_ACR_user_data_collection">Consumer Rights Wiki : les procès du Texas</a></span>
+  </footer>
+</main>
+</body>
+</html>
