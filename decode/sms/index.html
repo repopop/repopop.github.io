@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le SMS · RepoPop</title>
+<meta name="description" content="Le SMS expliqué simplement : son trajet, ses 160 caractères, les emojis qui le font tomber à 70, la différence avec RCS et iMessage, les arnaques, et l'histoire de la machine à écrire.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°71 · Le SMS">
+<meta property="og:description" content="Un seul emoji peut couper ton SMS en trois. Le SMS expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-sms.png">
+<meta property="og:url" content="https://repopop.github.io/decode/sms/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le SMS">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°71</div>
+        <h1>Le <span>SMS</span></h1>
+        <p class="tag">Un message de 160 cases, qui passe même sans internet. Comment il voyage, pourquoi un emoji le coupe en morceaux, et comment le reconnaître face au RCS et à iMessage.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Tous les téléphones</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead"><b>SMS</b> veut dire <span class="k">Short Message Service</span> : « service de messages courts ». C'est un petit texte envoyé par le <b>réseau de ton opérateur</b>, comme un appel. Il n'a pas besoin d'internet, ni de la même appli chez ton ami.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Il marche partout</h3>
+        <p>Tous les téléphones mobiles savent le lire, même les plus simples. Il faut juste du réseau mobile.</p>
+        <span class="pill ok">Sans internet</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Il est petit</h3>
+        <p>160 caractères au maximum. Au-delà, le message est coupé en plusieurs SMS.</p>
+        <span class="pill mid">160 cases</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Il n'est pas secret</h3>
+        <p>Un SMS n'est pas chiffré de bout en bout. N'y mets jamais un mot de passe.</p>
+        <span class="pill no">Pas chiffré</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>Il faut quand même du réseau.</b> Sans internet, oui. Mais sans aucune barre de réseau mobile, le SMS attend dans ton téléphone.</span></li>
+        <li><span class="dot y">ê</span><span><b>Certains accents coûtent aussi cher qu'un emoji.</b> « é », « è », « à » et « ù » sont dans l'alphabet du SMS. Mais pas « ê », « â », « ô » ni « ç ». Selon ton téléphone, ils peuvent faire tomber le message à 70 caractères.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Le nom affiché peut mentir.</b> Un escroc peut envoyer un SMS qui semble venir de ta banque ou d'un livreur. Ne clique pas sur le lien : va toi-même sur le site ou dans l'appli.</span></li>
+        <li><span class="dot y">↔</span><span><b>« SMS » ne veut plus toujours dire SMS.</b> Ton appli Messages choisit souvent RCS ou iMessage, qui passent par internet. Eux n'ont pas la limite des 160 caractères.</span></li>
+        <li><span class="dot g">✓</span><span><b>Avec les SMS illimités, aucun souci.</b> Le découpage existe toujours, mais tu ne paies rien de plus en France. Vérifie quand même les conditions vers l'étranger.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le trajet d'un SMS, puis ce qui se passe avec un emoji, et l'histoire du nombre 160.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Ton téléphone parle à l'antenne</h3></div>
+        <div class="chemin">Ton téléphone › Antenne</div>
+        <p>Le message part vers l'antenne la plus proche, par le réseau de ton opérateur.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Le centre de tri le reçoit</h3></div>
+        <div class="chemin">Antenne › Centre de messages</div>
+        <p>Un serveur de l'opérateur reçoit le message, puis cherche le téléphone de ton ami. Les techniciens l'appellent le <b>SMSC</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Il attend si le téléphone est éteint</h3></div>
+        <div class="chemin">Téléphone éteint › Message gardé › Livré plus tard</div>
+        <p>Le centre garde le message et réessaie. La durée est limitée et dépend de l'opérateur : passé ce délai, le message est perdu.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>160 cases, une lettre par case</h3></div>
+        <div class="chemin">Lettres simples › 160 cases</div>
+        <p>Un SMS contient toujours la même quantité de données : 140 octets. Avec l'alphabet simple, chaque lettre prend 7 bits (7 petits zéros ou uns), donc on en range <b>160</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Un emoji change tout le message</h3></div>
+        <div class="chemin">Emoji › Autre alphabet › 70 cases</div>
+        <p>L'emoji n'est pas dans l'alphabet simple. Le téléphone passe alors <b>tout le message</b> dans un alphabet plus grand, où chaque lettre prend 16 bits. Il ne reste que <b>70</b> cases, et un emoji en occupe souvent deux.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Trop long : coupé, puis recollé</h3></div>
+        <div class="chemin">Morceau 1 › Morceau 2 › 1 seul message</div>
+        <p>Chaque morceau garde un peu de place pour son numéro : il reste 153 cases, ou 67 avec un emoji. Exemple : 150 lettres = <b>1 SMS</b>. Les mêmes 150 lettres avec un emoji = <b>3 SMS</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>L'histoire : la machine à écrire de 1985</h3></div>
+        <div class="chemin">Bonn, 1985 › Machine à écrire › 160</div>
+        <p>Chez lui, à Bonn, l'ingénieur <b>Friedhelm Hillebrand</b> tape des phrases et des questions au hasard, puis compte les caractères. Presque toutes tiennent en moins de 160. Les cartes postales et les messages télex vont dans le même sens. Son équipe garde ce nombre.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">8</span><h3>L'histoire : « Merry Christmas »</h3></div>
+        <div class="chemin">3 décembre 1992 › 21 décembre 2021</div>
+        <p>Le premier SMS est envoyé d'un ordinateur par <b>Neil Papworth</b> à Richard Jarvis, de l'opérateur Vodafone : « Merry Christmas ». En 2021, Vodafone en vend une copie numérique unique (un NFT) aux enchères, près de Paris : 107 000 €, au profit de l'agence de l'ONU pour les réfugiés.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Quand internet ne passe plus</h3></div>
+        <p>À la campagne ou en pleine foule, un SMS court peut passer quand une appli de messagerie reste bloquée.</p>
+        <div class="flow"><span>Pas d'internet</span><i>→</i><span>Un peu de réseau</span><i>→</i><span>SMS envoyé</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Écrire à quelqu'un sans smartphone</h3></div>
+        <p>Ton grand-père a un téléphone à touches ? Le SMS arrive quand même.</p>
+        <div class="tools"><span class="tool">Tous les téléphones</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Payer moins sans forfait illimité</h3></div>
+        <p>Pas d'emoji, pas de « ê » ni de « ç », et moins de 160 caractères : un seul SMS compté.</p>
+        <div class="flow"><span>Sans emoji</span><i>→</i><span>160 max</span><i>→</i><span>1 SMS</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Signaler une arnaque</h3></div>
+        <p>Transfère le SMS suspect au <b>33700</b>, sans rien ajouter. C'est gratuit. Ensuite, bloque le numéro.</p>
+        <div class="flow"><span>SMS louche</span><i>→</i><span>Transférer</span><i>→</i><span>33700</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Protéger tes comptes</h3></div>
+        <p>Un code reçu par SMS vaut mieux que rien. Une appli de codes ou une clé d'accès est plus sûre, quand le site le propose.</p>
+        <div class="tools"><span class="tool">Appli de codes</span><span class="tool">Clé d'accès</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Dans la même appli Messages, trois services différents peuvent partir. Voici comment les reconnaître.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>SMS</h3><div class="cp"><b>Réseau de l'opérateur</b><small>Selon ton forfait</small></div></div>
+        <div class="cm"><span class="lvl y">Sans internet</span><span class="on">Tous les téléphones</span></div>
+        <p>Bon pour : un message court qui doit passer.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>RCS</h3><div class="cp"><b>Le remplaçant du SMS, par internet</b><small>Selon ton opérateur</small></div></div>
+        <div class="cm"><span class="lvl m">Internet requis</span><span class="on">Android, iPhone depuis iOS 18</span></div>
+        <p>Bon pour : photos, accusés de lecture, longs messages.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>iMessage</h3><div class="cp"><b>La messagerie d'Apple</b><small>Inclus</small></div></div>
+        <div class="cm"><span class="lvl m">Internet requis</span><span class="on">Appareils Apple, bulle bleue</span></div>
+        <p>Bon pour : écrire à un autre iPhone, chiffré.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>WhatsApp, Signal…</h3><div class="cp"><b>Appli de messagerie</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Internet requis</span><span class="on">Il faut la même appli</span></div>
+        <p>Bon pour : les groupes et les messages privés.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>un SMS, c'est 160 cases et pas besoin d'internet. Un seul emoji, et il n'en reste que 70. Garde-le pour les messages courts, jamais pour un mot de passe.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°71 · Le SMS · informations vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://theweek.com/articles/469869/text-message-turns-20-brief-history-sms">The Week : l'histoire du SMS et de la machine à écrire</a> · <a href="https://techcrunch.com/2009/05/04/this-is-why-text-messages-are-160-characters-in-length">TechCrunch : pourquoi 160 caractères</a> · <a href="https://leclaireur.fnac.com/article/55820-le-premier-sms-au-monde-vendu-aux-encheres-sous-forme-de-nft/">L'Éclaireur Fnac : le premier SMS adjugé 107 000 €</a> · <a href="https://docs.aws.amazon.com/fr_fr/sms-voice/latest/userguide/sms-limitations-character.html">AWS : 160, 70, 153 et 67 caractères</a> · <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/config-sms/sms-channel">Adobe : les accents français dans un SMS</a> · <a href="https://support.apple.com/fr-afri/105087">Apple : bulles vertes et bulles bleues</a> · <a href="https://www.bouyguestelecom.fr/guide-pratique/forfaits-mobile/rcs-sms-imessage-differences">Bouygues Telecom : reconnaître RCS, SMS et iMessage</a> · <a href="https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/sms-appels-et-courriers-electroniques-indesirables-et-ou-frauduleux.html">Arcep : le 33700</a></span>
+  </footer>
+</main>
+</body>
+</html>
