@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Face ID · RepoPop</title>
+<meta name="description" content="Face ID expliqué simplement : projecteur de points infrarouges, carte en relief, Secure Enclave, une chance sur un million, jumeaux, masque à 150 dollars de Bkav, réglage « Exiger l'attention » et alternatives sur Android et PC.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°61 · Face ID">
+<meta property="og:description" content="Des milliers de points invisibles sur ton visage : Face ID expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-face-id.png">
+<meta property="og:url" content="https://repopop.github.io/decode/face-id/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Face ID">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°61</div>
+        <h1>Face <span>ID</span></h1>
+        <p class="tag">Ton iPhone ne regarde pas une photo de toi : il mesure le relief de ton visage avec des milliers de points invisibles. Voici comment, et le réglage à vérifier.</p>
+        <div class="chips">
+          <span class="chip">iPhone · iPad</span>
+          <span class="chip">Inclus dans l'iPhone</span>
+          <span class="chip">2 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead"><b>Face ID</b> est la reconnaissance faciale d'Apple, lancée en 2017 avec l'iPhone X. Elle déverrouille l'appareil, valide un paiement ou ouvre une appli. Sa particularité : elle lit le <b>relief</b> du visage, pas seulement son image.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Il projette</h3>
+        <p>Un projecteur envoie des milliers de points infrarouges sur ton visage. À la sortie de l'iPhone X, Apple parlait de <b>plus de 30 000 points</b>.</p>
+        <span class="pill ok">Invisible</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Il lit le relief</h3>
+        <p>Une caméra infrarouge regarde les points et l'iPhone en tire une carte de profondeur. Une photo, elle, est plate.</p>
+        <span class="pill ok">Même dans le noir</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Il compare dans la puce</h3>
+        <p>La carte devient une représentation mathématique, chiffrée dans la <b>Secure Enclave</b>. Selon Apple, elle ne quitte jamais l'appareil et n'est pas sauvegardée sur iCloud.</p>
+        <span class="pill ok">Reste chez toi</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Le réglage à vérifier.</b> Réglages › <b>Face ID et code</b> › <b>Exiger l'attention pour Face ID</b>. Activé, il faut avoir les yeux ouverts et regarder l'écran. Il est désactivé d'office si VoiceOver a été activé à la configuration.</span></li>
+        <li><span class="dot y">2</span><span><b>Jumeaux, frères et sœurs, moins de 13 ans.</b> Le « moins d'une chance sur un million » vaut pour un inconnu pris au hasard. Apple prévient que le risque est plus élevé dans ces cas et conseille alors le code.</span></li>
+        <li><span class="dot y">!</span><span><b>Cinq essais, puis le code.</b> Après cinq échecs, un redémarrage ou 48 heures sans déverrouillage, l'iPhone demande le code. Un code solide reste donc indispensable.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Téléphone perdu ou volé.</b> Marque-le comme perdu dans <b>Localiser</b> : Face ID ne peut plus le déverrouiller.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe entre ton regard et l'ouverture de l'écran.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. Il projette les points</h3></div>
+        <div class="chemin">Projecteur › Infrarouge</div>
+        <p>Le système s'appelle TrueDepth et se trouve en haut de l'écran. L'infrarouge est invisible pour toi et ne dépend pas de la lumière de la pièce : ça marche dans l'obscurité totale.</p>
+        <figure class="shot"><img src="captures/01_apple_face_id.webp" alt="Assistance Apple, « À propos de la technologie avancée Face ID » (28/12/2026)." loading="lazy"><figcaption>Assistance Apple, « À propos de la technologie avancée Face ID » (28/12/2026).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. Il lit leur déformation</h3></div>
+        <div class="chemin">Points › Carte en relief</div>
+        <p>Un point tombé sur le nez n'est pas vu au même endroit qu'un point tombé dans le creux de l'œil. L'écart donne la distance, donc le relief. Une image infrarouge est prise en même temps.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. Il en fait des chiffres</h3></div>
+        <div class="chemin">Carte › Chiffres</div>
+        <p>Un réseau de neurones transforme la carte et l'image en une représentation mathématique, dans une zone protégée de la puce.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>4. Il compare</h3></div>
+        <div class="chemin">Toi, maintenant › Toi, enregistré</div>
+        <p>Si les deux se ressemblent assez, l'écran s'ouvre. Les applis reçoivent seulement « oui » ou « non », jamais ton visage.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>5. Il s'adapte</h3></div>
+        <div class="chemin">Barbe › Lunettes › Masque</div>
+        <p>Maquillage, barbe qui pousse, lunettes : la carte se met à jour. Après un gros changement, il demande d'abord ton code. Avec un masque sanitaire, il faut un iPhone 12 ou plus récent et activer l'option.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Le réglage à garder activé</h3></div>
+        <div class="chemin">Réglages › Face ID et code › Exiger l'attention pour Face ID</div>
+        <p>Descends jusqu'à <b>Attention</b>. L'interrupteur doit être vert : l'iPhone vérifie alors que ton regard est dirigé vers lui avant de s'ouvrir. Certaines lunettes de soleil peuvent gêner cette vérification.</p>
+        <figure class="shot"><img src="captures/02_exiger_attention.webp" alt="iPhone, Réglages › Face ID et code (28/12/2026)." loading="lazy"><figcaption>iPhone, Réglages › Face ID et code (28/12/2026).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>L'histoire : Hollywood et le masque à 150 $</h3></div>
+        <div class="chemin">Hollywood › Bkav › 2017</div>
+        <p>En septembre 2017, Apple explique avoir travaillé avec des créateurs de masques et des maquilleurs d'<b>Hollywood</b> pour entraîner Face ID. Une semaine après la sortie de l'iPhone X, l'entreprise vietnamienne <b>Bkav</b> publie une vidéo : un masque imprimé en 3D, avec un nez en silicone et des yeux en papier, ouvre le téléphone. Coût annoncé : environ <b>150 dollars</b>. À nuancer : il fallait un relevé détaillé du visage du propriétaire, et des spécialistes ont discuté les conditions du test.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Déverrouiller sans code</h3></div>
+        <p>Un regard suffit, même la nuit.</p>
+        <div class="flow"><span>Regard</span><i>→</i><span>Relief</span><i>→</i><span>Ouvert</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Payer avec Apple Pay</h3></div>
+        <p>Double clic sur le bouton latéral, puis un regard pour valider.</p>
+        <div class="flow"><span>Double clic</span><i>→</i><span>Regard</span><i>→</i><span>Payé</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Protéger une appli</h3></div>
+        <p>Banque, messagerie, notes : beaucoup proposent l'ouverture avec Face ID.</p>
+        <div class="tools"><span class="tool">Banque</span><span class="tool">Notes</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Remplir tes mots de passe</h3></div>
+        <p>Face ID confirme que c'est toi avant de les remplir.</p>
+        <div class="tools"><span class="tool">Mots de passe</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Ajouter une seconde apparence</h3></div>
+        <p>Utile si ton visage change beaucoup. Réglages › Face ID et code › Configurer une seconde apparence.</p>
+        <div class="flow"><span>Réglages</span><i>→</i><span>Face ID et code</span><i>→</i><span>Seconde apparence</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Tous les déverrouillages par le visage ne se valent pas : tout dépend de ce qu'ils lisent, un relief ou une simple image.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Face ID</h3><div class="cp"><b>Visage en relief</b><small>Inclus</small></div></div>
+        <div class="cm"><span class="lvl y">Oui</span><span class="on">iPhone X et suivants (hors SE), iPad Pro</span></div>
+        <p>Bon pour : ouvrir et payer d'un regard.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Windows Hello</h3><div class="cp"><b>Visage en infrarouge</b><small>Inclus dans Windows</small></div></div>
+        <div class="cm"><span class="lvl y">PC avec caméra compatible</span><span class="on">Windows 10 et 11</span></div>
+        <p>Bon pour : ouvrir sa session.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Visage sur Android</h3><div class="cp"><b>Souvent la caméra avant seule</b><small>Inclus</small></div></div>
+        <div class="cm"><span class="lvl m">Selon le modèle</span><span class="on">Android</span></div>
+        <p>Bon pour : le confort ; vérifie s'il est accepté pour payer.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Empreinte digitale</h3><div class="cp"><b>Lit ton doigt</b><small>Inclus</small></div></div>
+        <div class="cm"><span class="lvl y">Très répandu</span><span class="on">Android, Mac, iPad</span></div>
+        <p>Bon pour : ouvrir sans montrer son visage.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>Face ID mesure un relief, il ne regarde pas une photo. Ta carte reste dans la puce. Garde « Exiger l'attention » activé et choisis un vrai code : c'est lui qui prend le relais.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°61 · Face ID · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://support.apple.com/fr-fr/102381">Apple : à propos de la technologie avancée Face ID</a> · <a href="https://apple.com/business-docs/FaceID_Security_Guide.pdf">Apple : guide de sécurité Face ID, novembre 2017 (plus de 30 000 points)</a> · <a href="https://support.apple.com/fr-fr/108411">Apple : utiliser Face ID</a> · <a href="https://www.popsci.com/apple-face-ID/">Popular Science : la présentation de Face ID et les masques d'Hollywood</a> · <a href="https://www.npr.org/sections/thetwo-way/2017/11/13/563741014/security-firm-says-extremely-creepy-mask-cracks-iphone-xs-face-id">NPR : le masque de Bkav (novembre 2017)</a> · <a href="https://news.sophos.com/?p=389107">Sophos : le détail et les limites de la démonstration</a></span>
+  </footer>
+</main>
+</body>
+</html>
