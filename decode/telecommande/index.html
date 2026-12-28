@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · La télécommande · RepoPop</title>
+<meta name="description" content="La télécommande expliquée simplement : l'infrarouge, le test avec l'appareil photo du téléphone, le code de chaque bouton, les pannes courantes, et la lampe de 1955 que le soleil pouvait dérégler.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°66 · La télécommande">
+<meta property="og:description" content="Ta télécommande envoie une lumière que tes yeux ne voient pas. Ton téléphone, lui, peut souvent la voir. La fiche complète, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-telecommande.png">
+<meta property="og:url" content="https://repopop.github.io/decode/telecommande/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de La télécommande">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°66</div>
+        <h1>La <span>télé­commande</span></h1>
+        <p class="tag">Une petite ampoule qui envoie une lumière invisible. Comment la voir avec ton téléphone, comment elle parle à la télé, et quoi faire quand elle ne marche plus.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Télé, box, clim</span>
+          <span class="chip">Test en 1 minute</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">La plupart des télécommandes sont des <b>lampes</b>. Au bout, une petite ampoule (une LED) envoie de l'<b>infrarouge</b> : une lumière que nos yeux ne voient pas. Un capteur sur la télé la reçoit.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>L'ampoule</h3>
+        <p>Elle s'allume et s'éteint très vite quand tu appuies sur un bouton.</p>
+        <span class="pill ok">Télécommande</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Le code</h3>
+        <p>La suite d'allumages et d'extinctions forme un message. Chaque bouton a le sien.</p>
+        <span class="pill mid">Entre les deux</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Le capteur</h3>
+        <p>Il lit le message, et la télé fait ce qui est demandé.</p>
+        <span class="pill ok">Télé</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>Ton téléphone ne voit rien ?</b> Tous ne montrent pas l'infrarouge : beaucoup ont un filtre. Essaie la caméra côté selfie, puis un autre téléphone, avant d'accuser la télécommande.</span></li>
+        <li><span class="dot y">⌁</span><span><b>Certaines télécommandes sont en Bluetooth.</b> Elles passent par les ondes radio, donc sans viser. Pour le test, appuie sur <b>Marche</b> : chez certaines, c'est le seul bouton qui utilise encore l'infrarouge.</span></li>
+        <li><span class="dot g">↪</span><span><b>Le mur peut servir de miroir.</b> L'infrarouge rebondit en partie sur un mur clair. Ça marche mieux de près, et ce n'est pas garanti dans toutes les pièces.</span></li>
+        <li><span class="dot r">×</span><span><b>Une porte ou un coussin l'arrête.</b> C'est une lumière : elle avance tout droit. Vérifie aussi qu'une barre de son ne cache pas le capteur de la télé.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Du bouton à la télé, puis le test à faire chez toi et l'histoire de la vidéo.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Tu appuies</h3></div>
+        <div class="chemin">Bouton › Code</div>
+        <p>Chaque bouton correspond à un code. La télécommande le transforme en une suite d'allumages et d'extinctions, un peu comme du morse.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>L'ampoule clignote</h3></div>
+        <div class="chemin">Allumée › Éteinte › Allumée</div>
+        <p>En général, chaque allumage est lui-même un clignotement d'environ <b>38 000 fois par seconde</b>. La télé reconnaît ce rythme, et ignore ainsi les autres lumières de la pièce.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>La télé lit et obéit</h3></div>
+        <div class="chemin">Capteur › Code lu › Action</div>
+        <p>Le capteur reçoit la lumière, la télé retrouve le bouton correspondant, et monte le son ou change de chaîne.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Le test avec ton téléphone</h3></div>
+        <div class="chemin">Appareil photo › Côté selfie › Pointe › Marche</div>
+        <p>Ouvre l'appareil photo, passe côté selfie, pointe le bout de la télécommande vers la caméra, tout près, et garde le bouton <b>Marche</b> enfoncé. Une lueur blanche ou violette à l'écran ? L'ampoule fonctionne.</p>
+        <figure class="shot"><img src="captures/01_sony_test.webp" alt="L'aide officielle de Sony décrit ce test (sony.fr)." loading="lazy"><figcaption>L'aide officielle de Sony décrit ce test (sony.fr).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>L'histoire : la lampe de 1955</h3></div>
+        <div class="chemin">Flash-Matic › 4 coins › Le soleil</div>
+        <p>Aux États-Unis, Eugene Polley crée pour la marque Zenith la première télécommande de télé sans fil, la <b>Flash-Matic</b>. C'est une lampe en forme de pistolet. La télé a un capteur dans chaque coin : les deux du haut pour changer de chaîne, les deux du bas pour couper le son et pour allumer ou éteindre. Mais ces capteurs réagissent aussi au soleil, qui pouvait changer de chaîne tout seul.</p>
+        <figure class="shot"><img src="captures/02_guinness_1955.webp" alt="La page du Guinness World Records (en anglais)." loading="lazy"><figcaption>La page du Guinness World Records (en anglais).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>La suite : le son en 1956</h3></div>
+        <div class="chemin">Space Command › Petit marteau › Sans lumière</div>
+        <p>Un an plus tard, Zenith remplace la lumière par du son : dans la télécommande <b>Space Command</b>, de Robert Adler, un petit marteau frappe une pièce de métal. Plus de piles, et plus de problème de soleil. L'infrarouge est arrivé plus tard.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Tester les piles</h3></div>
+        <p>Aucune lumière à l'écran, avec un téléphone qui voit bien l'infrarouge ? Change d'abord les piles, dans le bon sens, puis recommence.</p>
+        <div class="flow"><span>Pas de lumière</span><i>→</i><span>Piles neuves</span><i>→</i><span>Nouveau test</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Trouver le coupable</h3></div>
+        <p>L'ampoule s'allume, mais la télé ne réagit pas ? La télécommande envoie bien quelque chose. Regarde si le capteur est caché, puis débranche et rebranche la télé.</p>
+        <div class="flow"><span>Lumière OK</span><i>→</i><span>Capteur dégagé</span><i>→</i><span>Télé relancée</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Repérer un bouton coincé</h3></div>
+        <p>Une lumière sans rien toucher ? Un bouton est peut-être resté enfoncé et bloque les autres. Retire les piles, puis appuie sur chaque bouton une ou deux fois.</p>
+        <div class="tools"><span class="tool">Sans piles</span><span class="tool">Chaque bouton</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Transformer un téléphone en télécommande</h3></div>
+        <p>Certains téléphones Android, chez Xiaomi par exemple, ont un émetteur infrarouge. Avec l'appli Mi Remote, ils commandent une télé ou une clim.</p>
+        <div class="tools"><span class="tool">Émetteur infrarouge</span><span class="tool">Mi Remote</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Commander sans se lever</h3></div>
+        <p>Quelqu'un passe devant la télé ? Vise un mur clair ou le plafond, pour que la lumière fasse le tour.</p>
+        <div class="flow"><span>Télécommande</span><i>→</i><span>Mur clair</span><i>→</i><span>Télé</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Toutes les télécommandes ne parlent pas de la même façon :</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Infrarouge</h3><div class="cp"><b>Lumière invisible</b><small>La plus courante</small></div></div>
+        <div class="cm"><span class="lvl y">Il faut viser</span><span class="on">Télé, box, clim</span></div>
+        <p>Bon pour : un appareil dans la même pièce, sans réglage.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Bluetooth</h3><div class="cp"><b>Ondes radio</b><small>Télés et boîtiers récents</small></div></div>
+        <div class="cm"><span class="lvl m">Sans viser</span><span class="on">Télés connectées</span></div>
+        <p>Bon pour : la commande vocale, un appareil caché dans un meuble.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Appli du téléphone</h3><div class="cp"><b>Wi-Fi de la maison</b><small>Selon la marque</small></div></div>
+        <div class="cm"><span class="lvl m">Sans viser</span><span class="on">Android, iPhone</span></div>
+        <p>Bon pour : dépanner quand la télécommande est perdue.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Commande universelle</h3><div class="cp"><b>Infrarouge, plusieurs codes</b><small>À acheter</small></div></div>
+        <div class="cm"><span class="lvl y">Il faut viser</span><span class="on">Plusieurs marques</span></div>
+        <p>Bon pour : remplacer une télécommande cassée.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>ta télécommande est une lampe qui clignote en code. Si elle ne marche plus, filme-la côté selfie, change les piles, puis vérifie le capteur de la télé.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°66 · La télécommande · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.sony.fr/electronics/support/remote-controls-remotes-for-tv/articles/00025283">Sony France : tester une télécommande infrarouge</a> · <a href="https://www.sony.ca/en/electronics/support/audio-video-home-video/articles/00025283">Sony Canada : filtres des téléphones et télécommandes Bluetooth</a> · <a href="https://www.guinnessworldrecords.com/world-records/381784-first-wireless-tv-remote">Guinness World Records : la première télécommande de télé sans fil</a> · <a href="https://en.wikipedia.org/wiki/Zenith_Flash-matic">Wikipédia (en anglais) : la Flash-Matic et ses quatre capteurs</a> · <a href="https://www.ucl.ac.uk/engage/case-studies/2022/sep/how-does-remote-control-work-tv">University College London : comment marche une télécommande</a> · <a href="https://learn.sparkfun.com/tutorials/ir-communication/all">SparkFun : la communication infrarouge à 38 kHz</a> · <a href="https://zenith.com/heritage/remote-background/">Zenith : l'histoire de la télécommande (en anglais)</a> · <a href="https://www.mi.com/fr/support/article/KA-51772/">Xiaomi : l'appli Mi Remote</a></span>
+  </footer>
+</main>
+</body>
+</html>
