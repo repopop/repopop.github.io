@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le GIF · RepoPop</title>
+<meta name="description" content="Le GIF expliqué simplement : un carnet d'images en boucle, sans le son, l'histoire de 1987, la prononciation tranchée par son inventeur Steve Wilhite en 2013, et les alternatives (MP4, WebP, APNG).">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°72 · Le GIF">
+<meta property="og:description" content="« Guif » ou « jif » ? Le GIF expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-gif.png">
+<meta property="og:url" content="https://repopop.github.io/decode/gif/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le GIF">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°72</div>
+        <h1>Le <span>GIF</span></h1>
+        <p class="tag">Un petit carnet d'images qui tourne en boucle, sans le son. Comment ça marche, comment ça se prononce, et pourquoi les GIF de tes messageries n'en sont souvent plus.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Téléphone, ordinateur</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un <b>GIF</b> est un fichier d'<b>images</b>. Il peut en contenir une seule, ou plusieurs que l'écran affiche l'une après l'autre, comme un petit carnet qu'on feuillette. Les lettres veulent dire <span class="k">Graphics Interchange Format</span>, « format d'échange d'images ».</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Plusieurs images</h3>
+        <p>Elles sont presque pareilles. Chacune reste affichée une fraction de seconde.</p>
+        <span class="pill ok">Un carnet</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Une boucle</h3>
+        <p>Arrivé à la dernière image, l'écran reprend à la première, si le fichier le demande.</p>
+        <span class="pill ok">Sans fin</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Jamais de son</h3>
+        <p>Un GIF ne contient que des images. Si tu entends quelque chose, c'est une vidéo.</p>
+        <span class="pill mid">Muet</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Alors, « guif » ou « jif » ?</b> L'inventeur disait « djif », à l'anglaise. Les dictionnaires français donnent « jif ». En anglais, le dictionnaire Oxford accepte les deux.</span></li>
+        <li><span class="dot y">!</span><span><b>Dans une messagerie, c'est souvent une vidéo.</b> WhatsApp, Telegram ou X transforment en général le GIF en petite vidéo MP4 sans le son. Tu ne vois pas la différence.</span></li>
+        <li><span class="dot y">↔</span><span><b>Un vrai GIF pèse lourd.</b> La même animation en vidéo est souvent plusieurs fois plus légère.</span></li>
+        <li><span class="dot y">?</span><span><b>Un GIF n'est pas toujours animé.</b> Au début, il servait surtout pour des images fixes.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Un GIF de film reste un extrait de film.</b> L'envoyer à un ami est une chose. L'utiliser dans une publicité ou sur le site d'une entreprise peut demander une autorisation.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">D'abord le principe, puis l'histoire.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Les images</h3></div>
+        <div class="chemin">Image 1 › Image 2 › Image 3</div>
+        <p>Le fichier range plusieurs images, dans l'ordre. D'une image à l'autre, presque rien ne change.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Le rythme</h3></div>
+        <div class="chemin">Afficher › Attendre › Suivante</div>
+        <p>Pour chaque image, le fichier indique combien de temps la montrer, en centièmes de seconde. Quand ça va assez vite, ton œil voit un mouvement.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>La boucle</h3></div>
+        <div class="chemin">Dernière image › Première image</div>
+        <p>Une petite consigne dans le fichier dit combien de fois recommencer. Souvent : sans fin.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>L'histoire : 1987, 1989, 1995</h3></div>
+        <div class="chemin">CompuServe › GIF89a › Netscape</div>
+        <p>En <b>1987</b>, Steve Wilhite et son équipe créent le GIF chez CompuServe, un service en ligne américain, pour envoyer des images malgré des connexions très lentes. En <b>1989</b>, une nouvelle version permet de régler le rythme des images. En <b>1995</b>, le navigateur Netscape ajoute la boucle sans fin.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>L'anecdote : cinq mots à New York</h3></div>
+        <div class="chemin">Webby Awards › 21 mai 2013 › « Djif »</div>
+        <p>Aux Webby Awards, des prix pour le meilleur d'Internet, un discours fait <b>cinq mots</b>. Steve Wilhite, récompensé pour sa carrière, ne parle pas : il montre l'écran. On y lit « It's pronounced JIF, not GIF ». C'est aussi un clin d'œil à <b>Jif</b>, une marque américaine de beurre de cacahuète.</p>
+        <figure class="shot"><img src="captures/01_webby_communique.webp" alt="Le communiqué des Webby Awards (webbyawards.com)." loading="lazy"><figcaption>Le communiqué des Webby Awards (webbyawards.com).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Créer un GIF</h3></div>
+        <p>Choisis un moment court, 2 à 4 secondes. Un site comme Ezgif transforme une petite vidéo en GIF. N'y envoie rien de privé.</p>
+        <div class="flow"><span>Vidéo courte</span><i>→</i><span>Couper</span><i>→</i><span>GIF</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Le rendre plus léger</h3></div>
+        <p>Moins de secondes et une image plus petite : le poids descend vite.</p>
+        <div class="tools"><span class="tool">Durée</span><span class="tool">Taille</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Choisir le bon format</h3></div>
+        <p>Pour un dessin simple, le GIF va bien. Pour une vraie scène filmée, prends plutôt une vidéo MP4.</p>
+        <div class="flow"><span>Dessin : GIF</span><i>→</i><span>Film : MP4</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Arrêter ceux qui te gênent</h3></div>
+        <p>Beaucoup de téléphones et d'applis ont un réglage pour couper les animations. Cherche dans Accessibilité.</p>
+        <div class="tools"><span class="tool">Réglages</span><span class="tool">Accessibilité</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Faire boucler proprement</h3></div>
+        <p>Si la dernière image ressemble à la première, on ne voit pas la coupure.</p>
+        <div class="flow"><span>Début</span><i>→</i><span>Milieu</span><i>→</i><span>= Début</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">D'autres formats font la même chose, souvent en plus léger.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>GIF</h3><div class="cp"><b>Images en boucle</b><small>Libre</small></div></div>
+        <div class="cm"><span class="lvl y">Sans le son</span><span class="on">Partout</span></div>
+        <p>Bon pour : les dessins simples et les mails.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>MP4</h3><div class="cp"><b>Vraie vidéo</b><small>Très répandu</small></div></div>
+        <div class="cm"><span class="lvl y">Avec le son</span><span class="on">Partout</span></div>
+        <p>Bon pour : les scènes filmées, en plus léger.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>WebP animé</h3><div class="cp"><b>Images en boucle</b><small>Libre</small></div></div>
+        <div class="cm"><span class="lvl y">Sans le son</span><span class="on">Navigateurs récents</span></div>
+        <p>Bon pour : les sites web et les autocollants.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>APNG</h3><div class="cp"><b>PNG animé</b><small>Libre</small></div></div>
+        <div class="cm"><span class="lvl m">Sans le son</span><span class="on">Navigateurs récents</span></div>
+        <p>Bon pour : les animations très nettes.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>un GIF, c'est un carnet d'images qui tourne en boucle, sans le son. Et on dit « jif ».</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°72 · Le GIF · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.webbyawards.com/press/press-releases/may-20-2013-the-internet-is-huge-5-word-speeches-highlight-17th-annual-webby-awards/">Webby Awards : le communiqué du 21 mai 2013</a> · <a href="https://www.westsidespirit.com/news/webby-awards-honor-best-on-the-internet-DBNP1320130523305239943">West Side Spirit : il n'a pas parlé, il a montré l'écran</a> · <a href="https://merriam-webster.com/wordplay/is-gif-pronounced-jiff-or-giff">Merriam-Webster : « jif » ou « gif » ?</a> · <a href="https://www.slate.fr/story/147891/prononciation-mot-gif-depend-pays">Slate : la prononciation dépend du pays</a> · <a href="https://en.wikipedia.org/wiki/Pronunciation_of_GIF">Wikipédia (anglais) : les dictionnaires, langue par langue</a> · <a href="https://techcrunch.com/2017/07/27/30-years-of-the-gif">TechCrunch : 30 ans de GIF (1987, 1989, 1995)</a> · <a href="https://ezgif.com/help/what-is-gif">Ezgif : le format, ses limites, les « faux » GIF</a> · <a href="https://www.spurnow.com/en/tools/gif-to-mp4-converter">Spur : les GIF de WhatsApp sont des MP4</a></span>
+  </footer>
+</main>
+</body>
+</html>
