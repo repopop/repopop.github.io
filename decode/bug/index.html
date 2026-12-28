@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le bug · RepoPop</title>
+<meta name="description" content="Le bug informatique expliqué simplement : ce que c'est, comment il naît, comment on le corrige, le papillon de nuit de 1947, le bug de l'an 2000, la fusée Ariane 5, et les bons réflexes.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°64 · Le bug">
+<meta property="og:description" content="En 1947, un vrai papillon de nuit était coincé dans l'ordinateur. Le bug expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-bug.png">
+<meta property="og:url" content="https://repopop.github.io/decode/bug/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le bug">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°64</div>
+        <h1>Le <span>bug</span></h1>
+        <p class="tag">Une erreur dans un programme, que l'ordinateur suit à la lettre. D'où vient le mot, comment naît un bug, comment on le corrige, et quoi faire quand ça t'arrive.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Applis, sites, jeux</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un <b>bug</b> est une <b>erreur dans un programme</b>. L'ordinateur, lui, obéit : il exécute exactement ce qui est écrit, même quand ce n'est pas ce que la personne voulait dire. En anglais, « bug » veut dire <b>insecte</b>.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>L'erreur est écrite</h3>
+        <p>Un signe oublié, un cas auquel personne n'a pensé, deux consignes qui se contredisent.</p>
+        <span class="pill mid">Côté humain</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>La machine obéit</h3>
+        <p>Elle ne devine pas l'intention. Elle suit la consigne, au mot près.</p>
+        <span class="pill ok">Côté machine</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Tu vois le résultat</h3>
+        <p>Un bouton qui ne répond pas, un mauvais prix, une appli qui se ferme toute seule.</p>
+        <span class="pill no">Chez toi</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>Lent ne veut pas dire bug.</b> Une page qui charge longtemps vient souvent du réseau, ou d'un appareil qui a trop de choses à faire.</span></li>
+        <li><span class="dot y">?</span><span><b>Le mot vient-il du papillon ?</b> Non. Il servait déjà chez les ingénieurs : un journal de télégraphie l'emploie dès 1875, et Edison l'écrit dans ses lettres de 1878. La note de 1947 joue sur les mots.</span></li>
+        <li><span class="dot y">✎</span><span><b>Et Grace Hopper ?</b> L'informaticienne travaillait sur cette machine et a rendu l'histoire célèbre. Mais, selon le Smithsonian, le carnet n'était probablement pas le sien.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Certains bugs sont des failles.</b> Une erreur peut laisser entrer un pirate. C'est une bonne raison de ne pas repousser les mises à jour.</span></li>
+        <li><span class="dot g">✓</span><span><b>Les bugs sont normaux.</b> Un programme est long et les situations sont nombreuses. On teste, on corrige, on recommence.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">L'histoire de la vidéo, étape par étape, puis deux autres histoires vraies.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>L'économie</h3></div>
+        <div class="chemin">1999 › 99</div>
+        <p>Longtemps, la mémoire des ordinateurs a coûté très cher. Beaucoup de programmes notaient donc l'année avec ses <b>deux derniers chiffres</b> : 99 pour 1999.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Le piège</h3></div>
+        <div class="chemin">2000 › 00 › 1900 ?</div>
+        <p>Au 1er janvier 2000, l'année devient <b>00</b>. La machine ne sait pas qu'on a changé de siècle : pour elle, 00 peut vouloir dire 1900. C'est le <b>bug de l'an 2000</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>La facture</h3></div>
+        <div class="chemin">Cassette rendue › 100 ans de retard › 91 250 $</div>
+        <p>Début janvier 2000, à Colonie, près d'Albany (États-Unis), l'ordinateur d'un vidéoclub réclame <b>91 250 dollars</b> à un client. Le patron refait le calcul à la main, et lui offre une location. Le client n'a rien payé de cette somme.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Le débogage</h3></div>
+        <div class="chemin">Reproduire › Chercher la ligne › Corriger › Mettre à jour</div>
+        <p>On refait la même situation, on suit le programme pas à pas jusqu'à la mauvaise ligne, on corrige, on teste, puis on envoie la mise à jour. Pour l'an 2000, il fallait par exemple noter l'année avec <b>quatre chiffres</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>L'histoire : le papillon de 1947</h3></div>
+        <div class="chemin">Harvard Mark II › 9 septembre 1947 › Musée</div>
+        <p>À Harvard, l'équipe de l'ordinateur <b>Mark II</b> trouve un papillon de nuit coincé dans un composant. Elle le scotche dans le carnet de bord, avec la note « premier vrai cas de bug trouvé ». Le carnet appartient au musée national d'histoire américaine, à Washington. Il n'est pas exposé en ce moment.</p>
+        <figure class="shot"><img src="captures/01_smithsonian_carnet.webp" alt="La page du Smithsonian sur le carnet (si.edu)." loading="lazy"><figcaption>La page du Smithsonian sur le carnet (si.edu).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>L'histoire : Ariane 5, en 1996</h3></div>
+        <div class="chemin">Nombre trop grand › Guidage perdu › Explosion</div>
+        <p>Le 4 juin 1996, le premier vol d'<b>Ariane 5</b> se termine environ 40 secondes après le départ. Un logiciel repris d'Ariane 4 a voulu ranger un nombre trop grand dans une case trop petite. Le système de guidage s'est arrêté, et la fusée a quitté sa route.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Redémarrer</h3></div>
+        <p>Le programme repart de zéro. Beaucoup de blocages passagers disparaissent ainsi, mais l'erreur, elle, est toujours dans le programme.</p>
+        <div class="flow"><span>Bloqué</span><i>→</i><span>Redémarrage</span><i>→</i><span>Ça repart</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Mettre à jour</h3></div>
+        <p>C'est par la mise à jour que la correction arrive chez toi. Regarde l'appli, puis le système du téléphone ou de l'ordinateur.</p>
+        <div class="tools"><span class="tool">Appli</span><span class="tool">Système</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Bien signaler un bug</h3></div>
+        <p>Dis ce que tu faisais, ce que tu attendais, ce qui s'est passé, et sur quel appareil. Une capture d'écran aide beaucoup, sans tes infos personnelles.</p>
+        <div class="flow"><span>Je faisais…</span><i>→</i><span>J'attendais…</span><i>→</i><span>J'ai eu…</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Vérifier si ça vient de toi</h3></div>
+        <p>Essaie sur un autre appareil ou un autre réseau. Si ça échoue partout, le problème vient sans doute du service.</p>
+        <div class="tools"><span class="tool">Autre appareil</span><span class="tool">Autre réseau</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Sauvegarder avant tout</h3></div>
+        <p>Un bug peut abîmer ou effacer un fichier. Une copie ailleurs te protège.</p>
+        <div class="tools"><span class="tool">Disque externe</span><span class="tool">Cloud</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">On appelle souvent « bug » des choses très différentes. Pour t'y retrouver :</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Bug</h3><div class="cp"><b>Erreur dans un programme</b><small>À corriger par l'éditeur</small></div></div>
+        <div class="cm"><span class="lvl y">C'est lui</span><span class="on">Applis, sites, jeux</span></div>
+        <p>Bon pour : signaler le problème et faire la mise à jour.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Lenteur</h3><div class="cp"><b>Trop de travail ou réseau faible</b><small>Souvent passager</small></div></div>
+        <div class="cm"><span class="lvl m">Pas un bug</span><span class="on">Tous les appareils</span></div>
+        <p>Bon pour : fermer des applis, vérifier le Wi-Fi.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Panne</h3><div class="cp"><b>Pièce abîmée</b><small>Réparation</small></div></div>
+        <div class="cm"><span class="lvl n">Pas un bug</span><span class="on">Écran, batterie, disque</span></div>
+        <p>Bon pour : faire réparer l'appareil.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Virus</h3><div class="cp"><b>Programme malveillant</b><small>Voulu par quelqu'un</small></div></div>
+        <div class="cm"><span class="lvl n">Pas un bug</span><span class="on">Ordinateurs, téléphones</span></div>
+        <p>Bon pour : lancer une analyse, changer tes mots de passe.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>un bug, c'est une erreur écrite dans un programme, et une machine qui obéit. Redémarre, mets à jour, et signale-le si ça continue.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°64 · Le bug · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.si.edu/object/log-book-computer-bug:nmah_334663">Smithsonian : le carnet au papillon</a> · <a href="https://www.computerhistory.org/tdih/september/9/">Computer History Museum : 9 septembre 1947</a> · <a href="https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug">IEEE Spectrum : Edison et le mot « bug »</a> · <a href="https://www.wordorigins.org/big-list-entries/bug">Wordorigins : l'origine de « bug »</a> · <a href="https://www.deseret.com/2000/1/4/19551915/y2k-bug-tags-video-with-100-year-late-fee">Deseret News : la cassette aux 91 250 dollars (4 janvier 2000)</a> · <a href="https://time.com/archive/6740141/bugaboo">Time : les bugs les plus fous de l'an 2000</a> · <a href="https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report">ESA : la commission d'enquête sur Ariane 501</a> · <a href="https://people.eecs.berkeley.edu/~demmel/ma221_Fall04/ariane5rep.html">Rapport de la commission d'enquête Ariane 501</a></span>
+  </footer>
+</main>
+</body>
+</html>
