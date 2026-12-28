@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · La clé sans contact · RepoPop</title>
+<meta name="description" content="Clé de voiture sans contact : comment elle marche, pourquoi un signal rallongé peut ouvrir la voiture, ce que change la technologie UWB, si les voitures récentes sont protégées, et comment tester sa boîte en métal ou couper le sans-contact.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°62 · La clé sans contact">
+<meta property="og:description" content="La clé sans contact expliquée simplement, et comment te protéger, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-cle-sans-contact.png">
+<meta property="og:url" content="https://repopop.github.io/decode/cle-sans-contact/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de La clé sans contact">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°62</div>
+        <h1>La <span>clé sans contact</span></h1>
+        <p class="tag">Ta voiture peut s'ouvrir alors que ta clé dort au salon. Voici pourquoi, ce que change l'UWB, et comment te protéger ce soir.</p>
+        <div class="chips">
+          <span class="chip">Voiture · Clé sans contact</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Avec une clé <b>sans contact</b> (ou « keyless »), tu ne presses aucun bouton : la voiture sent que la clé est proche, se déverrouille, puis démarre. Pratique, mais beaucoup de modèles <b>ne vérifient pas la distance réelle</b> de la clé.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Une question par radio</h3>
+        <p>La voiture demande « t'es là ? ». La clé, normalement à un ou deux mètres, répond toute seule.</p>
+        <span class="pill ok">Pratique</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Le point faible</h3>
+        <p>Si le signal est <b>rallongé</b> entre la maison et la rue, la voiture croit que la clé est à côté. Le code, lui, n'est pas craqué.</p>
+        <span class="pill mid">À connaître</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>La parade : l'UWB</h3>
+        <p>Cette puce radio <b>mesure la vraie distance</b>. Clé trop loin : la voiture reste fermée.</p>
+        <span class="pill ok">Bien mieux</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>Récente ne veut pas dire protégée.</b> L'ADAC, l'association d'automobilistes allemande, teste l'astuce des voleurs. Bilan du 18 août 2026 : <b>presque la moitié</b> des voitures s'ouvrent encore avec un signal rallongé, et environ <b>une sur trois</b> démarre.</span></li>
+        <li><span class="dot g">✓</span><span><b>L'UWB a tenu dans les tests.</b> L'ADAC n'a pas réussi à ouvrir les voitures équipées avec ses appareils. Ce n'est pas une garantie contre toutes les autres méthodes de vol.</span></li>
+        <li><span class="dot y">↔</span><span><b>La clé qui s'endort aide, sans tout régler.</b> Certaines clés se coupent quand elles ne bougent plus. L'ADAC juge ça moins sûr que l'UWB : il reste un délai avant la coupure.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Volée sans trace ? Garde tes preuves.</b> Sans effraction visible, l'assurance peut poser des questions. Garde tes deux clés, la facture, et relis la garantie vol de ton contrat.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe entre ta clé et ta voiture, puis ce que tu peux faire ce soir.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>1. La voiture appelle</h3></div>
+        <div class="chemin">Voiture › « T'es là ? »</div>
+        <p>Elle envoie un petit signal radio, prévu pour porter à un ou deux mètres.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>2. La clé répond</h3></div>
+        <div class="chemin">Clé › « Oui ! »</div>
+        <p>Sa réponse contient un code secret. S'il est bon, la porte s'ouvre.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>3. La ruse du relais</h3></div>
+        <div class="chemin">Maison › Relais › Voiture</div>
+        <p>Un boîtier près de ta porte d'entrée, un autre près de la voiture. Les deux se parlent et <b>rallongent le signal</b> de la clé. Ta voiture croit que la clé est juste à côté, alors elle s'ouvre. Rien n'est cassé.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Ce soir : teste ta boîte</h3></div>
+        <div class="chemin">Boîte en métal › Test › Voiture fermée</div>
+        <p>Verrouille la voiture, mets la clé dans une <b>boîte en métal fermée</b> ou une pochette anti-ondes, puis colle-toi à la portière et tire la poignée. Si elle s'ouvre, la boîte ne protège pas : change-la. Fais pareil avec le <b>double</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Coupe le sans-contact</h3></div>
+        <div class="chemin">Manuel › « keyless » › Désactiver</div>
+        <p>Beaucoup de modèles permettent de désactiver cette fonction, dans les réglages, par une combinaison de boutons ou au garage. Cherche « accès sans clé » dans le manuel. Tu rouvriras avec le bouton.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Vérifie ton modèle</h3></div>
+        <div class="chemin">adac.de/keyless › Marque › Année</div>
+        <p>L'ADAC publie la liste des voitures testées, avec l'année et la présence de l'UWB (page en allemand, le navigateur la traduit).</p>
+        <figure class="shot"><img src="captures/01_adac_keyless.webp" alt="Communiqué de l'ADAC, 18 août 2026 : « dix ans de tests, souvent encore pas sûr »." loading="lazy"><figcaption>Communiqué de l'ADAC, 18 août 2026 : « dix ans de tests, souvent encore pas sûr ».</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>L'histoire : des échecs, 1976</h3></div>
+        <div class="chemin">1976 › Échecs › 2011</div>
+        <p>Le mathématicien <b>John Conway</b> imagine une petite fille qui ne sait pas jouer, mais affronte deux champions par courrier. Elle recopie le coup du premier et l'envoie au second, puis fait pareil avec la réponse. Les champions croient jouer contre elle ; en vrai, ils jouent l'un contre l'autre. Les boîtiers des voleurs font pareil entre ta clé et ta voiture. En <b>2011</b>, trois chercheurs de Zurich l'appliquent à <b>10 modèles de 8 constructeurs</b> : tous s'ouvrent.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Ranger les deux clés</h3></div>
+        <p>Loin de la porte et des fenêtres, dans une boîte testée.</p>
+        <div class="flow"><span>Clé</span><i>→</i><span>Boîte</span><i>→</i><span>Test</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Acheter une voiture</h3></div>
+        <p>Demande par écrit si l'accès sans clé utilise l'UWB.</p>
+        <div class="tools"><span class="tool">UWB</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Partir en vacances</h3></div>
+        <p>Désactive le sans-contact et gare-toi dans un garage fermé si tu peux.</p>
+        <div class="flow"><span>Désactiver</span><i>→</i><span>Garage</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Ajouter un frein visible</h3></div>
+        <p>Une canne antivol sur le volant fait perdre du temps, même si la porte s'ouvre.</p>
+        <div class="tools"><span class="tool">Canne antivol</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Prévenir la famille</h3></div>
+        <p>Le double rangé dans le bol de l'entrée compte aussi.</p>
+        <div class="flow"><span>Double</span><i>→</i><span>Loin de l'entrée</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Quatre façons de limiter le risque, de la plus simple à la plus solide.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Boîte ou pochette</h3><div class="cp"><b>Bloque les ondes de la clé</b><small>Quelques euros</small></div></div>
+        <div class="cm"><span class="lvl y">Tout de suite</span><span class="on">Toutes les clés, à condition de la tester</span></div>
+        <p>Bon pour : la clé rangée à la maison.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Désactivation</h3><div class="cp"><b>Coupe l'ouverture automatique</b><small>Souvent gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Selon le modèle</span><span class="on">Voir le manuel ou le garage</span></div>
+        <p>Bon pour : supprimer ce risque précis.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Canne antivol</h3><div class="cp"><b>Bloque le volant</b><small>Payant</small></div></div>
+        <div class="cm"><span class="lvl m">Partout</span><span class="on">Presque toutes les voitures</span></div>
+        <p>Bon pour : décourager et ralentir.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>UWB</h3><div class="cp"><b>Mesure la vraie distance</b><small>D'origine sur la voiture</small></div></div>
+        <div class="cm"><span class="lvl y">Certains modèles récents</span><span class="on">À vérifier par modèle et par année</span></div>
+        <p>Bon pour : un prochain achat.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>la voiture entend ta clé, mais souvent sans mesurer la distance. Range tes deux clés dans une boîte testée, ou coupe le sans-contact. À l'achat, demande l'UWB.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°62 · La clé sans contact · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://presse.adac.de/meldungen/adac-ev/technik/zehn-jahre-keyless-test-oft-noch-unsicher.html">ADAC : dix ans de tests keyless (18 août 2026)</a> · <a href="https://www.adac.de/keyless">ADAC : liste des voitures testées et conseils</a> · <a href="https://eprint.iacr.org/2010/332">Francillon, Danev, Capkun (ETH Zurich) : relay attacks, 2011</a> · <a href="https://dl.acm.org/doi/fullHtml/10.1145/3264628">Avoine et al. : distance-bounding, a survey (Conway, 1976)</a> · <a href="https://www.auto-motor-und-sport.de/verkehr/keyless-systeme-im-auto-diese-autos-sind-testsieger-diese-nicht/">Auto Motor und Sport : le détail des tests de l'ADAC</a></span>
+  </footer>
+</main>
+</body>
+</html>
