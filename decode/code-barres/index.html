@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le code-barres · RepoPop</title>
+<meta name="description" content="Le code-barres expliqué simplement : comment la caisse retrouve le prix, ce que disent les 13 chiffres, pourquoi un 3 ne veut pas dire fabriqué en France, à quoi sert le dernier chiffre, et l'idée née sur une plage de Miami.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°60 · Le code-barres">
+<meta property="og:description" content="Non, le prix n'est pas dans le code-barres. Les 13 chiffres expliqués simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-code-barres.png">
+<meta property="og:url" content="https://repopop.github.io/decode/code-barres/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le code-barres">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°60</div>
+        <h1>Le <span>code-barres</span></h1>
+        <p class="tag">Un simple numéro dessiné en barres. Le prix n'est pas dedans, et un 3 au début ne prouve pas que le produit est fabriqué en France.</p>
+        <div class="chips">
+          <span class="chip">Supermarché</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">1 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un <b>code-barres</b>, c'est un <b>numéro</b> dessiné en barres pour qu'une machine le lise vite. Sur la plupart des produits en France, il a <b>13 chiffres</b> (on l'appelle EAN-13). C'est un peu la plaque d'immatriculation du produit.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Dans le code : un numéro</h3>
+        <p>Pas de nom, pas de prix, pas de date. Seulement de quoi reconnaître le produit.</p>
+        <span class="pill ok">13 chiffres</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>Dans le magasin : le reste</h3>
+        <p>Au bip, la caisse cherche ce numéro dans son fichier. C'est là que sont le <b>nom</b> et le <b>prix</b>.</p>
+        <span class="pill ok">Nom et prix</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+        <h3>Le 3 du début</h3>
+        <p>De 30 à 37, le numéro vient de <b>GS1 France</b>, l'organisme qui les attribue. Ça ne dit pas où le produit est fabriqué.</p>
+        <span class="pill no">Pas l'origine</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>3 ne veut pas dire « fabriqué en France ».</b> GS1 le précise : le début du numéro n'indique pas le pays de fabrication. Et 38 n'est même pas la France : 380, c'est la Bulgarie, 383 la Slovénie, 385 la Croatie.</span></li>
+        <li><span class="dot y">!</span><span><b>L'exception : les produits pesés.</b> Viande ou fromage à la coupe : l'étiquette est souvent imprimée par la balance du magasin. Son code peut contenir le poids ou le prix.</span></li>
+        <li><span class="dot g">€</span><span><b>Prix différent en caisse ?</b> Tu peux demander le prix affiché en rayon. Déjà payé ? Garde le ticket et demande le remboursement de la différence.</span></li>
+        <li><span class="dot g">✓</span><span><b>Un code abîmé n'est pas perdu.</b> Les chiffres sont écrits sous les barres : on peut les taper à la main.</span></li>
+        <li><span class="dot y">↔</span><span><b>Le QR code arrive en caisse.</b> GS1 veut que les caisses sachent lire aussi des QR codes d'ici fin 2027. Le code-barres ne disparaît pas d'un coup : GS1 France parle de cinq à dix ans de transition.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Du bip au prix, puis l'histoire de l'invention.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>La lumière passe</h3></div>
+        <div class="chemin">Lumière › Barres › Capteur</div>
+        <p>Le lecteur éclaire le code. Le <b>noir</b> absorbe la lumière, le <b>blanc</b> la renvoie. Le capteur voit donc une suite de barres et d'espaces, fins ou larges.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Les barres deviennent des chiffres</h3></div>
+        <div class="chemin">Fin / large › 13 chiffres</div>
+        <p>Chaque chiffre a son propre dessin de barres et d'espaces. La machine en tire les 13 chiffres.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Les premiers chiffres</h3></div>
+        <div class="chemin">30 à 37 › GS1 France</div>
+        <p>Ils disent <b>quel organisme a donné le numéro</b>. Ensuite viennent l'entreprise, puis le produit. Une marque inscrite en France peut faire fabriquer à l'autre bout du monde.</p>
+        <figure class="shot"><img src="captures/01_gs1_prefixe.webp" alt="La réponse officielle de GS1 (en anglais) : non, le début du numéro n'indique pas le pays d'origine." loading="lazy"><figcaption>La réponse officielle de GS1 (en anglais) : non, le début du numéro n'indique pas le pays d'origine.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Le dernier chiffre contrôle</h3></div>
+        <div class="chemin">12 chiffres › Calcul › Clé</div>
+        <p>Il se calcule avec les douze autres : on les multiplie tour à tour par 1 et par 3, on additionne, et on complète jusqu'à la dizaine. Exemple avec 376012345678 : total 106, il manque <b>4</b> pour arriver à 110. Si un chiffre est mal lu, le compte n'est plus bon et la lecture est refusée.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>La caisse cherche le prix</h3></div>
+        <div class="chemin">Numéro › Fichier › Prix</div>
+        <p>Le numéro part vers le fichier du magasin, qui renvoie le nom et le prix. Pour changer un prix, il suffit donc de changer le fichier, pas l'emballage.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>L'histoire : une plage, puis un chewing-gum</h3></div>
+        <div class="chemin">1949 : le sable › 1974 : le bip</div>
+        <p>En janvier 1949, à Miami Beach, <b>Joe Woodland</b> pense au morse, appris chez les scouts. Il tire quatre doigts dans le sable : quatre lignes, qui pourraient être fines ou larges. Avec Bernard Silver, il dépose un brevet, avec un code rond comme une cible. Le code actuel, rectangulaire, est mis au point par George Laurer chez IBM. Le 26 juin 1974, dans un supermarché de Troy, dans l'Ohio, il fait son premier bip en caisse, sur un paquet de chewing-gums.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Trouver la vraie origine</h3></div>
+        <p>Oublie le 3. Cherche « Fabriqué en… » ou un label contrôlé, comme Origine France Garantie.</p>
+        <div class="flow"><span>Emballage</span><i>→</i><span>« Fabriqué en… »</span><i>→</i><span>Label</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Vérifier ton ticket</h3></div>
+        <p>Compare avec l'étiquette du rayon, surtout pour les promotions : le prix du fichier n'est pas toujours à jour.</p>
+        <div class="flow"><span>Étiquette</span><i>→</i><span>Ticket</span><i>→</i><span>Accueil</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Savoir ce qu'il y a dedans</h3></div>
+        <p>Scanne le code avec une appli comme Open Food Facts : elle retrouve la fiche du produit à partir du numéro.</p>
+        <div class="tools"><span class="tool">Open Food Facts</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Comparer un prix</h3></div>
+        <p>Tape les 13 chiffres dans un moteur de recherche : tu tombes sur le produit exact, pas sur un modèle voisin.</p>
+        <div class="tools"><span class="tool">Moteur de recherche</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Ranger tes livres ou tes jeux</h3></div>
+        <p>Le code au dos d'un livre contient son ISBN. Beaucoup d'applis de bibliothèque remplissent la fiche en un scan.</p>
+        <div class="tools"><span class="tool">Livres</span><span class="tool">Jeux</span><span class="tool">Films</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">D'autres étiquettes que les machines savent lire.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Code-barres</h3><div class="cp"><b>Un numéro</b><small>Payant pour les marques</small></div></div>
+        <div class="cm"><span class="lvl y">Presque partout</span><span class="on">Caisses, téléphones</span></div>
+        <p>Bon pour : reconnaître un produit, très vite.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>QR code</h3><div class="cp"><b>Un texte, souvent un lien</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Téléphones</span></div>
+        <p>Bon pour : ouvrir une page avec son téléphone.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>QR code GS1</h3><div class="cp"><b>Le numéro + d'autres infos</b><small>Payant pour les marques</small></div></div>
+        <div class="cm"><span class="lvl m">En cours d'arrivée</span><span class="on">Caisses, téléphones</span></div>
+        <p>Bon pour : ajouter une date limite ou un lien, avec un seul code.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Puce RFID</h3><div class="cp"><b>Un numéro lu à distance</b><small>Payant pour les marques</small></div></div>
+        <div class="cm"><span class="lvl m">Surtout les vêtements</span><span class="on">Lecteurs spéciaux</span></div>
+        <p>Bon pour : compter tout un panier d'un coup, sans viser.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>un code-barres n'est qu'un numéro. Le prix est dans le fichier du magasin, et l'origine se lit sur l'emballage, pas dans les chiffres.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°60 · Le code-barres · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://support.gs1.org/support/solutions/articles/43000734188-does-the-gs1-prefix-first-3-digits-of-the-ean-13-barcode-number-show-the-country-of-origin">GS1 : le début du numéro n'indique pas l'origine</a> · <a href="https://gs1.org/prefixes">GS1 : liste des préfixes</a> · <a href="https://www.smithsonianmag.com/innovation/history-bar-code-180956704/">Smithsonian Magazine : l'histoire du code-barres</a> · <a href="https://history.com/this-day-in-history/june-26/barcode-scanner-invention-first-use">History : le premier article scanné, 26 juin 1974</a> · <a href="https://www.economie.gouv.fr/particuliers/affichage-des-prix-regles">economie.gouv.fr : prix affiché et prix en caisse</a> · <a href="https://squareup.com/help/ca/fr/article/7419-scanning-bar-codes-from-label-printing-scales-on-point-of-sale">Square : étiquettes de balance avec le prix</a> · <a href="https://www.lsa-conso.fr/une-periode-de-transition-de-cinq-a-dix-ans-sera-necessaire,432039">LSA : la transition vers le QR code (GS1 France)</a></span>
+  </footer>
+</main>
+</body>
+</html>
