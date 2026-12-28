@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · La boîte noire · RepoPop</title>
+<meta name="description" content="La boîte noire d'un avion expliquée simplement : pourquoi elle est orange, ce qu'enregistrent les deux boîtes, comment elle résiste au choc, au feu et à l'eau, comment la balise aide à la retrouver, et l'histoire de David Warren.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°67 · La boîte noire">
+<meta property="og:description" content="Pourquoi la boîte noire est orange, et comment elle marche, en français simple.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-boite-noire.png">
+<meta property="og:url" content="https://repopop.github.io/decode/boite-noire/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de La boîte noire">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°67</div>
+        <h1>La boîte <span>noire</span></h1>
+        <p class="tag">Elle est orange, elle a souvent une jumelle, et elle aide à comprendre ce qui s'est passé en vol. Voici comment ça marche, du capteur à l'écran des enquêteurs.</p>
+        <div class="chips">
+          <span class="chip">Aviation</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">2 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">« Boîte noire » est un surnom. Son vrai nom : <b>enregistreur de vol</b>. Il garde une trace de ce qui se passe à bord, pour comprendre un accident et éviter qu'il se reproduise. Il est peint en <b>orange vif</b> pour être repéré vite. Et pourquoi « noire » ? L'origine n'est pas certaine. L'explication la plus courante : pendant la Seconde Guerre mondiale, les aviateurs britanniques surnommaient « black box » leurs appareils électroniques, souvent secrets et rangés dans des boîtiers noirs. Le nom est resté.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>L'enregistreur des voix (CVR)</h3>
+        <p>Il écoute le poste de pilotage : pilotes, radio, alarmes, bruits.</p>
+        <span class="pill ok">4 pistes audio</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>L'enregistreur de données (FDR)</h3>
+        <p>Il note la vitesse, l'altitude, les moteurs, les commandes…</p>
+        <span class="pill ok">88 mesures ou plus</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Parfois une seule boîte</h3>
+        <p>Certains modèles récents réunissent les deux dans le même boîtier.</p>
+        <span class="pill mid">2 en 1</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>Les voix durent moins longtemps que les données.</b> Au moins 25 heures pour les données. Pour les voix : 2 heures sur beaucoup d'avions, 25 heures sur les plus récents.</span></li>
+        <li><span class="dot y">↔</span><span><b>Le bip ne marche que sous l'eau.</b> Il ne donne pas une position GPS : il faut écouter depuis un bateau ou un robot, à quelques kilomètres au plus.</span></li>
+        <li><span class="dot y">⌂</span><span><b>La batterie de la balise a une fin.</b> Au moins 90 jours sur les modèles actuels, 30 jours sur les anciens.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Résistante, mais pas indestructible.</b> Elle doit passer des essais très durs. Des enregistreurs ont quand même été abîmés, ou jamais retrouvés.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Le trajet complet, du capteur à l'écran.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Les capteurs mesurent</h3></div>
+        <div class="chemin">Capteurs › Calculateur › Enregistreur</div>
+        <p>Partout dans l'avion, des capteurs mesurent la vitesse, l'altitude, l'état des moteurs, la position des commandes. Un calculateur rassemble tout et l'envoie à l'enregistreur, certaines mesures plusieurs fois par seconde.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>La mémoire tourne en boucle</h3></div>
+        <div class="chemin">Mémoire pleine › Le nouveau remplace l'ancien</div>
+        <p>L'enregistreur n'a pas besoin d'être vidé. Quand il est plein, il écrit par-dessus le plus ancien. Il garde donc toujours la fin de l'histoire.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>On le place à l'arrière</h3></div>
+        <div class="chemin">Queue de l'avion</div>
+        <p>L'arrière est souvent la partie la moins abîmée dans un accident.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Un coffre protège la mémoire</h3></div>
+        <div class="chemin">Métal › Isolant › Mémoire</div>
+        <p>Seul le bloc mémoire est blindé. Les essais : un choc de <b>3 400 g</b> (3 400 fois la force de la pesanteur), un feu de <b>1 100 °C pendant une heure</b>, et la pression à <b>6 000 mètres</b> sous l'eau.</p>
+        <figure class="shot"><img src="captures/02_bst.webp" alt="La fiche du Bureau de la sécurité des transports du Canada (28/12/2026)." loading="lazy"><figcaption>La fiche du Bureau de la sécurité des transports du Canada (28/12/2026).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Sous l'eau, la balise se réveille</h3></div>
+        <div class="chemin">Contact avec l'eau › 1 bip par seconde › 90 jours</div>
+        <p>Ce bip est trop aigu pour nos oreilles : 37,5 kHz. Les enquêteurs l'écoutent avec des micros sous-marins.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>On relit la mémoire</h3></div>
+        <div class="chemin">Séchage › Copie › Courbes et animation</div>
+        <p>En laboratoire, on nettoie et on sèche les cartes, puis on copie les données. On les transforme en courbes, et souvent en animation du vol. En 2011, les deux enregistreurs du vol Rio-Paris ont été relus en entier après presque deux ans à 3 900 mètres de fond.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>L'histoire : « laisse tomber »</h3></div>
+        <div class="chemin">1953 › 1958 › 1963</div>
+        <p>En 1953, on cherche pourquoi des Comet, les premiers avions de ligne à réaction, s'écrasent. <b>David Warren</b>, chimiste australien, a vu un petit enregistreur de poche dans un salon : et s'il y en avait eu un à bord ? Son chef n'est pas emballé, l'armée de l'air australienne non plus, et des pilotes craignent un espion. En 1958, <b>Robert Hardingham</b>, un responsable britannique, voit le prototype et le fait venir en Angleterre. En 1963, l'Australie rend l'enregistreur obligatoire.</p>
+        <figure class="shot"><img src="captures/04_david_warren.webp" alt="David Warren avec son prototype (à droite) et le petit enregistreur qui lui a donné l'idée (à gauche). Photo : Museums Victoria, CC BY 4.0." loading="lazy"><figcaption>David Warren avec son prototype (à droite) et le petit enregistreur qui lui a donné l'idée (à gauche). Photo : Museums Victoria, CC BY 4.0.</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Comprendre un accident</h3></div>
+        <p>Croiser les voix et les données pour reconstituer la fin du vol.</p>
+        <div class="flow"><span>Voix</span><i>→</i><span>Données</span><i>→</i><span>Chronologie</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Corriger les avions</h3></div>
+        <p>Une panne trouvée sur un avion peut être corrigée sur tous les autres.</p>
+        <div class="flow"><span>Panne</span><i>→</i><span>Consigne</span><i>→</i><span>Réparation</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Former les pilotes</h3></div>
+        <p>Un vol rejoué en animation aide à apprendre d'une situation réelle.</p>
+        <div class="tools"><span class="tool">Simulateur</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Étudier un incident sans gravité</h3></div>
+        <p>Les enregistreurs servent aussi quand tout le monde est rentré à bon port.</p>
+        <div class="tools"><span class="tool">Prévention</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Sur les trains et les bateaux</h3></div>
+        <p>Eux aussi ont des enregistreurs, avec leurs propres règles.</p>
+        <div class="tools"><span class="tool">Train</span><span class="tool">Navire</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">La boîte orange n'est pas la seule façon de suivre un avion.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Enregistreurs de vol</h3><div class="cp"><b>CVR et FDR</b><small>Obligatoire (avions de ligne)</small></div></div>
+        <div class="cm"><span class="lvl y">Le plus complet</span><span class="on">Dans l'avion</span></div>
+        <p>Bon pour : comprendre après coup.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Messages automatiques (ACARS)</h3><div class="cp"><b>Petits messages envoyés au sol</b><small>Selon la compagnie</small></div></div>
+        <div class="cm"><span class="lvl m">Partiel</span><span class="on">Radio, satellite</span></div>
+        <p>Bon pour : signaler une panne en vol.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Suivi en direct (ADS-B)</h3><div class="cp"><b>Position diffusée par l'avion</b><small>Sites publics</small></div></div>
+        <div class="cm"><span class="lvl m">Position surtout</span><span class="on">Radio</span></div>
+        <p>Bon pour : voir où il vole.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>deux enregistreurs orange, une mémoire en boucle, un coffre blindé et une balise pour l'eau. Le but n'est pas de surveiller les pilotes, mais d'éviter le prochain accident.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°67 · La boîte noire · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.icao.int/sites/default/files/WACAF/MeetingDocs/2025/conduite%20des%20enqu%C3%AAtes%20sur%20les%20accidents%20et%20incidents%20d%27aviation/Module-12.1-Enregistreurs-de-vol-et-systemes-avioniques-Enregistreurs.pdf">BEA / OACI : les enregistreurs de vol (1 100 °C pendant 1 h, bip toutes les secondes pendant 90 jours)</a> · <a href="https://bst-tsb.gc.ca/eng/medias-media/fiches-facts/a20f0002/enregistreurs-recorders/20200309.html">Bureau de la sécurité des transports du Canada : enregistreurs de vol</a> · <a href="https://spectrum.ieee.org/the-inventor-of-the-black-box-was-told-to-drop-the-idea-and-get-on-with-blowing-up-fuel-tanks">IEEE Spectrum : l'inventeur de la boîte noire</a> · <a href="https://museumsvictoria.com.au/article/innovation-stories/the-black-box-flight-recorder/">Museums Victoria : The Black Box Flight Recorder</a> · <a href="https://collections.museumsvictoria.com.au/articles/3715">Museums Victoria : portrait de David Warren (photo sous licence CC BY 4.0)</a> · <a href="https://en.wikipedia.org/wiki/Flight_recorder">Wikipédia (en anglais) : origine du mot « black box »</a> · <a href="https://ansv.it/en/flight-recorders/">ANSV (Italie) : enregistreurs de vol, emplacement et essais</a> · <a href="https://www.tradingsat.com/air-france-klm-FR001400J770/actualites/air-france-klm-les-boites-noires-du-vol-af-447-ont-parle-247592.html">Lecture des enregistreurs du vol AF447 (communiqué du BEA, 2011)</a></span>
+  </footer>
+</main>
+</body>
+</html>
