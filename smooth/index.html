@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · Smooth</title>
+<meta name="description" content="Smooth, une barre des tâches gratuite pour Windows 11 qui remplace aussi le menu Démarrer, Alt+Tab et les réglages rapides : installation pas à pas, mode essai, retour en arrière, précautions, comparatif avec Start11, StartAllBack, Windhawk et ExplorerPatcher.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°75 · Smooth">
+<meta property="og:description" content="L'installation pas à pas, le mode essai et le comparatif de Smooth, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/smooth.png">
+<meta property="og:url" content="https://repopop.github.io/smooth/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Smooth">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°75</div>
+        <h1>Ta barre Windows <span>en mieux</span></h1>
+        <p class="tag">Smooth remplace la barre des tâches, le menu Démarrer et les réglages rapides de Windows 11. L'installation pas à pas, l'essai sans toucher à ta barre, le retour en arrière et le comparatif, en français.</p>
+        <div class="chips">
+          <span class="chip">Gratuit (code sous GPL v3)</span>
+          <span class="chip">Windows 11 (64 bits)</span>
+          <span class="chip">9 000+ étoiles sur GitHub</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">Smooth tient dans <span class="k">un seul fichier</span>, sans compte à créer. <b>Pas à pas :</b> 1. télécharge « smooth.exe » sur la page « Releases » du dépôt officiel ; 2. ouvre le dossier Téléchargements, fais un clic droit dans le vide puis « Ouvrir dans le Terminal » ; 3. tape <b>.\smooth.exe --try</b> pour l'essayer à côté de ta barre ; 4. s'il te plaît, tape <b>.\smooth.exe --install</b> pour le garder.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>PC Windows 11 (64 bits)</h3>
+        <p>Le seul système prévu. L'auteur ne l'a testé que sur une version de Windows, la 26300 (26H2). L'interface suit la langue de Windows, français compris.</p>
+        <span class="pill ok">Prévu pour ça</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg></span>
+        <h3>Machine virtuelle</h3>
+        <p>Le développeur conseille lui-même d'essayer d'abord dans une machine virtuelle, comme pour tout nouveau logiciel. C'est le choix le plus prudent.</p>
+        <span class="pill mid">Pour habitués</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Windows 10, PC ARM, PC du travail</h3>
+        <p>Windows 10 n'est pas prévu, les PC ARM n'ont pas été testés. Sur un PC professionnel, demande d'abord au service informatique.</p>
+        <span class="pill no">À éviter</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Alertes antivirus :</b> Microsoft Defender a bloqué la version 0.5.0 chez de nombreux utilisateurs, en l'annonçant comme un cheval de Troie. Le développeur parle d'une fausse alerte, liée à un programme récent et non signé ; RepoPop ne l'a pas vérifié. Pour la 0.6.0, un site indépendant relève 1 antivirus sur 70 qui réagit encore. <b>Si ton antivirus bloque le fichier, ne le force pas</b> : attends une version signée. Si l'antivirus supprime Smooth pendant qu'il tourne, ta barre peut ne pas revenir toute seule : redémarre ton PC, ou relance le fichier d'origine avec --restore.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Fichier non signé :</b> Windows peut afficher un avertissement au premier lancement. Télécharge-le <b>uniquement</b> sur github.com/fursonek/smooth : des copies modifiées circulent déjà. Le fichier SHA256SUMS.txt, publié à côté, permet de vérifier que le tien est bien l'original (commande « Get-FileHash smooth.exe »).</span></li>
+        <li><span class="dot g">↔</span><span><b>Revenir en arrière :</b> <b>.\smooth.exe --quit</b> le ferme et ta barre revient. <b>--uninstall</b> le retire (ou « Applications installées » dans Windows). Si la barre ne revient pas : <b>--restore</b>.</span></li>
+        <li><span class="dot g">⌂</span><span><b>S'il plante :</b> un petit programme de garde remet la barre Windows, puis relance Smooth. Aucun fichier système n'est modifié et il ne demande pas les droits administrateur.</span></li>
+        <li><span class="dot y">!</span><span><b>Tout jeune :</b> dépôt créé le 24 décembre 2026, version 0.6.0 du 26 décembre. Attends-toi à des bugs. Écrans tactiles et jeux en plein écran exclusif : pas testés par l'auteur.</span></li>
+        <li><span class="dot g">⌂</span><span><b>Tes données :</b> pas de compte ni de télémétrie, d'après le projet. Smooth demande à GitHub s'il existe une nouvelle version (réglable dans Paramètres → À propos). L'historique de ce que tu copies reste sur ton PC et peut être coupé.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « plus de 9 000 étoiles » = 9 766 le 28 décembre 2026 (API GitHub) ; « 4 mégas » = 4,1 Mo pour smooth.exe 0.6.0 ; « la veille de Noël » = création du dépôt le 24 décembre. Images : captures et animation officielles (données fictives), textes des captures remplacés par la traduction française de Smooth ; la scène du plantage est dessinée.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Tout voir d'un coup d'œil</h3></div>
+        <p>Musique, volume, minuteur, prochain rendez-vous : la pastille du milieu montre ce qui compte à l'instant.</p>
+        <div class="tools"><span class="tool">Musique</span><span class="tool">Volume</span><span class="tool">Minuteur</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Envoyer une capture tout de suite</h3></div>
+        <p>La capture d'écran attend quelques secondes dans la pastille : tu la glisses dans une conversation ou un dossier.</p>
+        <div class="flow"><span>Capture</span><i>→</i><span>Pastille</span><i>→</i><span>Conversation</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Retrouver ce que tu as copié</h3></div>
+        <p>Win+V ouvre la liste de tes derniers textes, liens, images et fichiers, avec une recherche.</p>
+        <div class="flow"><span>Win+V</span><i>→</i><span>Recherche</span><i>→</i><span>Collé</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Copier un code reçu</h3></div>
+        <p>Quand un code de connexion arrive dans une notification, il s'affiche dans la pastille : un clic le copie.</p>
+        <div class="flow"><span>Notification</span><i>→</i><span>Pastille</span><i>→</i><span>Code copié</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Régler le son de chaque appli</h3></div>
+        <p>Les réglages rapides donnent un volume par application, la luminosité (écrans externes compris), le Wi-Fi et le Bluetooth.</p>
+        <div class="tools"><span class="tool">Volume par appli</span><span class="tool">Luminosité</span><span class="tool">Wi-Fi</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 7,2 sur 10" style="background:conic-gradient(#FF9F1C 0 72%,#E7E2F2 72% 100%)"><div>7,2<small>/10</small></div></div>
+        <div>
+          <h3>Très beau, mais tout neuf</h3>
+          <p>Gratuit, code public et retour en arrière bien pensé ; mais le projet a quelques jours, et il prend la place d'une partie importante de Windows.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Sept versions publiées entre le 25 et le 26 décembre 2026.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>9 766 étoiles et plus de 1 000 copies (forks) en quatre jours : énorme élan, à confirmer dans la durée.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Ni compte ni télémétrie annoncés. Mais il lit tes notifications et ce que tu copies, et des antivirus l'ont signalé (fausse alerte selon le développeur).</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Gratuit sous licence GPL v3, sans version payante.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>1/5</span></div>
+          <div class="bar mid"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+          <p>Version 0.6, fichier non signé, testé par l'auteur sur une seule version de Windows.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub (README, notes de version et API) le 28 décembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Smooth</h3><div class="cp"><b>Gratuit</b><small>licence GPL v3</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows 11 (64 bits)</span></div>
+        <p>Bon pour : Changer complètement de style, avec la pastille centrale</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Barre de Windows 11</h3><div class="cp"><b>Incluse</b><small>déjà sur ton PC</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows 11</span></div>
+        <p>Bon pour : La stabilité. Depuis la mise à jour d'août 2026, elle se place aussi en haut ou sur les côtés</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Start11</h3><div class="cp"><b>≈ 10 $/an</b><small>prix relevé par Windows Central ; licence permanente aussi proposée</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows 10 et 11</span></div>
+        <p>Bon pour : Personnaliser le menu Démarrer avec un éditeur connu</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>StartAllBack</h3><div class="cp"><b>4,99 $</b><small>une seule fois, pour 1 PC ; 100 jours d'essai</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows 11</span></div>
+        <p>Bon pour : Retrouver le style de Windows 7 ou 10</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Windhawk</h3><div class="cp"><b>Gratuit</b><small>petits modules à choisir</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows</span></div>
+        <p>Bon pour : Changer un détail précis sans tout remplacer</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>ExplorerPatcher</h3><div class="cp"><b>Gratuit</b><small>code public</small></div></div>
+        <div class="cm"><span class="lvl y">Sur ton PC</span><span class="on">Windows 11</span></div>
+        <p>Bon pour : Remettre la barre de Windows 10</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>SMOOTH</b><span>si tu veux une barre vraiment différente et que quelques bugs ne te font pas peur.</span></li>
+        <li><b>STARTALLBACK</b><span>si tu veux surtout retrouver l'ancien Windows, avec un outil installé depuis longtemps.</span></li>
+        <li><b>BARRE DE WINDOWS</b><span>si ton PC sert à travailler : garde-la pour l'instant.</span></li>
+      </ul>
+      <p class="warnline">Commence toujours par <b>smooth.exe --try</b> : ta barre Windows reste en place pendant l'essai.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/fursonek/smooth">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">fursonek/<wbr>smooth</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°75 · Smooth · informations vérifiées le 28 décembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/fursonek/smooth">Dépôt GitHub fursonek/smooth (README, versions)</a> · <a href="https://github.com/fursonek/smooth/issues/438">Signalements Microsoft Defender et réponses (GitHub, n°274 et n°438)</a> · <a href="https://digialps.com/smooth-taskbar-windows-11/">DigiAlps — note de sécurité (28/12/2026)</a> · <a href="https://www.neowin.net/news/smooth-unofficial-taskbar-winning-windows-11-fans-over-at-a-fraction-of-the-size/">Neowin — Smooth (26/12/2026)</a> · <a href="https://www.it-connect.fr/windows-11-kb5120998-nouveautes-bugs-curseur-fond-ecran/">IT-Connect — barre des tâches déplaçable (août 2026)</a> · <a href="https://www.windowscentral.com/microsoft/windows-11/reclaim-your-desktop-from-the-rigid-windows-11-start-menu-our-favorite-fix-is-now-25-percent-off-exclusively-for-you">Windows Central — prix de Start11</a> · <a href="https://www.win-tipps-tweaks.de/en/cms/windows-11-tips-tricks/Windows-11-Start-Menu-Upgrade-with-StartAllBack.html">Win Tipps Tweaks — licences StartAllBack</a> · <a href="https://www.tweaktown.com/guides/11672/i-keep-4-windhawk-mods-running-because-windows-11-still-wont-do-these-jobs-itself/index.html">TweakTown — Windhawk</a> · <a href="https://www.neowin.net/software/explorerpatcher-261009711711/">Neowin — ExplorerPatcher</a></span>
+  </footer>
+</main>
+</body>
+</html>
