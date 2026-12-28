@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Le copier-coller · RepoPop</title>
+<meta name="description" content="Le copier-coller expliqué simplement : le presse-papiers et sa seule place, l'historique avec Windows + V (25 éléments), l'équivalent sur Mac, épingler, effacer un mot de passe copié, et l'histoire de Larry Tesler et Tim Mott.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°65 · Le copier-coller">
+<meta property="og:description" content="Windows + V : tes 25 derniers copier-coller, expliqués simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-copier-coller.png">
+<meta property="og:url" content="https://repopop.github.io/decode/copier-coller/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Le copier-coller">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°65</div>
+        <h1>Le <span>copier-coller</span></h1>
+        <p class="tag">Copier, c'est mettre un double dans une poche invisible. Elle n'a qu'une place, sauf si tu actives l'historique : voici comment, sur Windows et sur Mac.</p>
+        <div class="chips">
+          <span class="chip">Windows · Mac</span>
+          <span class="chip">Rien à installer</span>
+          <span class="chip">2 captures annotées</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Quand tu copies, ton ordinateur garde un <b>double</b> de ta sélection dans une zone cachée : le <b>presse-papiers</b>. L'original ne bouge pas. Coller, c'est ressortir ce double, autant de fois que tu veux.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Une seule place</h3>
+        <p>Par défaut, copier autre chose <b>remplace</b> ce qu'il y avait. C'est pour ça que tu perds le premier texte.</p>
+        <span class="pill mid">1 élément</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>L'historique de Windows</h3>
+        <p><b>Windows + V</b> ouvre la liste de ce que tu as copié. Il faut l'activer une fois.</p>
+        <span class="pill ok">25 éléments</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Celui du Mac</h3>
+        <p>Depuis <b>macOS Tahoe (26)</b>, Spotlight retrouve aussi ce que tu as copié.</p>
+        <span class="pill ok">Commande + 4</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Un mot de passe copié peut rester dans la liste.</b> Efface-le juste après, ou utilise un gestionnaire de mots de passe.</span></li>
+        <li><span class="dot y">↔</span><span><b>L'historique de Windows se vide au redémarrage.</b> Seuls les éléments <b>épinglés</b> restent.</span></li>
+        <li><span class="dot y">!</span><span><b>25 éléments, 4 Mo chacun.</b> Texte, HTML et images. Quand la liste est pleine, le plus ancien non épinglé s'en va.</span></li>
+        <li><span class="dot g">✓</span><span><b>La synchronisation est une option.</b> Tu peux retrouver tes copies sur un autre PC avec le même compte Microsoft. Elles passent alors par le cloud : laisse l'option coupée si tu n'en as pas besoin.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">D'abord le principe, puis les gestes à faire.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Copier : un double part dans la poche</h3></div>
+        <div class="chemin">Ctrl + C › Presse-papiers</div>
+        <p>Le texte reste où il est. Un double va dans le presse-papiers.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Coller : le double ressort</h3></div>
+        <div class="chemin">Presse-papiers › Ctrl + V</div>
+        <p>Il ne s'use pas : colle-le dix fois si tu veux. <b>Couper</b> (Ctrl + X) fait pareil, mais retire l'original.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Windows : active l'historique</h3></div>
+        <div class="chemin">Windows + V › Activer</div>
+        <p>La première fois, une petite fenêtre propose <b>Activer</b>. Ensuite, Windows + V ouvre la liste : clique sur un élément pour le coller.</p>
+        <figure class="shot"><img src="captures/03_windows_v.webp" alt="La fenêtre qui s'ouvre avec Windows + V, sur Windows 11 (28/12/2026)." loading="lazy"><figcaption>La fenêtre qui s'ouvre avec Windows + V, sur Windows 11 (28/12/2026).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Épingle ce que tu recopies souvent</h3></div>
+        <div class="chemin">Windows + V › Épingler</div>
+        <p>Ton adresse, une formule de politesse… Un élément épinglé reste, même après un redémarrage.</p>
+        <figure class="shot"><img src="captures/02_25_entrees.webp" alt="La limite de 25 entrées, sur la même page de Microsoft." loading="lazy"><figcaption>La limite de 25 entrées, sur la même page de Microsoft.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Efface ce qui est sensible</h3></div>
+        <div class="chemin">Windows + V › …  › Supprimer</div>
+        <p>Clique sur les trois points à côté de l'élément, puis Supprimer. <b>Effacer tout</b>, en haut, vide la liste, sauf les épinglés.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>Sur Mac (macOS Tahoe et après)</h3></div>
+        <div class="chemin">Commande + Espace › Commande + 4</div>
+        <p>Spotlight s'ouvre sur ton presse-papiers. La première fois, il peut te demander d'activer la fonction.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>L'histoire : des ciseaux à l'écran</h3></div>
+        <div class="chemin">Papier › Xerox › Apple</div>
+        <p>Dans l'édition, on déplaçait un passage avec des ciseaux et de la colle. Dans les années 1970, au centre de recherche de Xerox, <b>Larry Tesler</b> et <b>Tim Mott</b> reprennent l'idée à l'écran dans l'éditeur de texte Gypsy. Plus tard, pour l'ordinateur Lisa d'Apple (1983), Tesler choisit les touches : <b>X</b>, le signe courant pour supprimer ; <b>C</b>, comme <span class="k">copy</span> ; <b>V</b>, un signe d'insertion à l'envers ; et <b>Z</b>, juste à côté, pour annuler.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Copier plusieurs infos d'un coup</h3></div>
+        <p>Nom, adresse, téléphone : copie tout à la suite, puis colle chaque élément.</p>
+        <div class="flow"><span>3 copies</span><i>→</i><span>Windows + V</span><i>→</i><span>3 collages</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Retrouver un texte perdu</h3></div>
+        <p>Tu as copié autre chose entre-temps ? L'ancien est encore dans la liste.</p>
+        <div class="tools"><span class="tool">Windows + V</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Garder tes phrases toutes prêtes</h3></div>
+        <p>Épingle ton adresse mail ou une réponse type.</p>
+        <div class="flow"><span>Copier</span><i>→</i><span>Épingler</span><i>→</i><span>Réutiliser</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Coller sans la mise en forme</h3></div>
+        <p>Ctrl + Maj + V colle le texte seul dans beaucoup d'applis.</p>
+        <div class="tools"><span class="tool">Ctrl + Maj + V</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Recoller une capture d'écran</h3></div>
+        <p>Windows + Maj + S : la capture arrive aussi dans la liste.</p>
+        <div class="flow"><span>Capture</span><i>→</i><span>Windows + V</span><i>→</i><span>Coller</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Copier-coller existe partout. L'historique, lui, dépend de ton appareil.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Windows 10 et 11</h3><div class="cp"><b>Historique du Presse-papiers</b><small>Inclus</small></div></div>
+        <div class="cm"><span class="lvl y">25 éléments</span><span class="on">PC</span></div>
+        <p>Bon pour : retrouver et épingler.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>macOS Tahoe et après</h3><div class="cp"><b>Presse-papiers dans Spotlight</b><small>Inclus</small></div></div>
+        <div class="cm"><span class="lvl y">À activer</span><span class="on">Mac</span></div>
+        <p>Bon pour : chercher dans ses copies.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Ctrl + V seul</h3><div class="cp"><b>Presse-papiers simple</b><small>Inclus</small></div></div>
+        <div class="cm"><span class="lvl m">1 élément</span><span class="on">Partout</span></div>
+        <p>Bon pour : coller tout de suite.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>copier met un double dans une poche qui n'a qu'une place. Windows + V en ouvre 25. Active-le une fois, épingle ce qui sert souvent, et efface les mots de passe.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°65 · Le copier-coller · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://support.microsoft.com/fr-fr/windows/apps/using-the-clipboard">Microsoft : utilisation du Presse-papiers (activer, 25 entrées, 4 Mo, effacer)</a> · <a href="https://support.apple.com/fr-afri/guide/mac-help/mchl40d5b86b/26/mac/27">Apple : rechercher dans l'historique du presse-papiers avec Spotlight</a> · <a href="https://www.computerhistory.org/collections/catalog/102738551">Computer History Museum : Larry Tesler montre Gypsy</a> · <a href="https://www.npr.org/transcripts/808404858">NPR : Larry Tesler et Tim Mott, du papier à l'écran</a> · <a href="https://spectrum.ieee.org/of-modes-and-men">IEEE Spectrum : Of Modes and Men</a> · <a href="https://www.howtogeek.com/804030/the-origins-of-ctrlc-ctrlv-ctrlx-and-ctrlz-explained/">How-To Geek : l'origine de Ctrl + Z, X, C et V</a></span>
+  </footer>
+</main>
+</body>
+</html>
