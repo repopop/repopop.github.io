@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · TailRemote</title>
+<meta name="description" content="TailRemote, l'alternative gratuite à TeamViewer pour contrôler son propre PC à distance depuis un navigateur : installation pas à pas sur Windows, Mac et Linux, Wi-Fi ou Tailscale, réglages de sécurité, comparatif avec TeamViewer, AnyDesk, RustDesk et PiKVM.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°72 · TailRemote">
+<meta property="og:description" content="L'installation pas à pas, la sécurité et le comparatif de TailRemote, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/tailremote.png">
+<meta property="og:url" content="https://repopop.github.io/tailremote/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de TailRemote">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°72</div>
+        <h1>Ton PC dans <span>ton téléphone</span></h1>
+        <p class="tag">TailRemote affiche l'écran de ton PC dans un simple onglet : tu vois, tu cliques, tu écris à distance. L'installation pas à pas, les réglages de sécurité et le comparatif, en français.</p>
+        <div class="chips">
+          <span class="chip">Gratuit (code sous AGPL v3)</span>
+          <span class="chip">Windows, Mac et Linux</span>
+          <span class="chip">18 000+ étoiles sur GitHub</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">TailRemote s'installe seulement sur <span class="k">l'ordinateur à contrôler</span>. <b>Le téléphone, la tablette ou l'autre PC n'ont besoin que d'un navigateur</b> (plus Tailscale si tu n'es pas chez toi). <b>Pas à pas :</b> 1. installe-le sur ton PC ; 2. ouvre l'appli et choisis Tailscale ou le mode « LAN / VPN » ; 3. scanne le QR code affiché avec ton téléphone ; 4. ton écran apparaît.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Windows 10 / 11 (64 bits)</h3>
+        <p>Télécharge TailRemote-windows-x64-setup.exe (0,53 Mo) sur la page « Releases » du dépôt officiel et lance-le. Choisis l'installateur plutôt que le .zip si tu veux aussi contrôler l'écran de verrouillage.</p>
+        <span class="pill ok">Le plus simple</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Mac à puce Apple</h3>
+        <p>Télécharge le .dmg (0,51 Mo, macOS 14 ou plus récent), glisse l'appli dans Applications, puis autorise « Enregistrement de l'écran » et « Accessibilité ». Pas de version toute prête pour les Mac Intel.</p>
+        <span class="pill ok">Facile</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Linux (Wayland)</h3>
+        <p>Paquet .deb (Ubuntu 24.04+, Debian) ou Arch, puis « systemctl --user enable --now tailremote-host.service ». Les sessions X11 ne sont pas prises en charge.</p>
+        <span class="pill mid">Pour habitués</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot g">⌂</span><span><b>Chez toi :</b> sur le même Wi-Fi, choisis le mode « LAN / VPN » : rien d'autre à installer, tu te connectes avec un code. Ce mode n'est pas chiffré à la connexion : garde-le pour un réseau de confiance, jamais un Wi-Fi public.</span></li>
+        <li><span class="dot y">↔</span><span><b>Dehors :</b> installe Tailscale sur le PC et sur le téléphone, avec le même compte, puis active les « HTTPS Certificates » dans sa console. Il est gratuit pour un usage personnel (6 utilisateurs), pas pour une entreprise.</span></li>
+        <li><span class="dot r">⚠</span><span><b>N'ouvre jamais le port 7443 sur ta box :</b> celui qui entre contrôle ton PC. Avec Tailscale, toute personne ajoutée à ton réseau et autorisée peut se connecter sans autre confirmation : protège bien ton compte (double authentification).</span></li>
+        <li><span class="dot g">🔓</span><span><b>PC verrouillé ou redémarré :</b> active « Remote Unlock » (déverrouillage à distance) dans l'appli pour voir l'écran de connexion. Sous Windows avec Tailscale, active aussi « Run unattended » pour qu'il se connecte avant l'ouverture de session.</span></li>
+        <li><span class="dot y">!</span><span><b>Tout jeune :</b> dépôt créé le 2 décembre 2026, un seul développeur, qui n'accepte pas de code extérieur. Le PC doit être allumé, et si Windows est planté, TailRemote l'est aussi.</span></li>
+        <li><span class="dot g">↔</span><span><b>Dans la vidéo :</b> « un demi-mégaoctet » = installateurs de 0,51 à 0,53 Mo, moins qu'une photo de téléphone (souvent 1 à 4 Mo) ; « plus de 18 000 étoiles en moins d'un mois » = 18 985 étoiles le 28 décembre 2026 (API GitHub) ; images : démo et visuels du site officiel tailremote.com (le geste sur le dossier et « Envoyé » sont ajoutés par nous).</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Récupérer un fichier oublié</h3></div>
+        <p>Tu ouvres la page, tu retrouves le document sur ton PC et tu l'envoies par mail, comme dans la vidéo.</p>
+        <div class="flow"><span>Téléphone</span><i>→</i><span>Ton PC</span><i>→</i><span>Mail envoyé</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Travailler depuis une tablette</h3></div>
+        <p>Une tablette avec clavier devient l'écran de ton PC : logiciels, fichiers et puissance restent à la maison.</p>
+        <div class="tools"><span class="tool">Tablette</span><span class="tool">Clavier</span><span class="tool">Jusqu'à 120 images/s</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Surveiller une tâche longue</h3></div>
+        <p>Export vidéo, téléchargement, impression 3D : un coup d'œil depuis le canapé pour voir où ça en est.</p>
+        <div class="tools"><span class="tool">Coup d'œil</span><span class="tool">Wi-Fi</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Piloter un Mac ou un PC sans écran</h3></div>
+        <p>TailRemote peut créer un écran virtuel : pratique pour un mini PC ou un Mac mini posé dans un placard.</p>
+        <div class="tools"><span class="tool">Écran virtuel</span><span class="tool">Sans moniteur</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Déposer un fichier sur son PC</h3></div>
+        <p>Glisse un fichier dans la page pour l'envoyer vers le Bureau ou les Téléchargements ; le presse-papiers est aussi partagé.</p>
+        <div class="flow"><span>Fichier</span><i>→</i><span>Navigateur</span><i>→</i><span>Bureau du PC</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 8,4 sur 10" style="background:conic-gradient(#16C47F 0 84%,#E7E2F2 84% 100%)"><div>8,4<small>/10</small></div></div>
+        <div>
+          <h3>Très prometteur, encore jeune</h3>
+          <p>Gratuit, sans compte TailRemote ni télémétrie, avec des versions signées et vérifiables ; mais il a moins d'un mois et repose sur une seule personne.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Version 2.5.1 publiée le 26 décembre 2026, plusieurs versions par semaine.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>18 985 étoiles et 1 578 copies (forks) en moins d'un mois, mais aucune contribution extérieure acceptée.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Connexion directe entre tes appareils, pas de télémétrie annoncée, pas de serveur TailRemote au milieu.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Gratuit sous licence AGPL v3. Des applis natives payantes en une fois sont annoncées ; le navigateur reste gratuit.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>2/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <p>Dépôt créé le 2 décembre 2026, un seul mainteneur : garde une solution de secours.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub (README, politique de sécurité, versions et API) le 28 décembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>TailRemote</h3><div class="cp"><b>Gratuit</b><small>sans version payante pour le navigateur</small></div></div>
+        <div class="cm"><span class="lvl y">Direct entre tes appareils</span><span class="on">Windows, Mac (puce Apple), Linux (Wayland)</span></div>
+        <p>Bon pour : Accéder à ses propres machines depuis un simple navigateur</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>TeamViewer</h3><div class="cp"><b>dès 24,90 $/mois</b><small>gratuit en usage personnel ; prix relevé dans des comparatifs, facturé à l'année</small></div></div>
+        <div class="cm"><span class="lvl n">Compte et serveurs TeamViewer</span><span class="on">Windows, Mac, Linux, Android, iOS</span></div>
+        <p>Bon pour : Dépanner quelqu'un à distance, sans rien régler</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>AnyDesk</h3><div class="cp"><b>dès 28,90 $/mois</b><small>gratuit en usage personnel ; 23,12 $/mois en promotion, facturé à l'année</small></div></div>
+        <div class="cm"><span class="lvl n">Serveurs AnyDesk</span><span class="on">Windows, Mac, Linux, Android, iOS</span></div>
+        <p>Bon pour : Le dépannage et les petites équipes</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>RustDesk</h3><div class="cp"><b>Gratuit</b><small>serveur Pro facultatif dès 11,88 $/mois, facturé à l'année</small></div></div>
+        <div class="cm"><span class="lvl m">Serveurs publics ou le tien</span><span class="on">Windows, Mac, Linux, Android, iOS</span></div>
+        <p>Bon pour : Dépanner ses proches avec un outil au code public</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>PiKVM</h3><div class="cp"><b>Logiciel gratuit</b><small>plus le matériel : un Raspberry Pi et ses accessoires, ou un boîtier prêt à l'emploi</small></div></div>
+        <div class="cm"><span class="lvl y">Un boîtier branché sur ton PC</span><span class="on">Tout PC avec HDMI et USB</span></div>
+        <p>Bon pour : Reprendre la main même quand le PC est planté</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>TAILREMOTE</b><span>si tu veux ton propre PC dans ton téléphone, gratuitement et sans appli de contrôle.</span></li>
+        <li><b>TEAMVIEWER / RUSTDESK</b><span>si tu dépannes surtout les ordis des autres : un code suffit.</span></li>
+        <li><b>PIKVM</b><span>si tu veux redémarrer une machine plantée.</span></li>
+      </ul>
+      <p class="warnline">Installe-le seulement sur <span class="k">tes</span> ordinateurs. Sur un PC de travail, demande d'abord au service informatique.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/LewisOrton/tailremote">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">LewisOrton/<wbr>tailremote</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°72 · TailRemote · informations vérifiées le 28 décembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/LewisOrton/tailremote">Dépôt GitHub LewisOrton/tailremote (README, versions, politique de sécurité)</a> · <a href="https://tailremote.com/fr">Site officiel TailRemote</a> · <a href="https://tailscale.com/kb/1154/free-plans">Tailscale — Offre gratuite personnelle</a> · <a href="https://anydesk.com/en/pricing">AnyDesk — Tarifs</a> · <a href="https://rustdesk.com/pricing">RustDesk — Tarifs</a> · <a href="https://www.splashtop.com/fr-ca/teamviewer-pricing-comparison">Splashtop — Tarifs TeamViewer 2026 (concurrent)</a></span>
+  </footer>
+</main>
+</body>
+</html>
