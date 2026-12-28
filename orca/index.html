@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit RepoPop · Orca</title>
+<meta name="description" content="Orca est une appli gratuite pour faire travailler plusieurs IA de code en même temps (Claude Code, Codex, Grok…) sur Windows, Mac et Linux, et les suivre depuis un téléphone. Installation pas à pas, comparaison de deux versions, mode chef, comparatif avec T3 Code, Conductor et Cursor.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Kit RepoPop n°74 · Orca">
+<meta property="og:description" content="L'installation pas à pas d'Orca et la méthode pour comparer le travail de plusieurs IA, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/orca.png">
+<meta property="og:url" content="https://repopop.github.io/orca/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="17" fill="#fff" stroke="#111" stroke-width="7"/><path d="M40 40 L56 56" stroke="#111" stroke-width="9" stroke-linecap="round"/></svg>DÉCOUVERTE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Orca">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">KIT REPOPOP N°74</div>
+        <h1>Ton équipe d'IA <span>bosse pour toi</span></h1>
+        <p class="tag">Orca réunit tes IA de code dans une seule appli : tu leur donnes la même demande pour comparer, ou tu les fais travailler en équipe. L'installation pas à pas, la méthode pour comparer deux versions et les pièges à éviter, en français.</p>
+        <div class="chips">
+          <span class="chip">Gratuit (MIT)</span>
+          <span class="chip">Windows, Mac, Linux</span>
+          <span class="chip">218 000+ étoiles sur GitHub</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire du kit">
+    <a href="#avant"><b>1</b>Avant d'installer</a>
+    <a href="#usages"><b>2</b>5 usages concrets</a>
+    <a href="#confiance"><b>3</b>Note de confiance</a>
+    <a href="#comparatif"><b>4</b>Comparatif</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="avant">
+    <div class="sh"><span class="n">1</span><h2>Avant d'installer</h2></div>
+    <p class="lead">Orca n'est pas une IA : c'est <span class="k">le poste de commande</span> de celles que tu as déjà. <b>L'appli est gratuite, pas les IA</b> : il te faut au moins un compte Claude Code, Codex ou équivalent. Elle sert surtout à créer des sites, des applis et des scripts.</p>
+
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>1. Prépare tes IA</h3>
+        <p>Installe au moins une IA de code (Claude Code ou Codex, par exemple) et connecte-toi une première fois dans un terminal classique. Orca reprend cette connexion. Installe aussi Git si tu ne l'as pas.</p>
+        <span class="pill mid">À faire en premier</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>2. Installe Orca</h3>
+        <p>Télécharge la dernière version sur la page « Releases » du dépôt officiel : « orca-windows-setup.exe » sur Windows, le fichier .dmg sur Mac, AppImage sur Linux. Au premier lancement, clique sur « Add project » et choisis le dossier de ton projet.</p>
+        <span class="pill ok">Windows, Mac, Linux</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>3. Relie ton téléphone</h3>
+        <p>Installe l'appli Orca (App Store ou Google Play). Sur l'ordinateur, ouvre Settings &gt; Mobile, puis sur le téléphone choisis « Pair ». L'ordinateur doit rester allumé et Orca ouvert.</p>
+        <span class="pill mid">Appli mobile en bêta</span>
+      </div>
+    </div>
+
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir (lu pour toi dans la doc)</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Le réglage à changer d'abord :</b> par défaut, Orca lance les IA en mode « Yolo » : elles agissent sur ton ordinateur sans te demander. Va dans Settings &gt; Agents &gt; Agent permissions et choisis « Manual », surtout si tu débutes. Garde aussi une copie de ton projet.</span></li>
+        <li><span class="dot g">✓</span><span><b>Comparer deux versions :</b> clique sur « + » à côté du projet et crée un premier espace de travail (« worktree ») avec Claude Code, puis un deuxième avec Codex, au même point de départ (« Branch from »). Envoie la même demande aux deux. Quand elles ont fini, regarde les deux résultats, garde le meilleur et supprime l'autre.</span></li>
+        <li><span class="dot y">★</span><span><b>Le mode « chef » :</b> il est encore expérimental. Active-le dans Settings &gt; Experimental, puis demande à une IA de découper le travail et de le confier à d'autres. Commence par une petite tâche.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Ton forfait fond plus vite :</b> deux IA sur la même demande consomment à peu près deux fois. Compare seulement quand la demande est floue ou importante, pas pour une petite correction. Orca affiche en bas de l'écran ce que tu as déjà utilisé.</span></li>
+        <li><span class="dot y">👁</span><span><b>Tes données :</b> ton projet reste sur ton ordinateur, mais chaque IA envoie ce qu'elle lit à son éditeur (Anthropic, OpenAI…). Orca envoie aussi des statistiques d'usage, sans tes textes ni ton code selon la doc ; tu peux les couper dans Settings &gt; Privacy &amp; security.</span></li>
+        <li><span class="dot y">✉</span><span><b>Téléphone perdu :</b> un téléphone relié peut lire tes fichiers et piloter tes IA. Verrouille-le, et retire-le de la liste dans Settings &gt; Mobile si tu le perds.</span></li>
+        <li><span class="dot g">i</span><span><b>Dans la vidéo :</b> « plus de 218 000 étoiles en moins de dix mois » = 218 709 étoiles le 28 décembre 2026, dépôt créé le 17 mars 2026. Les écrans d'Orca viennent des animations et de la capture officielles (capture traduite). Les deux sites de pizzeria sont un exemple dessiné pour la vidéo, pas un vrai résultat de Claude Code ou de Codex. La jauge du forfait est une illustration.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="usages">
+    <div class="sh"><span class="n">2</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Deux versions de ton site</h3></div>
+        <p>Demande la même page d'accueil à deux IA, ouvre les deux résultats et garde celle qui te plaît.</p>
+        <div class="flow"><span>Même demande</span><i>→</i><span>2 versions</span><i>→</i><span>Tu choisis</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Une IA corrige, l'autre vérifie</h3></div>
+        <p>La première répare le bug, la deuxième écrit les tests. C'est l'exemple montré dans la démo officielle.</p>
+        <div class="tools"><span class="tool">Claude Code</span><span class="tool">Codex</span><span class="tool">Grok</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Changer un bouton sans parler technique</h3></div>
+        <p>Ouvre ton site dans le navigateur d'Orca, active « Design Mode », clique sur l'élément et dis ce que tu veux changer.</p>
+        <div class="tools"><span class="tool">Design Mode</span><span class="tool">Navigateur intégré</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Suivre le travail de loin</h3></div>
+        <p>Le téléphone te prévient quand une IA a fini ou attend ta réponse. Tu réponds dans le chat, même à la voix.</p>
+        <div class="flow"><span>IA</span><i>→</i><span>Notification</span><i>→</i><span>Ta réponse</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Laisser une remarque sur une ligne</h3></div>
+        <p>Dans la liste des changements, clique sur une ligne, écris ta note et renvoie-la à l'IA.</p>
+        <div class="tools"><span class="tool">Annotate AI Diff</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="confiance">
+    <div class="sh"><span class="n">3</span><h2>Note de confiance</h2></div>
+    <div class="sticker trust">
+      <div class="score">
+        <div class="gauge" role="img" aria-label="Note de confiance : 8,0 sur 10" style="background:conic-gradient(#16C47F 0 80%,#E7E2F2 80% 100%)"><div>8,0<small>/10</small></div></div>
+        <div>
+          <h3>Énorme succès, mais ça bouge tous les jours</h3>
+          <p>Code public, équipe à plein temps et grosse communauté. En contrepartie, l'appli change presque chaque jour et certaines fonctions sont encore expérimentales.</p>
+        </div>
+      </div>
+      <div class="crit">
+        <div class="cr">
+          <div class="t">Activité du projet <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>Version 1.4.324 le 27 décembre 2026, modifications tous les jours.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Communauté <span>5/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <p>218 709 étoiles et 14 273 copies (forks) sur GitHub le 28 décembre 2026.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Respect de tes données <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Projet gardé en local. Statistiques d'usage envoyées par défaut, désactivables.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Modèle économique <span>4/5</span></div>
+          <div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <p>Gratuit, licence MIT. Développé par Stably AI, une entreprise soutenue par Y Combinator.</p>
+        </div>
+        <div class="cr">
+          <div class="t">Maturité <span>3/5</span></div>
+          <div class="bar mid"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <p>Dépôt créé le 17 mars 2026 ; appli mobile en bêta, mode chef expérimental.</p>
+        </div>
+      </div>
+      <p class="method">Comment on note : 5 critères notés sur 5, vérifiés sur GitHub (README, API, documentation) et sur le site du projet le 28 décembre 2026. La note sur 10 est la moyenne ramenée sur 10.</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="comparatif">
+    <div class="sh"><span class="n">4</span><h2>Comparatif</h2></div>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Orca</h3><div class="cp"><b>Gratuit</b><small>tes abonnements IA en plus</small></div></div>
+        <div class="cm"><span class="lvl y">Ton ordinateur, puis l'éditeur de chaque IA</span><span class="on">Windows, Mac, Linux, iPhone, Android</span></div>
+        <p>Bon pour : Comparer et faire travailler plusieurs IA</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>T3 Code</h3><div class="cp"><b>Gratuit</b><small>tes abonnements IA en plus</small></div></div>
+        <div class="cm"><span class="lvl y">Ton ordinateur, puis l'éditeur de chaque IA</span><span class="on">Windows, Mac, Linux, web, iPhone, Android</span></div>
+        <p>Bon pour : Une interface plus simple, centrée sur le chat</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Conductor</h3><div class="cp"><b>Gratuit sur ton Mac</b><small>formule Pro à 50 $ par mois pour le cloud (relevé fin 2026)</small></div></div>
+        <div class="cm"><span class="lvl y">Ton Mac ou son cloud</span><span class="on">Mac seulement</span></div>
+        <p>Bon pour : Ceux qui travaillent uniquement sur Mac</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Cursor (Grok Build)</h3><div class="cp"><b>Gratuit, puis 8 à 200 $ par mois</b><small>hors taxes ; Claude et GPT à partir de la formule à 30 $, facturés en plus (relevé en décembre 2026)</small></div></div>
+        <div class="cm"><span class="lvl y">Ton ordinateur et son cloud</span><span class="on">Windows, Mac, Linux</span></div>
+        <p>Bon pour : Un éditeur de code tout-en-un avec son propre abonnement</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>ORCA</b><span>si tu as déjà une ou deux IA de code et que tu veux les comparer ou les faire travailler ensemble.</span></li>
+        <li><b>T3 CODE</b><span>si tu veux surtout discuter avec tes IA, sans tous les réglages.</span></li>
+        <li><b>CURSOR</b><span>si tu veux écrire du code toi-même, avec l'aide d'une IA.</span></li>
+      </ul>
+      <p class="warnline">Tu n'as jamais utilisé d'IA de code ? Commence avec une seule. Orca devient utile à partir de deux.</p>
+    </div>
+  </section>
+
+  <!-- depot -->
+  <section id="depot">
+    <style>
+      .repo{display:grid;gap:12px;text-decoration:none;background:var(--violet,#7C3AED)}
+      .repo .rh{display:flex;align-items:center;gap:12px;color:#FFFFFF}
+      .repo .rl{font-family:var(--display);font-size:15px;letter-spacing:.04em}
+      .repo .rn{font-family:var(--display);font-size:24px;line-height:1.15;color:#FFFFFF;overflow-wrap:anywhere}
+      .repo p{margin:0;font-weight:600;color:#FFFFFF}
+      .repo .rb{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink,#111);color:var(--paper,#fff);border-radius:12px;padding:13px 15px;font-weight:700}
+      .repo .rb span:last-child{font-family:var(--display);font-weight:400;color:var(--yellow,#FFD23F)}
+      .repo:hover .rb{background:#2a2a2a}
+    </style>
+    <a class="sticker repo" href="https://github.com/stablyai/orca">
+      <div class="rh"><svg viewBox="0 0 16 16" width="34" height="34" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span class="rl">LE DÉPÔT GITHUB</span></div>
+      <div class="rn">stablyai/<wbr>orca</div>
+      <p>Code source, installation et documentation officielle : tout est là.</p>
+      <div class="rb"><span>Voir le dépôt sur GitHub</span><span>→</span></div>
+    </a>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop t'explique un dépôt GitHub utile en moins d'une minute, avec son kit comme celui-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/">← Tous les kits RepoPop</a>
+    <span>Kit RepoPop n°74 · Orca · informations vérifiées le 28 décembre 2026. Prix publics constatés à cette date, susceptibles de changer.</span>
+    <span>Sources : <a href="https://github.com/stablyai/orca">Dépôt GitHub stablyai/orca (README, animations et capture officielles)</a> · <a href="https://orca.dev/docs/install">Documentation Orca — installation</a> · <a href="https://orca.dev/docs/recipes/parallel-agents">Orca — la même demande à trois IA</a> · <a href="https://orca.dev/docs/cli/orchestration">Orca — mode chef (orchestration)</a> · <a href="https://orca.dev/docs/mobile">Orca — appli mobile</a> · <a href="https://orca.dev/docs/telemetry">Orca — statistiques d'usage</a> · <a href="https://www.ycombinator.com/companies/stably-ai-orca">Y Combinator — Stably AI (Orca)</a> · <a href="https://traycer.ai/compare/best-parallel-coding-agent-tools">Comparatif Traycer (T3 Code, Conductor)</a> · <a href="https://munderdiffl.in/blog/cursor-pricing/">Prix de Cursor (décembre 2026)</a></span>
+  </footer>
+</main>
+</body>
+</html>
