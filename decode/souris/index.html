@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · La souris · RepoPop</title>
+<meta name="description" content="La souris d'ordinateur expliquée simplement : la lumière dessous, la minuscule caméra, les photos comparées entre elles, la première souris en bois de 1964, et les réglages utiles.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°76 · La souris">
+<meta property="og:description" content="La souris prend des photos de ton bureau. Comment elle marche, expliqué simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-souris.png">
+<meta property="og:url" content="https://repopop.github.io/decode/souris/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de La souris">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°76</div>
+        <h1>La <span>souris</span></h1>
+        <p class="tag">Sous ta souris, une minuscule caméra photographie ton bureau plus de mille fois par seconde. Comment ça marche, comment la nettoyer, la régler, et s'en passer.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Tous les ordinateurs</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Une <b>souris optique</b> regarde la table pour savoir où va ta main. Elle a trois pièces utiles, cachées dessous.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Une lumière</h3>
+        <p>Elle éclaire la table de côté, pour faire ressortir ses petits défauts.</p>
+        <span class="pill ok">Souvent rouge</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Une minuscule caméra</h3>
+        <p>Elle prend plus de mille photos par seconde de la même petite zone.</p>
+        <span class="pill ok">Le capteur</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Une puce</h3>
+        <p>Elle compare deux photos qui se suivent, et calcule le déplacement.</p>
+        <span class="pill mid">Le calcul</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>La lumière n'est pas toujours visible.</b> Beaucoup de souris utilisent une lumière infrarouge, que l'œil ne voit pas. C'est normal si tu ne vois rien dessous.</span></li>
+        <li><span class="dot y">?</span><span><b>Pourquoi elle se perd sur une vitre ?</b> La surface est trop lisse : toutes les photos se ressemblent. Certains modèles savent quand même le faire.</span></li>
+        <li><span class="dot y">●</span><span><b>Plus de DPI ne veut pas dire plus précis.</b> Les DPI règlent la vitesse : plus le chiffre est haut, plus la flèche va loin pour le même geste.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Secouer la souris n'accélère pas l'ordinateur.</b> Si la flèche se fige, c'est l'ordinateur qui est occupé. Attends quelques secondes avant de cliquer partout.</span></li>
+        <li><span class="dot g">✓</span><span><b>Un poil suffit à la gêner.</b> Un cheveu ou une poussière devant le capteur fait trembler la flèche.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">De la table jusqu'à la flèche, puis l'histoire.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Éclairer</h3></div>
+        <div class="chemin">Lumière › Table</div>
+        <p>La lumière arrive de biais. Les fibres du bois et les grains du tapis font de petites ombres.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Photographier</h3></div>
+        <div class="chemin">Table › Caméra</div>
+        <p>La caméra prend une toute petite photo, puis une autre, plus de <b>mille fois par seconde</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Comparer</h3></div>
+        <div class="chemin">Photo 1 › Photo 2 › Décalage</div>
+        <p>Le dessin a glissé vers la gauche ? C'est que ta main est partie vers la <b>droite</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Bouger la flèche</h3></div>
+        <div class="chemin">Souris › Ordinateur › Écran</div>
+        <p>La souris envoie le déplacement à l'ordinateur, par le fil ou sans fil.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>L'histoire : 1964</h3></div>
+        <div class="chemin">Bois › 2 roues › 1 bouton</div>
+        <p>La toute première souris est en <b>bois</b>, avec deux roues en métal et un seul bouton. <b>Douglas Engelbart</b> l'imagine, son collègue <b>Bill English</b> la fabrique. Le fil ressemblait à une queue : le nom est resté. Son inventeur n'a jamais rien touché sur les ventes.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>La nettoyer</h3></div>
+        <p>Éteins-la ou débranche-la, retourne-la, puis passe un coton-tige sec devant le capteur. Pas de liquide dedans.</p>
+        <div class="flow"><span>Éteindre</span><i>→</i><span>Retourner</span><i>→</i><span>Coton-tige sec</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Trop rapide ou trop lente ?</h3></div>
+        <p>Sur Windows : Paramètres, Bluetooth et appareils, Souris. Sur Mac : Réglages Système, Souris.</p>
+        <div class="tools"><span class="tool">Windows</span><span class="tool">Mac</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Elle saute sur la table</h3></div>
+        <p>Pose une feuille de papier dessous. Si ça va mieux, il te faut un tapis.</p>
+        <div class="flow"><span>Feuille</span><i>→</i><span>Test</span><i>→</i><span>Tapis</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Sans fil et muette</h3></div>
+        <p>Vérifie le bouton marche-arrêt dessous, puis la pile, puis le petit récepteur USB ou le Bluetooth.</p>
+        <div class="flow"><span>Bouton</span><i>→</i><span>Pile</span><i>→</i><span>Récepteur</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>S'en passer un moment</h3></div>
+        <p>Le clavier suffit souvent : Tab pour avancer, Entrée pour valider, Alt + Tab pour changer de fenêtre (Cmd + Tab sur Mac).</p>
+        <div class="tools"><span class="tool">Tab</span><span class="tool">Entrée</span><span class="tool">Alt + Tab</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Cinq façons de déplacer la flèche.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Souris optique</h3><div class="cp"><b>Photographie la table</b><small>La plus courante</small></div></div>
+        <div class="cm"><span class="lvl y">Presque partout</span><span class="on">Fil ou sans fil</span></div>
+        <p>Bon pour : tous les jours.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Souris laser</h3><div class="cp"><b>Éclaire au laser</b><small>Plus sensible</small></div></div>
+        <div class="cm"><span class="lvl m">Surfaces difficiles</span><span class="on">Fil ou sans fil</span></div>
+        <p>Bon pour : les tables brillantes.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Souris à boule</h3><div class="cp"><b>Une boule roule</b><small>Ancienne</small></div></div>
+        <div class="cm"><span class="lvl n">À nettoyer souvent</span><span class="on">Avant les années 2000</span></div>
+        <p>Bon pour : les souvenirs.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Trackball</h3><div class="cp"><b>On tourne la boule</b><small>La main ne bouge pas</small></div></div>
+        <div class="cm"><span class="lvl m">Demande un peu d'habitude</span><span class="on">Bureau</span></div>
+        <p>Bon pour : ménager son poignet.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Pavé tactile</h3><div class="cp"><b>Le doigt glisse</b><small>Intégré au portable</small></div></div>
+        <div class="cm"><span class="lvl y">Rien à emporter</span><span class="on">Ordinateurs portables</span></div>
+        <p>Bon pour : travailler partout.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>une lumière, une caméra, une comparaison. Donne-lui une table avec un peu de matière, et un capteur propre.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°76 · La souris · informations vérifiées le 29 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://www.techtarget.com/whatis/definition/optical-mouse">TechTarget : la souris optique, plus de 1 000 images par seconde</a> · <a href="https://www.computerhistory.org/revolution/input-output/14/350">Computer History Museum : la souris</a> · <a href="https://computerhistory.org/sri-mouse-mn052024/">Computer History Museum : le prototype original de 1964</a> · <a href="https://sri.com/?p=5419">SRI : la première souris, construite par Bill English</a> · <a href="https://www.computinghistory.org.uk/det/5403/Douglas-Engelbart-invents-the-mouse/">Centre for Computing History : l'histoire et le nom de la souris</a> · <a href="https://creativecommons.org/licenses/by/2.0/">Photo de la première souris : Kazuhisa Otsubo, via Wikimedia Commons, licence CC BY 2.0 (recadrée)</a></span>
+  </footer>
+</main>
+</body>
+</html>

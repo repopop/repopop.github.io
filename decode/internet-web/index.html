@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · Internet et le Web · RepoPop</title>
+<meta name="description" content="La différence entre Internet et le Web, expliquée simplement : les câbles et les antennes d'un côté, les pages des sites de l'autre, l'invention de Tim Berners-Lee au CERN, et comment savoir d'où vient une panne.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°74 · Internet et le Web">
+<meta property="og:description" content="Internet et le Web, ce n'est pas pareil. La différence expliquée simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-internet-web.png">
+<meta property="og:url" content="https://repopop.github.io/decode/internet-web/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de Internet et le Web">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°74</div>
+        <h1>Internet <span>et le Web</span></h1>
+        <p class="tag">Internet, ce sont les routes. Le Web, c'est un des véhicules qui roulent dessus. La différence en deux minutes, et comment savoir d'où vient une panne.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Tous les appareils</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead"><b>Internet</b> relie les appareils du monde entier. Le <b>Web</b> est un service qui utilise Internet : il transporte les pages des sites jusqu'à ton navigateur.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Internet : les routes</h3>
+        <p>Des câbles, des antennes et des box, qui relient les appareils entre eux.</p>
+        <span class="pill ok">Le réseau</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>Le Web : un véhicule</h3>
+        <p>Il transporte les pages des sites, que tu ouvres dans Chrome ou Safari.</p>
+        <span class="pill ok">Un service</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>D'autres véhicules</h3>
+        <p>Les mails, les jeux en ligne et les appels passent aussi par Internet.</p>
+        <span class="pill mid">Sans le Web</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Un site en panne n'est pas Internet en panne.</b> Si tes autres applis marchent, ta connexion va bien. C'est le site qui a un problème.</span></li>
+        <li><span class="dot y">!</span><span><b>Le Wi-Fi n'est pas Internet non plus.</b> Le Wi-Fi relie ton appareil à ta box, sans fil. On peut avoir du Wi-Fi et pas d'Internet.</span></li>
+        <li><span class="dot y">?</span><span><b>Chrome, c'est Internet ?</b> Non. Chrome est un navigateur : un logiciel qui affiche les pages du Web.</span></li>
+        <li><span class="dot y">●</span><span><b>Beaucoup d'applis utilisent quand même le Web.</b> En coulisses, elles échangent souvent leurs données avec le langage du Web, HTTP.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Le cadenas ne prouve pas que le site est honnête.</b> Il dit que l'échange est chiffré. Regarde toujours l'adresse, lettre par lettre.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Du réseau aux pages, puis l'histoire.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Internet</h3></div>
+        <div class="chemin">Appareil › Box › Câbles › Le monde</div>
+        <p>Ton message est découpé en petits paquets, qui voyagent d'un réseau à l'autre.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Le Web</h3></div>
+        <div class="chemin">Navigateur › Serveur › Page</div>
+        <p>Ton navigateur demande une page. Un <b>serveur</b>, un ordinateur qui garde le site, la lui envoie.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>L'adresse</h3></div>
+        <div class="chemin">https:// › site.fr › /page</div>
+        <p>Elle dit comment parler (<b>https</b>), à quel site, et quelle page ouvrir.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Les autres services</h3></div>
+        <div class="chemin">Mails › Jeux › Appels</div>
+        <p>Ils ont leurs propres règles pour voyager, sur les mêmes routes.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>L'histoire : le CERN, 1989</h3></div>
+        <div class="chemin">Tim Berners-Lee › NeXT › Étiquette rouge</div>
+        <p><b>Tim Berners-Lee</b> imagine le Web en <b>1989</b> au CERN, un grand laboratoire près de Genève. Le premier serveur est son propre ordinateur, un NeXT. Une étiquette, écrite à la main à l'encre rouge, demande de <b>ne pas l'éteindre</b>. En 1993, le CERN ouvre le Web à tout le monde, gratuitement.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>D'où vient la panne ?</h3></div>
+        <p>Ouvre un autre site, puis une autre appli. Tout marche ? C'est le premier site. Rien ne marche ? C'est ta connexion.</p>
+        <div class="flow"><span>Autre site</span><i>→</i><span>Autre appli</span><i>→</i><span>Conclusion</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Wi-Fi ou Internet ?</h3></div>
+        <p>Coupe le Wi-Fi du téléphone et essaie en 4G ou 5G. Si ça marche, le problème vient de ta box ou de ta ligne.</p>
+        <div class="flow"><span>Couper le Wi-Fi</span><i>→</i><span>Essayer en 4G/5G</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Redémarrer la box</h3></div>
+        <p>Débranche-la 30 secondes, rebranche, puis attends quelques minutes.</p>
+        <div class="flow"><span>Débrancher</span><i>→</i><span>30 secondes</span><i>→</i><span>Rebrancher</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Bien lire une adresse</h3></div>
+        <p>Le vrai nom du site est juste avant le premier « / ». Dans « banque.exemple.com/connexion », le site est exemple.com.</p>
+        <div class="tools"><span class="tool">Adresse</span><span class="tool">Premier /</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Voir le premier site</h3></div>
+        <p>Le CERN a remis en ligne la toute première page du Web : info.cern.ch.</p>
+        <div class="flow"><span>info.cern.ch</span><i>→</i><span>Premier site</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Cinq mots qu'on mélange souvent.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Internet</h3><div class="cp"><b>Relie les appareils</b><small>Le réseau</small></div></div>
+        <div class="cm"><span class="lvl y">Partout</span><span class="on">Câbles, antennes, box</span></div>
+        <p>Bon pour : tout ce qui est en ligne.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Le Web</h3><div class="cp"><b>Transporte les pages</b><small>Un service</small></div></div>
+        <div class="cm"><span class="lvl y">Depuis 1989</span><span class="on">Navigateur</span></div>
+        <p>Bon pour : lire un site.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Le Wi-Fi</h3><div class="cp"><b>Relie à la box</b><small>Sans fil</small></div></div>
+        <div class="cm"><span class="lvl m">Quelques mètres</span><span class="on">Maison, bureau</span></div>
+        <p>Bon pour : se passer de câble.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Le navigateur</h3><div class="cp"><b>Affiche les pages</b><small>Un logiciel</small></div></div>
+        <div class="cm"><span class="lvl y">Chrome, Safari, Firefox</span><span class="on">Ordinateur, téléphone</span></div>
+        <p>Bon pour : ouvrir le Web.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Le moteur de recherche</h3><div class="cp"><b>Trouve les pages</b><small>Un site</small></div></div>
+        <div class="cm"><span class="lvl y">Google, Qwant, Bing</span><span class="on">Dans le navigateur</span></div>
+        <p>Bon pour : chercher une page.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>Internet, ce sont les routes. Le Web est un des véhicules. Un site en panne n'est pas Internet en panne.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°74 · Internet et le Web · informations vérifiées le 29 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://home.cern/science/computing/the-birth-of-the-web/short-history-web/">CERN : petite histoire du Web</a> · <a href="https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born/">CERN : l'endroit où le Web est né</a> · <a href="https://info.cern.ch/">Le premier site du Web</a></span>
+  </footer>
+</main>
+</body>
+</html>

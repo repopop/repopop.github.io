@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · La photo numérique · RepoPop</title>
+<meta name="description" content="La photo numérique expliquée simplement : les pixels, le rouge, le vert et le bleu, le capteur, les mégapixels, le lieu caché dans tes photos, et l'appareil de Steve Sasson en 1975.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°73 · La photo numérique">
+<meta property="og:description" content="Tes photos ne sont que des nombres. La photo numérique expliquée simplement, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-photo-numerique.png">
+<meta property="og:url" content="https://repopop.github.io/decode/photo-numerique/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de La photo numérique">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°73</div>
+        <h1>La photo <span>numérique</span></h1>
+        <p class="tag">Ta photo est une grille de petits carrés, et chaque carré est écrit avec trois nombres. Comment ça marche, ce que veulent dire les mégapixels, et comment alléger tes photos.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Tous les téléphones</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Une <b>photo numérique</b> est une grille de petits carrés, les <b>pixels</b>. Chaque pixel a une seule couleur. Ton téléphone note cette couleur avec des <b>nombres</b>, et les relit pour afficher l'image.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Une grille</h3>
+        <p>Des millions de pixels, rangés en lignes. De loin, ton œil voit une image lisse.</p>
+        <span class="pill ok">Les pixels</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Trois nombres</h3>
+        <p>Un pour le rouge, un pour le vert, un pour le bleu. Le plus souvent de 0 à 255.</p>
+        <span class="pill ok">La couleur</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+        <h3>Un fichier</h3>
+        <p>Tous ces nombres sont ensuite compressés pour prendre moins de place.</p>
+        <span class="pill mid">JPEG, HEIC</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot y">!</span><span><b>Plus de mégapixels ne veut pas dire plus belle photo.</b> 12 mégapixels, c'est 12 millions de pixels. La lumière et la taille du capteur comptent souvent davantage.</span></li>
+        <li><span class="dot y">?</span><span><b>Pourquoi c'est flou quand j'agrandis ?</b> Agrandir ne crée pas de détails : tu vois les mêmes pixels, en plus gros.</span></li>
+        <li><span class="dot y">●</span><span><b>Une case du capteur ne voit qu'une couleur.</b> De petits filtres rouges, verts et bleus sont posés sur les cases. Le téléphone calcule ensuite les couleurs manquantes.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Ta photo peut contenir l'endroit où tu l'as prise.</b> Beaucoup de téléphones ajoutent la date et le lieu dans le fichier. Vérifie avant d'envoyer la photo d'un objet à vendre.</span></li>
+        <li><span class="dot g">✓</span><span><b>Une copie est parfaite.</b> Copier des nombres ne les abîme pas. En revanche, certaines messageries compressent la photo avant l'envoi.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">De la lumière jusqu'à ton écran, puis l'histoire.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>La lumière</h3></div>
+        <div class="chemin">Objectif › Capteur</div>
+        <p>L'objectif envoie la lumière sur le <b>capteur</b>, une petite plaque couverte de millions de cases.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>La mesure</h3></div>
+        <div class="chemin">Lumière › Nombre</div>
+        <p>Chaque case mesure la lumière qu'elle reçoit. Beaucoup de lumière donne un grand nombre, peu de lumière un petit.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Les couleurs</h3></div>
+        <div class="chemin">Rouge › Vert › Bleu</div>
+        <p>En mélangeant ces trois couleurs, on obtient toutes les autres. Un orange, par exemple : rouge 255, vert 154, bleu 61.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>L'image</h3></div>
+        <div class="chemin">Assembler › Améliorer › Enregistrer</div>
+        <p>Le téléphone assemble les cases, corrige la lumière et les couleurs, puis enregistre le fichier.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>L'histoire : Steve Sasson, 1975</h3></div>
+        <div class="chemin">Kodak › 3,6 kg › Cassette</div>
+        <p>Chez Kodak, l'ingénieur <b>Steve Sasson</b> fabrique le premier appareil photo numérique portable. Il pèse <b>3,6 kg</b> et ses images font 100 points sur 100, en noir et blanc. La prise de vue est très rapide, mais il faut <b>23 secondes</b> pour enregistrer la photo sur une cassette. La direction est curieuse, mais pas convaincue.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Voir les pixels toi-même</h3></div>
+        <p>Ouvre une photo et zoome au maximum. Sur un ordinateur, les carrés apparaissent encore mieux.</p>
+        <div class="flow"><span>Photo</span><i>→</i><span>Zoom</span><i>→</i><span>Carrés</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Choisir la bonne taille</h3></div>
+        <p>Pour un écran, 2 à 3 mégapixels suffisent largement. Garde l'original pour imprimer en grand.</p>
+        <div class="flow"><span>Écran : petit</span><i>→</i><span>Affiche : grand</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Alléger une photo</h3></div>
+        <p>Réduis d'abord ses dimensions, puis la qualité. Le fichier devient bien plus léger, souvent sans différence visible.</p>
+        <div class="tools"><span class="tool">Dimensions</span><span class="tool">Qualité</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Retirer le lieu</h3></div>
+        <p>Au moment de partager, cherche une ligne « Options » ou « Position ». Tu peux aussi couper la localisation de l'appareil photo.</p>
+        <div class="flow"><span>Partager</span><i>→</i><span>Options</span><i>→</i><span>Position</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Envoyer sans perte</h3></div>
+        <p>Dans une messagerie, envoie la photo comme « document » ou en « HD » si l'option existe.</p>
+        <div class="tools"><span class="tool">Document</span><span class="tool">HD</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Plusieurs formats rangent les mêmes nombres, chacun à sa façon.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>JPEG</h3><div class="cp"><b>Photo compressée</b><small>Lu partout</small></div></div>
+        <div class="cm"><span class="lvl y">Perd un peu de détail</span><span class="on">Tous les appareils</span></div>
+        <p>Bon pour : envoyer et publier.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>HEIC</h3><div class="cp"><b>Photo compressée récente</b><small>Plus léger</small></div></div>
+        <div class="cm"><span class="lvl m">Moins compatible</span><span class="on">iPhone et appareils récents</span></div>
+        <p>Bon pour : gagner de la place.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>PNG</h3><div class="cp"><b>Image sans perte</b><small>Lu partout</small></div></div>
+        <div class="cm"><span class="lvl m">Lourd pour une photo</span><span class="on">Tous les appareils</span></div>
+        <p>Bon pour : les captures d'écran et les logos.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>RAW</h3><div class="cp"><b>Nombres bruts du capteur</b><small>Très lourd</small></div></div>
+        <div class="cm"><span class="lvl n">À retoucher</span><span class="on">Appareils et téléphones avancés</span></div>
+        <p>Bon pour : retoucher ses photos.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Pellicule</h3><div class="cp"><b>Réaction chimique</b><small>Pas de pixels</small></div></div>
+        <div class="cm"><span class="lvl n">À développer</span><span class="on">Appareils argentiques</span></div>
+        <p>Bon pour : le plaisir et le grain.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>une photo, c'est une grille de pixels, et trois nombres par pixel. La lumière compte plus que les mégapixels.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°73 · La photo numérique · informations vérifiées le 29 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://spectrum.ieee.org/first-digital-camera-history">IEEE Spectrum : l'histoire du premier appareil numérique</a> · <a href="https://www.digitalcameraworld.com/au/cameras/digital-cameras/kodak-didnt-want-you-to-see-this-and-kept-this-revolutionary-camera-secret-for-25-years">Digital Camera World : l'appareil de 1975, 3,6 kg et 100 × 100 points</a> · <a href="https://petapixel.com/2010/08/05/the-worlds-first-digital-camera-by-kodak-and-steve-sasson/">PetaPixel : le premier appareil numérique au monde</a> · <a href="https://www.nbcnews.com/id/wbna9261340">NBC News : l'appareil photo numérique a 30 ans</a></span>
+  </footer>
+</main>
+</body>
+</html>
