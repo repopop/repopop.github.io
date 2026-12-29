@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · La webcam · RepoPop</title>
+<meta name="description" content="La webcam expliquée simplement : comment elle marche, le voyant à surveiller, voir quelles applications utilisent ta caméra, la cacher sans abîmer l'écran, le chantage par mail, et la première webcam de l'histoire.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°70 · La webcam">
+<meta property="og:description" content="Ta webcam peut-elle te filmer en cachette ? L'indice à surveiller et les bons réflexes, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-webcam.png">
+<meta property="og:url" content="https://repopop.github.io/decode/webcam/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de La webcam">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°70</div>
+        <h1>La <span>webcam</span></h1>
+        <p class="tag">Un petit œil relié à ton ordinateur. Peut-il te filmer en cachette, comment le savoir, comment te protéger, et quoi faire si on te menace par mail.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Windows, Mac, téléphone</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Une <b>webcam</b> est une petite caméra reliée à ton ordinateur, ou déjà cachée dans le cadre de l'écran. Elle prend <b>environ 30 photos par seconde</b> et les donne à l'application qui les demande. Vues à la suite, ces photos font une vidéo.</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span>
+        <h3>L'objectif</h3>
+        <p>Le petit rond en haut de l'écran. Il laisse entrer la lumière, comme un œil.</p>
+        <span class="pill ok">L'œil</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>L'application</h3>
+        <p>Appel vidéo, navigateur, connexion par le visage : c'est elle qui réveille la caméra.</p>
+        <span class="pill mid">Celle qui demande</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Le voyant</h3>
+        <p>La petite lumière à côté de l'objectif. Elle s'allume quand la caméra est active.</p>
+        <span class="pill ok">Ton indice</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot r">⚠</span><span><b>Oui, une webcam peut être piratée.</b> Il faut le plus souvent qu'un logiciel espion entre dans ton ordinateur : pièce jointe piégée, faux programme, logiciel téléchargé n'importe où.</span></li>
+        <li><span class="dot y">!</span><span><b>Le voyant est un bon indice, pas une garantie.</b> En 2013, des chercheurs de l'université Johns Hopkins ont filmé sans l'allumer, sur des Mac sortis en 2008 ou avant. Pour ses Mac, Apple affirme aujourd'hui que la caméra ne peut pas s'activer sans lui.</span></li>
+        <li><span class="dot y">💻</span><span><b>Attention aux caches épais.</b> Apple déconseille de fermer un MacBook avec un cache sur la caméra : l'écran peut s'abîmer. Pas plus épais qu'une feuille de papier (0,1 mm), sinon retire-le avant de fermer.</span></li>
+        <li><span class="dot y">🎤</span><span><b>Le scotch ne coupe pas le micro.</b> Il cache l'image, pas le son. Le micro se règle à part, dans les paramètres.</span></li>
+        <li><span class="dot g">✓</span><span><b>Le mail « je t'ai filmé » est presque toujours du bluff.</b> Selon Cybermalveillance.gouv.fr, aucune mise à exécution de ces menaces n'a été démontrée jusqu'à présent.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">D'abord le principe, puis les gestes à faire, et l'histoire de la première webcam.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>Le principe</h3></div>
+        <div class="chemin">Objectif › 30 photos par seconde › Application</div>
+        <p>La caméra dort tant qu'aucune application ne l'appelle. Quand elle travaille, le voyant s'allume. Si ton PC n'a pas de voyant, Windows 11 affiche une notification.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>Windows 11 : qui utilise ta caméra ?</h3></div>
+        <div class="chemin">Paramètres › Confidentialité et sécurité › Caméra</div>
+        <p>Tu vois la liste des applications et tu peux couper celles qui n'en ont pas besoin. Plus bas, une autre liste montre les applications de bureau qui ont utilisé la caméra. Un logiciel espion peut ne pas y apparaître : garde aussi ton antivirus à jour.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Mac : qui utilise ta caméra ?</h3></div>
+        <div class="chemin">Réglages Système › Confidentialité et sécurité › Caméra</div>
+        <p>Chaque application doit te demander la permission. Tu peux la retirer ici.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Le voyant s'allume tout seul ?</h3></div>
+        <div class="chemin">Fermer les applis › Vérifier la liste › Analyser</div>
+        <p>Pas de panique : c'est souvent un onglet ou une application d'appel vidéo restés ouverts. Ferme-les. Si la lumière revient, couvre la caméra, coupe Internet et lance une analyse antivirus.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Tu reçois le mail « je t'ai filmé, paie »</h3></div>
+        <div class="chemin">Ne pas répondre › Ne pas payer › Changer le mot de passe</div>
+        <p>Garde une capture du message. S'il cite un de tes vrais mots de passe, change-le partout où tu l'utilises. Si tu as payé, contacte ta banque et dépose plainte. Pour être aidé : <b>17Cyber.gouv.fr</b>.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>L'histoire : la webcam de la cafetière</h3></div>
+        <div class="chemin">1991 › 1993 › 2001</div>
+        <p>À Cambridge, une quinzaine de chercheurs partageaient une seule cafetière. Certains montaient plusieurs étages pour la trouver vide. <b>Quentin Stafford-Fraser</b> et <b>Paul Jardetzky</b> braquent donc une caméra dessus, fin 1991. En novembre 1993, l'image arrive sur le web : elle sera vue plus de deux millions de fois.</p>
+        <figure class="shot"><img src="captures/01_cambridge_cafetiere.webp" alt="L'histoire racontée par Quentin Stafford-Fraser, avec l'image d'origine (cl.cam.ac.uk, en anglais)." loading="lazy"><figcaption>L'histoire racontée par Quentin Stafford-Fraser, avec l'image d'origine (cl.cam.ac.uk, en anglais).</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">7</span><h3>La fin de l'histoire</h3></div>
+        <div class="chemin">22 août 2001 › Dernière image › eBay</div>
+        <p>Le laboratoire déménage et la caméra s'arrête. La dernière image montre les doigts des chercheurs sur l'interrupteur. La cafetière est vendue aux enchères au site allemand Spiegel Online : <b>3 350 livres</b>, soit plus de 5 000 euros.</p>
+        <figure class="shot"><img src="captures/02_derniere_image.webp" alt="La dernière image de la première webcam (cl.cam.ac.uk)." loading="lazy"><figcaption>La dernière image de la première webcam (cl.cam.ac.uk).</figcaption></figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Faire le tri dans les autorisations</h3></div>
+        <p>Une lampe de poche ou un petit jeu n'ont pas besoin de ta caméra. Coupe-les.</p>
+        <div class="flow"><span>Paramètres</span><i>→</i><span>Caméra</span><i>→</i><span>Couper</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Cacher l'objectif sans l'abîmer</h3></div>
+        <p>Un petit bout de papier fin ou d'adhésif opaque suffit. Évite la colle directement sur l'objectif.</p>
+        <div class="tools"><span class="tool">Papier fin</span><span class="tool">Adhésif opaque</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Débrancher une webcam USB</h3></div>
+        <p>Débranchée, elle ne peut plus rien filmer. C'est la solution la plus sûre.</p>
+        <div class="flow"><span>Appel fini</span><i>→</i><span>Débrancher</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Garder l'ordinateur à jour</h3></div>
+        <p>Les mises à jour ferment des portes que les pirates utilisent.</p>
+        <div class="tools"><span class="tool">Système</span><span class="tool">Navigateur</span><span class="tool">Antivirus</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Se méfier des pièces jointes</h3></div>
+        <p>Une facture que tu n'attends pas ? N'ouvre rien, et vérifie auprès de l'expéditeur par un autre moyen.</p>
+        <div class="flow"><span>Mail inattendu</span><i>→</i><span>Vérifier</span><i>→</i><span>Supprimer</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Quatre façons de te protéger, et ce que chacune fait vraiment.</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Regarder le voyant</h3><div class="cp"><b>Savoir si la caméra tourne</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl m">Presque partout</span><span class="on">Ordinateurs</span></div>
+        <p>Bon pour : repérer une application oubliée.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Régler les autorisations</h3><div class="cp"><b>Choisir qui a droit à la caméra</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Inclus</span><span class="on">Windows, Mac, téléphones</span></div>
+        <p>Bon pour : couper les applications curieuses.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Cacher l'objectif</h3><div class="cp"><b>Bloquer l'image</b><small>Presque gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Tout de suite</span><span class="on">Tous les écrans</span></div>
+        <p>Bon pour : être tranquille, même en cas de piratage. Le micro reste actif.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Débrancher</h3><div class="cp"><b>Couper la caméra</b><small>Gratuit</small></div></div>
+        <div class="cm"><span class="lvl y">Webcam USB</span><span class="on">PC de bureau</span></div>
+        <p>Bon pour : une protection totale de l'image.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>ta webcam ne filme que si une application la réveille. Surveille le voyant, fais le tri dans les autorisations, cache l'objectif si ça te rassure, et ne paie jamais un mail de menace.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°70 · La webcam · informations et captures vérifiées le 28 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://support.microsoft.com/fr-fr/windows/privacy/windows-camera-microphone-and-privacy">Microsoft : la caméra et la confidentialité dans Windows</a> · <a href="https://support.apple.com/en-au/102177">Apple : ne pas fermer un MacBook avec un cache sur la caméra</a> · <a href="https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/brocker">USENIX : iSeeYou, filmer sans allumer le voyant (Johns Hopkins)</a> · <a href="https://www.cybermalveillance.gouv.fr/medias/2020/10/Fiche-reflexe_chantage-webcam.pdf">Cybermalveillance.gouv.fr : le chantage à la webcam prétendue piratée</a> · <a href="https://fortune.com/2016/06/22/mark-zuckerberg-facebook-tape/">Fortune : le scotch sur l'ordinateur de Mark Zuckerberg (2016)</a> · <a href="https://www.cl.cam.ac.uk/coffee/qsf/coffee.html">Université de Cambridge : l'histoire de la cafetière</a> · <a href="https://www.cl.cam.ac.uk/coffee/qsf/timeline.html">Université de Cambridge : la chronologie (1991 à 2001)</a></span>
+  </footer>
+</main>
+</body>
+</html>
