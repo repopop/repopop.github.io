@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche Décode · L'écran bleu · RepoPop</title>
+<meta name="description" content="L'écran bleu de Windows expliqué simplement : pourquoi le PC s'arrête exprès, les pilotes responsables 7 fois sur 10, lire le code d'arrêt, tester la mémoire, et la panne CrowdStrike de 2024.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RepoPop">
+<meta property="og:title" content="Fiche RepoPop Décode n°75 · L'écran bleu">
+<meta property="og:description" content="L'écran bleu protège ton ordinateur. Expliqué simplement, avec les bons gestes, en français.">
+<meta property="og:image" content="https://repopop.github.io/assets/og/decode-ecran-bleu.png">
+<meta property="og:url" content="https://repopop.github.io/decode/ecran-bleu/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/kit.css">
+<style>
+/* Charte Décode : palette « Sarcelle », badge lime, mots-clés menthe */
+:root{--night:#042F2E;--dots:#0A3D3B;--violet:#0F5E5A;--cyan:#6EF2C2}
+.hero{background:#0F5E5A}
+.badge.dc{background:#C6F432}
+.lead{color:#D7FBEF}
+.hero .tag{color:#fff}
+.toc a b,.sh .n{background:#C6F432}
+.opt .ic{background:#6EF2C2}
+.steps{display:grid;gap:16px}
+.step{display:grid;gap:10px}
+.step .h{display:flex;gap:12px;align-items:center}
+.step .num{font-family:var(--display);font-size:20px;background:#C6F432;border:3px solid var(--ink);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.step h3{font-size:18px}
+.step p{margin:0;font-size:15px}
+.step .chemin{font-family:var(--display);font-size:14px;color:#0F5E5A}
+.shot{margin:0;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:#F4F4F1}
+.shot img{display:block;max-width:100%;max-height:560px;width:auto;height:auto;margin:0 auto}
+.shot figcaption{font-size:13px;color:var(--muted);padding:6px 10px;border-top:2px solid var(--ink);background:#fff}
+.flow span{background:#E6FBF3}
+.crow.me{background:#E6FBF3}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="sticker hero">
+    <div class="top">
+      <span class="badge dc"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 6 L12 52 L24 41 L32 58 L41 54 L33 37 L49 37 Z" fill="#fff" stroke="#111" stroke-width="6" stroke-linejoin="round"/></svg>DÉCODE</span>
+      <img class="logo" src="logo.webp" alt="Logo de L'écran bleu">
+    </div>
+    <div class="row">
+      <div class="txt">
+        <div class="kitno" style="margin-top:14px">FICHE DÉCODE N°75</div>
+        <h1>L'écran <span>bleu</span></h1>
+        <p class="tag">Ton PC n'explose pas : il s'arrête exprès, avant d'abîmer tes fichiers. D'où vient l'erreur, comment lire le code, et les gestes à faire dans l'ordre.</p>
+        <div class="chips">
+          <span class="chip">Notion expliquée</span>
+          <span class="chip">Windows 10 et 11</span>
+          <span class="chip">Rien à installer</span>
+        </div>
+      </div>
+      <img class="setei" src="/assets/img/setei_chemise_face.webp" alt="Setei, le présentateur de RepoPop">
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="Sommaire de la fiche">
+    <a href="#quoi"><b>1</b>C'est quoi ?</a>
+    <a href="#ou"><b>2</b>Comment ça marche</a>
+    <a href="#usages"><b>3</b>5 usages concrets</a>
+    <a href="#ailleurs"><b>4</b>Les alternatives</a>
+    <a href="#repopotes"><b>5</b>Rejoins les Repo-Potes</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="quoi">
+    <div class="sh"><span class="n">1</span><h2>C'est quoi ?</h2></div>
+    <p class="lead">Un <b>écran bleu</b>, c'est un <b>arrêt d'urgence</b>. Windows a rencontré une erreur si grave que continuer pourrait abîmer tes données. Il préfère tout couper. Microsoft parle d'« erreur de code d'arrêt ».</p>
+    <div class="where">
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>Il s'arrête exprès</h3>
+        <p>L'écran bleu n'est pas la panne : c'est la protection qui se déclenche.</p>
+        <span class="pill ok">Protection</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg></span>
+        <h3>Il note l'erreur</h3>
+        <p>Il affiche un code, et garde un petit fichier qui décrit ce qui s'est passé.</p>
+        <span class="pill mid">Un indice</span>
+      </div>
+      <div class="sticker opt">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 13l3-3 3 3M12 10v5"/></svg></span>
+        <h3>Il redémarre</h3>
+        <p>Le plus souvent, tout repart. Ce que tu n'avais pas enregistré, lui, peut être perdu.</p>
+        <span class="pill no">Enregistre souvent</span>
+      </div>
+    </div>
+    <div class="sticker know">
+      <h3>Ce qu'il faut savoir</h3>
+      <ul>
+        <li><span class="dot g">✓</span><span><b>Une seule fois ? Pas d'inquiétude.</b> Selon Microsoft, le redémarrage suffit dans la plupart des cas. C'est quand ça revient qu'il faut chercher.</span></li>
+        <li><span class="dot y">!</span><span><b>L'écran peut être noir.</b> Depuis la version 24H2 de Windows 11, le même message s'affiche sur fond noir, avec le code en bas.</span></li>
+        <li><span class="dot y">?</span><span><b>Écran noir sans aucun code ?</b> C'est un autre problème : souvent l'affichage, un câble ou la carte graphique. Les gestes ne sont pas les mêmes.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Un écran bleu dans ton navigateur est une arnaque.</b> S'il te demande d'appeler un numéro, c'est un faux. Windows n'affiche jamais de numéro de téléphone. Ferme la page, n'appelle pas.</span></li>
+        <li><span class="dot r">⚠</span><span><b>Fais une copie de tes fichiers.</b> Si les écrans bleus se répètent, une pièce est peut-être en train de lâcher. Sauvegarde d'abord, cherche ensuite.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="ou">
+    <div class="sh"><span class="n">2</span><h2>Comment ça marche</h2></div>
+    <p class="lead">Ce qui se passe, puis d'où vient l'erreur.</p>
+    <div class="steps">
+      <article class="sticker step">
+        <div class="h"><span class="num">1</span><h3>L'erreur</h3></div>
+        <div class="chemin">Pilote ou pièce › Erreur grave</div>
+        <p>Tout au cœur de Windows, une seule erreur peut tout fausser. Windows ne peut plus être sûr que ce qu'il écrit sur le disque est juste.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">2</span><h3>L'arrêt</h3></div>
+        <div class="chemin">Tout couper › Noter › Redémarrer</div>
+        <p>Il bloque tout, affiche le code, enregistre un petit rapport, puis redémarre.</p>
+        <figure class="shot"><img src="captures/01_ecran_bleu_microsoft.webp" alt="Un vrai écran bleu, en anglais. Image : Microsoft, documentation Windows, CC BY 4.0." loading="lazy"><figcaption>Un vrai écran bleu, en anglais. Image : Microsoft, documentation Windows, CC BY 4.0.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">3</span><h3>Le nouvel écran noir</h3></div>
+        <div class="chemin">Windows 11 › Version 24H2</div>
+        <p>Sur Windows 11 à jour, c'est la même alerte, sur fond noir et sans visage triste. Le code d'arrêt est écrit en bas.</p>
+        <figure class="shot"><img src="captures/02_ecran_noir_microsoft.webp" alt="Le nouvel écran, en anglais. Image : Microsoft, documentation Windows, CC BY 4.0." loading="lazy"><figcaption>Le nouvel écran, en anglais. Image : Microsoft, documentation Windows, CC BY 4.0.</figcaption></figure>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">4</span><h3>Cause n°1 : un pilote</h3></div>
+        <div class="chemin">Carte graphique › Wi-Fi › Imprimante</div>
+        <p>Un <b>pilote</b> est le petit programme qui permet à Windows de parler à un appareil. D'après Microsoft, environ <b>7 écrans bleus sur 10</b> viennent d'un pilote écrit par une autre entreprise.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">5</span><h3>Ensuite : une pièce</h3></div>
+        <div class="chemin">Mémoire › Disque › Chaleur</div>
+        <p>Environ 1 fois sur 10, c'est le matériel, toujours selon Microsoft. Dell cite surtout la mémoire, le disque et la surchauffe.</p>
+      </article>
+      <article class="sticker step">
+        <div class="h"><span class="num">6</span><h3>L'histoire : juillet 2024</h3></div>
+        <div class="chemin">CrowdStrike › Mise à jour ratée › 8,5 millions de PC</div>
+        <p>CrowdStrike, une entreprise de sécurité, envoie une mise à jour ratée à ses clients. <b>8,5 millions de PC</b> plantent, dans des aéroports, des banques et des hôpitaux. C'est pourtant <b>moins de 1 %</b> des PC Windows, selon Microsoft.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="usages">
+    <div class="sh"><span class="n">3</span><h2>5 usages concrets</h2></div>
+    <div class="uses">
+      <article class="sticker use">
+        <div class="h"><span class="num">01</span><h3>Noter le code</h3></div>
+        <p>Prends l'écran en photo. Cherche le nom écrit en majuscules, par exemple MEMORY_MANAGEMENT, sur le site de Microsoft.</p>
+        <div class="flow"><span>Photo</span><i>→</i><span>Code</span><i>→</i><span>Recherche</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">02</span><h3>Mettre à jour les pilotes</h3></div>
+        <p>Paramètres, Windows Update, puis Options avancées et Mises à jour facultatives. Pour la carte graphique, va sur le site de la marque.</p>
+        <div class="flow"><span>Paramètres</span><i>→</i><span>Windows Update</span><i>→</i><span>Facultatives</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">03</span><h3>Débrancher ce qui est nouveau</h3></div>
+        <p>Éteins le PC, retire le dernier appareil ajouté, redémarre. Si tout va bien, tu tiens le coupable.</p>
+        <div class="flow"><span>Éteindre</span><i>→</i><span>Retirer</span><i>→</i><span>Tester</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">04</span><h3>Tester la mémoire</h3></div>
+        <p>Tape « Diagnostic de mémoire Windows » dans le menu Démarrer. Le PC redémarre et vérifie la mémoire tout seul.</p>
+        <div class="tools"><span class="tool">Déjà dans Windows</span></div>
+      </article>
+      <article class="sticker use">
+        <div class="h"><span class="num">05</span><h3>Refroidir le PC</h3></div>
+        <p>Enlève la poussière des grilles, PC éteint. Ne pose pas un portable sur une couette : il ne respire plus.</p>
+        <div class="tools"><span class="tool">Grilles d'air</span><span class="tool">Ventilateur</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="ailleurs">
+    <div class="sh"><span class="n">4</span><h2>Les alternatives</h2></div>
+    <p class="lead">Toutes les pannes ne se ressemblent pas. Pour t'y retrouver :</p>
+    <div class="cmp">
+      <div class="crow me">
+        <div class="ct"><h3>Écran bleu ou noir avec un code</h3><div class="cp"><b>Arrêt d'urgence de Windows</b><small>Souvent un pilote</small></div></div>
+        <div class="cm"><span class="lvl y">C'est lui</span><span class="on">Windows</span></div>
+        <p>Bon pour : noter le code et mettre à jour.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>PC figé</h3><div class="cp"><b>Un programme bloque tout</b><small>Souvent passager</small></div></div>
+        <div class="cm"><span class="lvl m">Pas pareil</span><span class="on">Tous les PC</span></div>
+        <p>Bon pour : attendre, puis Ctrl + Alt + Suppr.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Écran noir sans code</h3><div class="cp"><b>Problème d'affichage</b><small>Câble, écran, carte</small></div></div>
+        <div class="cm"><span class="lvl n">Pas pareil</span><span class="on">Tous les PC</span></div>
+        <p>Bon pour : vérifier le câble et l'écran.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>PC qui s'éteint d'un coup</h3><div class="cp"><b>Chaleur ou alimentation</b><small>Matériel</small></div></div>
+        <div class="cm"><span class="lvl n">Pas pareil</span><span class="on">Tous les PC</span></div>
+        <p>Bon pour : dépoussiérer, tester la prise.</p>
+      </div>
+      <div class="crow ">
+        <div class="ct"><h3>Sur Mac</h3><div class="cp"><b>Message de redémarrage</b><small>Même idée</small></div></div>
+        <div class="cm"><span class="lvl y">L'équivalent</span><span class="on">macOS</span></div>
+        <p>Bon pour : débrancher les accessoires et mettre à jour.</p>
+      </div>
+    </div>
+    <div class="sticker verdict">
+      <h3>Notre verdict</h3>
+      <ul>
+        <li><b>L'ESSENTIEL</b><span>l'écran bleu coupe tout pour protéger tes fichiers. Une fois, on redémarre. Plusieurs fois, on note le code et on met les pilotes à jour.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="repopotes">
+    <div class="sticker join">
+      <img src="/assets/img/setei_repopotes.webp" alt="Setei bras ouverts">
+      <h2>Rejoins les Repo-Potes</h2>
+      <p>Chaque vidéo RepoPop Décode t'explique un sujet IA ou tech en moins d'une minute, avec sa fiche complète comme celle-ci.</p>
+      <div class="socials">
+        <a class="soc" href="https://www.instagram.com/repo_pop/"><span>Instagram</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.tiktok.com/@repo_pop"><span>TikTok</span><span>@repo_pop</span></a>
+        <a class="soc" href="https://www.youtube.com/@repo_pop"><span>YouTube Shorts</span><span>@repo_pop</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <a href="/#decode">← Tous les kits RepoPop</a>
+    <span>Fiche RepoPop Décode n°75 · L'écran bleu · informations et captures vérifiées le 29 décembre 2026. Les logiciels et les offres évoluent : vérifie sur les sites officiels.</span>
+    <span>Sources : <a href="https://github.com/MicrosoftDocs/windows-driver-docs">Images des deux écrans : Microsoft, windows-driver-docs, licence CC BY 4.0</a> · <a href="https://support.microsoft.com/fr-fr/help/17074/windows-7-resolving-stop-blue-screen-errors">Microsoft : redémarrages inattendus et codes d'arrêt (écran noir depuis 24H2)</a> · <a href="https://learn.microsoft.com/windows-hardware/drivers/debugger/bug-checks--blue-screens-">Microsoft Learn : les écrans d'arrêt, pour éviter la perte de données</a> · <a href="https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-stop-errors-guidance">Microsoft Learn : résoudre les erreurs d'arrêt</a> · <a href="https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/">Microsoft : 8,5 millions de PC, moins de 1 % (20 juillet 2024)</a> · <a href="https://www.dell.com/support/kbdoc/en-us/000123379/how-to-troubleshoot-black-screen-errors-blue-screen-errors-or-stop-code-errors-on-a-dell-computer">Dell : la surchauffe peut provoquer un écran bleu</a></span>
+  </footer>
+</main>
+</body>
+</html>
